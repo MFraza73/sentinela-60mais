@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-11-28",
+  "atualizado_em": "2026-11-29",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -2737,6 +2737,113 @@
       "tema": "Black Friday; 13º salário",
       "quiz": "2026-11-28-quiz",
       "observacao": "Na leitura direta, a página de notícias da Febraban não abriu (a ferramenta não conseguiu ler o robots.txt do site); o Procon de Santa Catarina só trouxe orientações de consumo (Black Friday, combustíveis, produtos infantis); o Procon de São Paulo só trouxe notícias sem dia e um destaque \"Alerta de golpes\" sem data; a Senacon só trouxe a cartilha da Black Friday (25/11). O pacote nordeste não tem página de notícias validada e só devolveu páginas antigas ou de prefeituras. A busca do tema 13º salário só trouxe calendários de pagamento; a do tema Black Friday repetiu a promoção falsa por link, já publicada. O pacote de sinal do dia não foi usado. As páginas foram abertas por um agente de leitura de páginas, porque a ferramenta WebFetch não estava disponível direto nesta sessão; a página da Anatel só abriu na segunda tentativa. O checar_fontes.py e o checar_quiz.py rodaram; o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito."
+    },
+    {
+      "data": "2026-11-29",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 16,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte",
+        "sinal-norte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo, digital e confirmado em duas fontes independentes apareceu hoje; a única notícia recente de polícia, o bilhete premiado, é um golpe feito cara a cara.",
+      "decisoes": [
+        {
+          "golpe": "Golpe do bilhete premiado (Polícia Civil do Paraná)",
+          "decisao": "Não é golpe digital: a nota de 27/11/2026 descreve uma abordagem na rua, cara a cara, sem telefone nem mensagem. O checar_fontes.py também reprovou, por falta de segunda fonte.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-orienta-populacao-sobre-como-identificar-e-evitar-o-golpe-do-bilhete-premiado",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso advogado que liga dizendo que o benefício está numa lista de negados (INSS)",
+          "decisao": "Não é novo: é o mesmo golpe do falso advogado, publicado em 23/11, e a página do INSS foi atualizada em 28/10/2026, fora da janela de 14 dias. O checar_fontes.py reprovou.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-segurados-para-nova-modalidade-de-tentativa-de-golpe-3",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsas ameaças de facção por mensagem (Polícia Civil do Paraná)",
+          "decisao": "Não é novo: a nota é de 14/10/2025, com mais de 12 meses, e o golpe não mira o público 60+ (relevância 1).",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/Golpes-por-mensagens-PCPR-reforca-orientacoes-populacao-sobre-falsas-ameacas",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Aluguel falso de temporada (Polícia Civil do Paraná)",
+          "decisao": "Não é novo: a nota é de 08/01/2026, fora da janela de 14 dias. O tema Temporada de verão só entra em vigor em 1º de dezembro; vale procurar uma orientação nova nas próximas varreduras.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa central do banco que pede Pix para conta de segurança (Polícia Civil do Paraná)",
+          "decisao": "Não é novo: a nota é de 16/10/2026, fora da janela, e o golpe do falso gerente do banco foi publicado em 09/11.",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpes-da-falsa-central-bancaria-saiba-como-se-proteger",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por mensagem de texto com link",
+          "decisao": "Não é novo: a reportagem é de 18/08/2026, de um jornal fora da lista, e o golpe já está na fila como recorrente de reserva.",
+          "indicado_por": {
+            "nome": "Jornal Correio (Salvador)",
+            "url": "https://www.correio24horas.com.br/economia/golpistas-sequestram-contas-digitais-de-aposentados-e-pensionistas-previdencia-alerta-que-jamais-solicita-dados-por-sms-0826",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Links falsos para tirar a carteira de identidade (Tocantins)",
+          "decisao": "Não confirmado: veio do pacote de sinal, a página do governo do Tocantins não abriu e a data não pôde ser conferida.",
+          "indicado_por": {
+            "nome": "Governo do Tocantins",
+            "url": "https://www.to.gov.br/secom/noticias/seguranca-publica-alerta-sobre-golpes-envolvendo-emissao-de-carteira-de-identidade-por-links-falsos/v44kr9rhfy",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp",
+          "decisao": "Não confirmado: só as checagens do Boatos.org descrevem as mensagens, e nenhuma fonte primária apareceu; é o mesmo golpe avaliado em 24/11, 26/11 e 27/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/cacau-show-esta-dando-caixa-de-presente-de-natal-para-quem-responder-a-um-questionario.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida e falso parente (fila)",
+          "decisao": "Ficam na fila como recorrentes de reserva: com dois aguardando, não foi preciso buscar outro."
+        }
+      ],
+      "tema": "Black Friday; 13º salário",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; o Procon de Santa Catarina só trouxe o direito de arrependimento na Black Friday (26/11) e outras orientações de consumo; a Senacon só trouxe a cartilha da Black Friday (25/11); a Polícia Civil do Paraná trouxe o golpe do bilhete premiado (27/11), presencial; a Polícia Civil de Santa Catarina só trouxe fraudes fiscais e em licitação. A página do Procon de São Paulo não abriu (erro do site). As páginas de notícias do Ministério da Justiça e da Polícia Civil do Paraná vieram cortadas na metade. A busca do tema 13º salário só trouxe calendários de pagamento; a do tema Black Friday só trouxe Procons municipais e a dica da Caixa, sem golpe novo. No pacote de sinal (sinal-norte), a página do governo do Tocantins não abriu (a ferramenta não leu o robots.txt do site). As páginas foram abertas por um agente de leitura de páginas, porque a ferramenta WebFetch não estava disponível direto nesta sessão. O checar_fontes.py rodou; o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito; o checar_quiz.py não rodou, porque não é sábado."
     }
   ],
   "correcoes": [

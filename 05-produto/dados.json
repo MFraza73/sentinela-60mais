@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-11-30",
+  "atualizado_em": "2026-12-01",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -2984,6 +2984,90 @@
       ],
       "tema": "Black Friday; 13º salário",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; o Procon de Santa Catarina só trouxe orientações de consumo (direito de arrependimento na Black Friday, 26/11); a Senacon só trouxe a cartilha da Black Friday e o Celular Seguro (25/11); a Polícia Civil de Mato Grosso do Sul não trouxe nenhum golpe; do Procon de São Paulo só a notícia da Black Friday (23/11) abriu, com dicas gerais. A busca-ponte da Polícia Civil de Goiás não devolveu a página de notícias. A busca do tema 13º salário só trouxe calendários de pagamento; a do tema Black Friday repetiu dicas gerais e a promoção falsa por link, já publicada. O pacote de sinal do dia não foi usado. As páginas foram abertas por um agente de leitura de páginas, porque a ferramenta WebFetch não estava disponível direto nesta sessão; 8 das 24 buscas serviram só para reencontrar endereços já conhecidos, porque a leitura exige que o endereço tenha vindo de uma busca. A página da Receita Federal sobre o golpe por SMS e uma página do Correio do Estado não abriram. Com o falso parente publicado, a fila ficou com 1 recorrente de reserva: a próxima varredura deve procurar outro. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py rodaram; o checar_quiz.py não rodou, porque não é sábado."
+    },
+    {
+      "data": "2026-12-01",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 20,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 6,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo, digital e confirmado em duas fontes independentes apareceu hoje, e a busca por um segundo recorrente de reserva não achou orientação primária dos últimos 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Falso aluguel de temporada",
+          "decisao": "Não é novo: a orientação mais recente de fonte primária listada é da Polícia Civil do Paraná, de 08/01/2026; a reportagem do Correio Braziliense (07/11/2026) só cita o aluguel de passagem, e a nota do Procon de Londrina (27/10/2026) é de um Procon municipal fora da lista. O checar_fontes.py reprovou (fora da janela de 14 dias). Tema Temporada de verão: vale procurar orientação nova nas próximas varreduras.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp",
+          "decisao": "Não confirmado: só as checagens do Boatos.org descrevem as mensagens, sem fonte primária; o checar_fontes.py reprovou. É o mesmo golpe avaliado desde 24/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso empréstimo com taxa antecipada (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a orientação primária mais recente que abriu (Polícia Civil do Paraná, pela agência estadual, 30/07/2024: nunca faça pagamentos antecipados para liberação de crédito) tem mais de 12 meses; a página da Febraban é de 2023, e a da CNN Brasil é conteúdo patrocinado por um banco. O checar_fontes.py reprovou.",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-prende-40-pessoas-em-megaoperacao-contra-grupo-que-falsificava-emprestimos",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa central do banco (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: é o mesmo golpe do falso gerente do banco, publicado em 09/11, dentro das 26 semanas.",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpes-da-falsa-central-bancaria-saiba-como-se-proteger",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpistas que oferecem agilizar a devolução de mensalidade descontada (INSS)",
+          "decisao": "Não avaliado: a página do INSS pediu login e não abriu; sem fonte aberta, não há como confirmar nem datar.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/golpistas-estao-abordando-aposentados-e-pensionistas-com-a-oferta-de-agilizar-devolucao-de-mensalidade-descontada-1",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Anúncios de canetas injetoras sem registro (Senacon, 30/11)",
+          "decisao": "Não é golpe digital contra a pessoa: é a retirada de anúncios de produto sem regularidade sanitária, sem mecanismo de engano nem ação de proteção para o público 60+."
+        },
+        {
+          "golpe": "Falsa prova de vida (fila)",
+          "decisao": "Fica na fila como recorrente de reserva (vale até 17/01/2027); o checar_fontes.py aprovou de novo hoje."
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; o Procon de Santa Catarina só trouxe orientações de consumo (18/11 a 26/11); o Procon de São Paulo trouxe títulos só com o mês (pós-Black Friday, 13º salário) e um banner de golpes sem data; a busca-ponte da Senacon devolveu a página geral de notícias do Ministério da Justiça, não a de notícias do consumidor, e nela só havia canetas injetoras, bets e StubHub (25/11 a 30/11); a Polícia Civil do Paraná só trouxe o bilhete premiado, já avaliado, e uma prisão; a Polícia Civil de Santa Catarina só trouxe fraudes fiscais e em licitação. A busca do tema 13º salário só trouxe calendários de pagamento; a do Natal só reportagens de compras; a da Temporada de verão só notas antigas. Não abriram: a nota da Polícia Civil do Paraná sobre 40 presos por falsos empréstimos, a nota 'De olho no verão' da agência do Paraná (erro do site) e a do INSS sobre devolução de mensalidade (pede login). A fila segue com 1 recorrente de reserva: a busca por um segundo (falso empréstimo; falsa central coincide com o falso gerente publicado em 09/11) não achou orientação primária dos últimos 12 meses. O pacote de sinal não se aplica às terças. As páginas foram abertas por um agente de leitura de páginas, porque a ferramenta WebFetch não estava disponível direto nesta sessão. O checar_fontes.py rodou; o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito; o checar_quiz.py não rodou, porque não é sábado."
     }
   ],
   "correcoes": [

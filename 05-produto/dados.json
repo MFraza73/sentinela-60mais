@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-02",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -267,6 +267,35 @@
       "card_whatsapp": "*Golpe do falso parente*\nChega mensagem de um número novo, com foto de um filho ou parente.\nA pessoa diz que trocou de número e logo pede dinheiro.\nLigue para o número antigo da pessoa e confirme antes de pagar.\n*Número novo pedindo dinheiro? Ligue para o antigo.*",
       "imagem": "imagens/2026-11-30-falso-parente.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 30 de novembro de 2026. Golpe do falso parente: confirme no número antigo. O sinal: A pessoa diz que trocou de número e logo pede dinheiro. O que fazer: Ligue para o número antigo da pessoa e confirme antes de pagar. Para lembrar: Número novo pedindo dinheiro? Ligue para o antigo."
+    },
+    {
+      "id": "2026-12-02-falsa-prova-de-vida",
+      "golpe": "falsa-prova-de-vida",
+      "publicado_em": "2026-12-02",
+      "tipo": "recorrente",
+      "titulo": "Golpe da falsa prova de vida: confira no 135",
+      "como_chega": "Uma mensagem ou ligação diz que você precisa fazer a prova de vida. Ela usa o nome do Instituto Nacional do Seguro Social (INSS).",
+      "o_que_pedem": "Seus dados, sua senha ou que você clique num link ou aperte uma tecla.",
+      "sinal": "Ameaça de cortar o benefício se você não responder na hora.",
+      "o_que_fazer": "Não responda; na dúvida, ligue para o 135, a central do INSS.",
+      "para_lembrar": "Pedido de prova de vida? Confira no 135.",
+      "fontes": [
+        {
+          "nome": "INSS: aposentados são vítimas de golpe envolvendo falsa prova de vida (14/09/2026)",
+          "url": "https://www.gov.br/inss/pt-br/assuntos/noticias/inss-alerta-aposentados-sao-vitimas-de-golpe-envolvendo-falsa-prova-de-vida",
+          "origem": "orgao",
+          "data": "2026-09-14"
+        },
+        {
+          "nome": "Radioagência Nacional: ligação pedindo prova de vida do INSS é golpe (19/11/2025)",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2025-11/ligacao-pedindo-prova-de-vida-do-inss-e-golpe-saiba-o-que-fazer",
+          "origem": "imprensa",
+          "data": "2025-11-19"
+        }
+      ],
+      "card_whatsapp": "*Golpe da falsa prova de vida*\nMensagem ou ligação diz que você precisa fazer a prova de vida.\nAmeaça cortar o benefício se você não responder na hora.\nNão responda. Na dúvida, ligue para o 135.\n*Pedido de prova de vida? Confira no 135.*",
+      "imagem": "imagens/2026-12-02-falsa-prova-de-vida.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 2 de dezembro de 2026. Golpe da falsa prova de vida: confira no 135. O sinal: Ameaça de cortar o benefício se você não responder na hora. O que fazer: Não responda; na dúvida, ligue para o 135, a central do INSS. Para lembrar: Pedido de prova de vida? Confira no 135."
     }
   ],
   "fila": [
@@ -580,7 +609,7 @@
         "url": "https://www.gov.br/inss/pt-br/assuntos/noticias/inss-alerta-aposentados-sao-vitimas-de-golpe-envolvendo-falsa-prova-de-vida",
         "origem": "orgao"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falsa-prova-de-vida",
         "tipo": "recorrente",
@@ -605,7 +634,8 @@
           }
         ],
         "card_whatsapp": "*Golpe da falsa prova de vida*\nMensagem ou ligação diz que você precisa fazer a prova de vida.\nAmeaça cortar o benefício se você não responder na hora.\nNão responda. Na dúvida, ligue para o 135.\n*Pedido de prova de vida? Confira no 135.*"
-      }
+      },
+      "motivo_status": "Publicado em 02/12/2026 como golpe que continua circulando: não havia golpe novo na fila, e as duas fontes foram reabertas e aprovadas hoje."
     },
     {
       "golpe": "falso-parente",
@@ -3068,6 +3098,106 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; o Procon de Santa Catarina só trouxe orientações de consumo (18/11 a 26/11); o Procon de São Paulo trouxe títulos só com o mês (pós-Black Friday, 13º salário) e um banner de golpes sem data; a busca-ponte da Senacon devolveu a página geral de notícias do Ministério da Justiça, não a de notícias do consumidor, e nela só havia canetas injetoras, bets e StubHub (25/11 a 30/11); a Polícia Civil do Paraná só trouxe o bilhete premiado, já avaliado, e uma prisão; a Polícia Civil de Santa Catarina só trouxe fraudes fiscais e em licitação. A busca do tema 13º salário só trouxe calendários de pagamento; a do Natal só reportagens de compras; a da Temporada de verão só notas antigas. Não abriram: a nota da Polícia Civil do Paraná sobre 40 presos por falsos empréstimos, a nota 'De olho no verão' da agência do Paraná (erro do site) e a do INSS sobre devolução de mensalidade (pede login). A fila segue com 1 recorrente de reserva: a busca por um segundo (falso empréstimo; falsa central coincide com o falso gerente publicado em 09/11) não achou orientação primária dos últimos 12 meses. O pacote de sinal não se aplica às terças. As páginas foram abertas por um agente de leitura de páginas, porque a ferramenta WebFetch não estava disponível direto nesta sessão. O checar_fontes.py rodou; o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito; o checar_quiz.py não rodou, porque não é sábado."
+    },
+    {
+      "data": "2026-12-02",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 20,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "publicado",
+      "escolhido": "falsa-prova-de-vida",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes independentes; sem golpe novo na fila, saiu a falsa prova de vida, recorrente de reserva com as fontes reabertas e aprovadas hoje.",
+      "decisoes": [
+        {
+          "golpe": "Falsa prova de vida por mensagem de texto (SMS) que rouba o acesso à conta gov.br",
+          "decisao": "Não é novo: a reportagem é de 18/08/2026, de um site fora da lista, e descreve o mesmo golpe da falsa prova de vida que estava na fila e saiu hoje.",
+          "indicado_por": {
+            "nome": "Correio 24 Horas",
+            "url": "https://www.correio24horas.com.br/economia/golpistas-sequestram-contas-digitais-de-aposentados-e-pensionistas-previdencia-alerta-que-jamais-solicita-dados-por-sms-0826",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Mudança de cadastro e biometria em contas de idosos num banco (operação da Polícia Federal no Maranhão, 01/12)",
+          "decisao": "Não é golpe de engano contra a pessoa: a fraude teria sido feita por dentro, com suspeita de participação de um funcionário, sem canal de contato com a vítima e sem orientação de proteção ao público.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://metropoles.com/brasil/operacao-da-pf-mira-grupo-do-maranhao-suspeito-de-aplicar-golpes-em-idosos",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Golpe do presente: taxa para liberar entrega surpresa pelo WhatsApp",
+          "decisao": "Não é novo nem confirmado: a reportagem da CNN Brasil é de 17/02/2023 e se apoia num especialista e na loja imitada, sem fonte primária.",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/especialista-alerta-sobre-golpe-do-presente-veja-cuidados/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Golpes nas compras de fim de ano (sites falsos, Pix e anúncios em rede social)",
+          "decisao": "Não é novo: a reportagem do Correio Braziliense é de 07/11/2026, fora da janela de 14 dias, e repete a promoção falsa por link publicada em 20/11; o Procon do Distrito Federal fala de ressarcimento, não de uma ação de proteção.",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/cidades-df/2026/11/7534475-consumidores-estao-em-alerta-contra-golpes-nas-compras-de-fim-de-ano.html",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp",
+          "decisao": "Não confirmado: só as checagens do Boatos.org descrevem as mensagens, e a busca em órgãos, polícias e Procons não achou fonte primária; o checar_fontes.py reprovou (POUCAS_FONTES). É o mesmo golpe avaliado desde 24/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Links falsos de indenização por descontos do INSS (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a página do INSS foi atualizada em 26/10/2026, mas a reportagem do Metrópoles (13/03/2026) só reproduz a nota do próprio INSS e trata de outro mecanismo (aplicativo falso de reembolso); a da Radioagência Nacional não abriu. Sem segunda fonte independente.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/noticias/links-falsos-estao-circulando-nas-redes-sociais-com-a-promessa-de-consultar-suposto-direito-de-segurados-do-inss-a-indenizacao",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Alerta da Anatel sobre golpes digitais no fim de ano (#FiqueEsperto)",
+          "decisao": "Não avaliado: a página não abriu em duas tentativas; sem fonte aberta, não há como datar nem confirmar. Vale tentar de novo nas próximas varreduras (tema Natal e fim de ano).",
+          "indicado_por": {
+            "nome": "Anatel",
+            "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/fiqueesperto-alerta-saiba-como-se-proteger-de-golpes-digitais-neste-fim-de-ano",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida (fila)",
+          "decisao": "Publicada hoje como golpe que continua circulando: era o único item da fila, a página do INSS (14/09/2026) e a da Radioagência Nacional foram reabertas e mantêm a orientação (não responder e conferir na Central 135), e o checar_fontes.py aprovou. Não repete o canal e o assunto do alerta de segunda (falso parente pelo WhatsApp)."
+        },
+        {
+          "golpe": "Revisão do alerta de 30/11 (falso parente)",
+          "decisao": "Sem correção: a página da Anatel (atualizada em 30/04/2026) e a da Polícia Civil de Goiás continuam no ar, com a mesma orientação de confirmar a identidade no número de costume antes de pagar."
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página da Febraban trouxe só as dicas para a Black Friday (23/11) e notas sobre consignado e comércio com IA; a do Procon de Santa Catarina não abriu (a ferramenta pediu uma autorização que ninguém podia dar, numa execução sem acompanhamento); a do Procon de São Paulo trouxe títulos só com o mês (pós-Black Friday, 13º salário, 50 anos); a busca-ponte da Senacon devolveu de novo a página geral de notícias do Ministério da Justiça, sem golpe novo (canetas injetoras, bets, fraudes bancárias num encontro de Procons). O pacote nordeste não tem página de notícias validada. As buscas dos temas trouxeram só calendários do 13º salário, reportagens antigas de aluguel de temporada e as checagens do prêmio de Natal. Não abriram: o alerta de fim de ano da Anatel (erro do site, duas vezes), a nota do INSS sobre devolução de mensalidade (pede login) e a reportagem da Radioagência sobre o aplicativo falso de reembolso (limite de acessos do site). A fila ficou sem recorrentes de reserva: a busca por um novo (links falsos de indenização do INSS; mão fantasma) não achou duas fontes independentes com orientação dos últimos 12 meses. Os quatro scripts rodaram: checar_fontes.py, checar_alerta.py e gerar_imagem.py aprovaram; checar_quiz.py não se aplica, porque não é sábado."
     }
   ],
   "correcoes": [

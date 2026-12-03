@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-03",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -3198,6 +3198,110 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página da Febraban trouxe só as dicas para a Black Friday (23/11) e notas sobre consignado e comércio com IA; a do Procon de Santa Catarina não abriu (a ferramenta pediu uma autorização que ninguém podia dar, numa execução sem acompanhamento); a do Procon de São Paulo trouxe títulos só com o mês (pós-Black Friday, 13º salário, 50 anos); a busca-ponte da Senacon devolveu de novo a página geral de notícias do Ministério da Justiça, sem golpe novo (canetas injetoras, bets, fraudes bancárias num encontro de Procons). O pacote nordeste não tem página de notícias validada. As buscas dos temas trouxeram só calendários do 13º salário, reportagens antigas de aluguel de temporada e as checagens do prêmio de Natal. Não abriram: o alerta de fim de ano da Anatel (erro do site, duas vezes), a nota do INSS sobre devolução de mensalidade (pede login) e a reportagem da Radioagência sobre o aplicativo falso de reembolso (limite de acessos do site). A fila ficou sem recorrentes de reserva: a busca por um novo (links falsos de indenização do INSS; mão fantasma) não achou duas fontes independentes com orientação dos últimos 12 meses. Os quatro scripts rodaram: checar_fontes.py, checar_alerta.py e gerar_imagem.py aprovaram; checar_quiz.py não se aplica, porque não é sábado."
+    },
+    {
+      "data": "2026-12-03",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 17,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "norte",
+        "recorte",
+        "sinal-norte",
+        "sul",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo, digital e confirmado em duas fontes independentes apareceu hoje, e a busca por um recorrente de reserva não achou duas fontes com a mesma orientação nos últimos 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Falsa atualização de cadastro do INSS por mensagem de texto (SMS), com ameaça de suspender o benefício",
+          "decisao": "Não é novo: a reportagem do Metrópoles (24/11/2026), com a nota do INSS, descreve o mesmo golpe da falsa prova de vida publicado em 02/12; o checar_fontes.py reprovou (JA_PUBLICADO).",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Golpes de fim de ano em Rondônia (loja virtual falsa, falso investimento, conta de rede social invadida)",
+          "decisao": "Não é novo: a nota da Polícia Civil de Rondônia é de 15/12/2023; a busca só a devolveu agora.",
+          "indicado_por": {
+            "nome": "Governo de Rondônia (Polícia Civil)",
+            "url": "https://rondonia.ro.gov.br/policia-civil-de-rondonia-alerta-sobre-golpes-durante-o-final-do-ano-e-como-evita-los/",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Principais crimes digitais do ano no Amazonas (falsa central, falso advogado, clonagem do WhatsApp)",
+          "decisao": "Não é novo: a página da Polícia Civil do Amazonas é de 03/10/2024, e a falsa central e o falso advogado já saíram em 09/11 e 23/11.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Amazonas",
+            "url": "https://www.policiacivil.am.gov.br/?p=13537",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp",
+          "decisao": "Não confirmado: só as checagens do Boatos.org descrevem as mensagens, sem fonte primária; o checar_fontes.py reprovou (POUCAS_FONTES). É o mesmo golpe avaliado desde 24/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Alerta da Anatel sobre golpes digitais no fim de ano (#FiqueEsperto)",
+          "decisao": "Não avaliado: a página voltou a dar erro ao abrir; sem fonte aberta, não há como datar nem confirmar.",
+          "indicado_por": {
+            "nome": "Anatel",
+            "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/fiqueesperto-alerta-saiba-como-se-proteger-de-golpes-digitais-neste-fim-de-ano",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa notificação de fiscalização do Inmetro",
+          "decisao": "Não é novo nem relevante para 60+: a nota do Inmetro é de 08/09/2026 (atualizada em 29/10), e a mensagem mira sobretudo empresas.",
+          "indicado_por": {
+            "nome": "Inmetro",
+            "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/noticias/2026/inmetro-alerta-para-golpe-com-falsa-notificacao-de-fiscalizacao",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Golpe do motoboy que busca o cartão em casa (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: o checar_fontes.py aprovou a parte automática, mas a nota da Febraban (01/07/2026) só cita a regra de que o banco não manda buscar cartão, e a reportagem do Metrópoles (07/10/2026) conta um caso sem nenhuma ação de proteção; as orientações completas da polícia e do Procon são de 2020 e 2021. Sem duas fontes com a mesma ação.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/minas-gerais/aposentado-entrega-cartao-a-golpistas-e-perde-quase-r-10-mil-em-bh",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso servidor do INSS que vai à casa do aposentado para uma prova de vida (busca de recorrente de reserva)",
+          "decisao": "Não entra: a página do INSS foi atualizada em 28/10/2026, mas a abordagem é presencial, não digital nem por telefone, e repete o assunto da falsa prova de vida publicada em 02/12.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/cuidado-falsarios-estao-se-passando-por-servidores-do-inss",
+            "origem": "orgao"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina trouxe só o 'preço no direct' (02/12), uma prática irregular de venda, e produtos infantis (23/11); a do Procon de São Paulo trouxe títulos só com o mês, sem golpe novo; a da Senacon não tinha notícia de golpe desde 19/11. O pacote norte não tem página de notícias validada; as buscas no pacote norte e no sinal-norte só devolveram notas de 2020 a 2025 (Acre, Amazonas, Rondônia, Tocantins). As buscas dos temas trouxeram calendários do 13º salário, reportagens antigas de aluguel de temporada e notas de anos anteriores. O alerta de fim de ano da Anatel deu erro ao abrir pela segunda execução seguida (duas vezes em 02/12 e de novo hoje): vale revisar o endereço à mão. A fila segue sem itens aguardando e sem recorrente de reserva: a busca por um novo (golpe do motoboy; falso servidor do INSS) não achou duas fontes com a mesma orientação nos últimos 12 meses. Se nada mudar, a publicação de sexta-feira (04/12) pode sair sem alerta. O WebFetch funcionou direto nesta sessão. O checar_fontes.py rodou (3 candidatos); o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito; o checar_quiz.py não se aplica, porque não é sábado."
     }
   ],
   "correcoes": [

@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-03",
+  "atualizado_em": "2026-12-04",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -296,6 +296,35 @@
       "card_whatsapp": "*Golpe da falsa prova de vida*\nMensagem ou ligação diz que você precisa fazer a prova de vida.\nAmeaça cortar o benefício se você não responder na hora.\nNão responda. Na dúvida, ligue para o 135.\n*Pedido de prova de vida? Confira no 135.*",
       "imagem": "imagens/2026-12-02-falsa-prova-de-vida.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 2 de dezembro de 2026. Golpe da falsa prova de vida: confira no 135. O sinal: Ameaça de cortar o benefício se você não responder na hora. O que fazer: Não responda; na dúvida, ligue para o 135, a central do INSS. Para lembrar: Pedido de prova de vida? Confira no 135."
+    },
+    {
+      "id": "2026-12-04-falso-emprestimo-consignado",
+      "golpe": "falso-emprestimo-consignado",
+      "publicado_em": "2026-12-04",
+      "tipo": "recorrente",
+      "titulo": "Golpe do falso empréstimo: não passe sua senha",
+      "como_chega": "Uma ligação ou mensagem no WhatsApp oferece um empréstimo descontado direto da aposentadoria. Ela usa o nome do Instituto Nacional do Seguro Social (INSS) ou de um banco.",
+      "o_que_pedem": "Sua senha, os dados da sua conta ou fotos dos seus documentos.",
+      "sinal": "O INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.",
+      "o_que_fazer": "Desligue sem passar senha, dados ou documentos.",
+      "para_lembrar": "Empréstimo que você não pediu? Não passe sua senha.",
+      "fontes": [
+        {
+          "nome": "INSS: alerta para golpes com consignado (atualizada em 26/10/2026)",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-para-golpes-com-consignado",
+          "origem": "orgao",
+          "data": "2026-10-26"
+        },
+        {
+          "nome": "Correio Braziliense: golpe do consignado, saiba como se proteger de fraudes (19/05/2026)",
+          "url": "https://www.correiobraziliense.com.br/aqui/2026/05/19/golpe-do-consignado-saiba-como-se-proteger-de-fraudes/",
+          "origem": "imprensa",
+          "data": "2026-05-19"
+        }
+      ],
+      "card_whatsapp": "*Golpe do falso empréstimo*\nLigação ou WhatsApp oferece empréstimo descontado da aposentadoria.\nO INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.\nDesligue sem passar senha, dados ou documentos.\n*Empréstimo que você não pediu? Não passe sua senha.*",
+      "imagem": "imagens/2026-12-04-falso-emprestimo-consignado.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 4 de dezembro de 2026. Golpe do falso empréstimo: não passe sua senha. O sinal: O INSS não oferece empréstimo por ligação, mensagem ou WhatsApp. O que fazer: Desligue sem passar senha, dados ou documentos. Para lembrar: Empréstimo que você não pediu? Não passe sua senha."
     }
   ],
   "fila": [
@@ -676,6 +705,46 @@
         "card_whatsapp": "*Golpe do falso parente*\nChega mensagem de um número novo, com foto de um filho ou parente.\nA pessoa diz que trocou de número e logo pede dinheiro.\nLigue para o número antigo da pessoa e confirme antes de pagar.\n*Número novo pedindo dinheiro? Ligue para o antigo.*"
       },
       "motivo_status": "Publicado em 30/11/2026 como golpe que continua circulando: não havia golpe novo na fila, e as duas fontes foram reabertas e aprovadas hoje."
+    },
+    {
+      "golpe": "falso-emprestimo-consignado",
+      "nome": "Golpe do falso empréstimo descontado da aposentadoria",
+      "adicionado_em": "2026-12-04",
+      "noticiado_em": "2026-10-26",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "INSS",
+        "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-para-golpes-com-consignado",
+        "origem": "orgao"
+      },
+      "status": "publicado",
+      "alerta": {
+        "golpe": "falso-emprestimo-consignado",
+        "tipo": "recorrente",
+        "titulo": "Golpe do falso empréstimo: não passe sua senha",
+        "como_chega": "Uma ligação ou mensagem no WhatsApp oferece um empréstimo descontado direto da aposentadoria. Ela usa o nome do Instituto Nacional do Seguro Social (INSS) ou de um banco.",
+        "o_que_pedem": "Sua senha, os dados da sua conta ou fotos dos seus documentos.",
+        "sinal": "O INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.",
+        "o_que_fazer": "Desligue sem passar senha, dados ou documentos.",
+        "para_lembrar": "Empréstimo que você não pediu? Não passe sua senha.",
+        "fontes": [
+          {
+            "nome": "INSS: alerta para golpes com consignado (atualizada em 26/10/2026)",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-para-golpes-com-consignado",
+            "origem": "orgao",
+            "data": "2026-10-26"
+          },
+          {
+            "nome": "Correio Braziliense: golpe do consignado, saiba como se proteger de fraudes (19/05/2026)",
+            "url": "https://www.correiobraziliense.com.br/aqui/2026/05/19/golpe-do-consignado-saiba-como-se-proteger-de-fraudes/",
+            "origem": "imprensa",
+            "data": "2026-05-19"
+          }
+        ],
+        "card_whatsapp": "*Golpe do falso empréstimo*\nLigação ou WhatsApp oferece empréstimo descontado da aposentadoria.\nO INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.\nDesligue sem passar senha, dados ou documentos.\n*Empréstimo que você não pediu? Não passe sua senha.*"
+      },
+      "motivo_status": "Publicado em 04/12/2026 como golpe que continua circulando: a fila não tinha golpe novo, e as duas fontes foram abertas e aprovadas hoje."
     }
   ],
   "execucoes": [
@@ -3302,6 +3371,109 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina trouxe só o 'preço no direct' (02/12), uma prática irregular de venda, e produtos infantis (23/11); a do Procon de São Paulo trouxe títulos só com o mês, sem golpe novo; a da Senacon não tinha notícia de golpe desde 19/11. O pacote norte não tem página de notícias validada; as buscas no pacote norte e no sinal-norte só devolveram notas de 2020 a 2025 (Acre, Amazonas, Rondônia, Tocantins). As buscas dos temas trouxeram calendários do 13º salário, reportagens antigas de aluguel de temporada e notas de anos anteriores. O alerta de fim de ano da Anatel deu erro ao abrir pela segunda execução seguida (duas vezes em 02/12 e de novo hoje): vale revisar o endereço à mão. A fila segue sem itens aguardando e sem recorrente de reserva: a busca por um novo (golpe do motoboy; falso servidor do INSS) não achou duas fontes com a mesma orientação nos últimos 12 meses. Se nada mudar, a publicação de sexta-feira (04/12) pode sair sem alerta. O WebFetch funcionou direto nesta sessão. O checar_fontes.py rodou (3 candidatos); o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito; o checar_quiz.py não se aplica, porque não é sábado."
+    },
+    {
+      "data": "2026-12-04",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 28,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon",
+        "Polícia Civil de Goiás"
+      ],
+      "candidatos": 8,
+      "aprovados": 1,
+      "resultado": "publicado",
+      "escolhido": "falso-emprestimo-consignado",
+      "motivo": "A fila não tinha golpe novo; a varredura achou um recorrente de reserva confirmado (falso empréstimo descontado da aposentadoria), que foi publicado como golpe que continua circulando.",
+      "decisoes": [
+        {
+          "golpe": "Falso empréstimo descontado da aposentadoria, por ligação ou WhatsApp (busca de recorrente de reserva)",
+          "decisao": "Publicado como golpe que continua circulando: relevância 3; o INSS (página atualizada em 26/10/2026) diz que não oferece empréstimo por ligação, mensagem ou WhatsApp e manda não passar senha nem dados; o Correio Braziliense (19/05/2026) dá a mesma orientação; nenhum alerta sobre o tema nas últimas 26 semanas; o checar_fontes.py aprovou.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-para-golpes-com-consignado",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Golpe do Pix errado: pedido de devolução para outra chave",
+          "decisao": "Não é novo: a notícia mais recente numa fonte da lista é do Correio Braziliense (10/11/2026), uma história ilustrativa, fora da janela de 14 dias, e não há fonte primária recente; o checar_fontes.py reprovou (FORA_DA_JANELA). Com relevância 2, não serve como recorrente.",
+          "indicado_por": {
+            "nome": "Folha do Progresso",
+            "url": "https://news.folhadoprogresso.com.br/golpe-do-pix-errado-se-espalha-e-faz-milhares-de-vitimas/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso funcionário do banco por videochamada no WhatsApp (Urussanga, SC, 01/12)",
+          "decisao": "Não é novo: é o mesmo golpe do falso gerente publicado em 09/11, com o mesmo sinal e a mesma ação; o relato é um caso individual, de um site fora da lista.",
+          "indicado_por": {
+            "nome": "Mix Vale",
+            "url": "https://www.mixvale.com.br/2026/12/02/idosa-de-75-anos-escapa-de-golpe-pelo-whatsapp-em-urussanga-sc-apos-desligar-videochamada/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso juiz ou advogado pelo WhatsApp que promete valores a receber a pensionistas",
+          "decisao": "Não é novo: a nota do instituto de previdência de Santa Catarina (16/11/2026) descreve o mesmo golpe do falso advogado publicado em 23/11.",
+          "indicado_por": {
+            "nome": "IPREV (Santa Catarina)",
+            "url": "https://www.iprev.sc.gov.br/noticias/iprev-alerta-pensionistas-sobre-tentativa-de-golpe-pelo-whatsapp/",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa votação de balé no WhatsApp que toma a conta",
+          "decisao": "Não é novo nem confirmado: as reportagens da CNN Brasil (12/11/2026) e do Metrópoles (28/10/2026) estão fora da janela de 14 dias e se apoiam em especialistas, sem fonte primária.",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/golpe-usa-votacao-falsa-para-assumir-contas-do-whatsapp/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Aluguel de temporada falso (tema Temporada de verão)",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Paraná é de 08/01/2026; com relevância 2 para 60+, não serve como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpe do falso traficante por ligação",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Espírito Santo é de 08/10/2025, e a busca não trouxe notícia recente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Espírito Santo",
+            "url": "https://pc.es.gov.br/Noticia/policia-civil-orienta-sobre-golpe-do-falso-traficante",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp",
+          "decisao": "Não confirmado: só as checagens do Boatos.org descrevem as mensagens, sem fonte primária. É o mesmo golpe avaliado desde 24/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina trouxe só o 'preço no direct' (02/12) e orientações de consumo; a do Procon de São Paulo deu erro ao abrir; a da Senacon não tinha notícia de golpe desde 19/11; a da Polícia Civil de Goiás (área de segurança) só trouxe a orientação do Procon Goiás para a Black Friday (25/11); a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. As buscas dos temas trouxeram calendários do 13º salário e orientações de anos anteriores. No pacote de sinal, as páginas da Polícia Civil e do Procon de Mato Grosso não abriram (robots.txt). A página de orientações sobre consignado da Febraban não abriu (a ferramenta pediu uma autorização que ninguém respondeu). Revisão de sexta: as duas fontes do alerta de 02/12 (falsa prova de vida) foram reabertas e mantêm a orientação; sem correção. A fila volta a ficar sem item aguardando e sem recorrente de reserva: a publicação de segunda-feira (07/12) pode sair sem alerta se a varredura não achar golpe novo nem outro recorrente. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py rodaram; o checar_quiz.py não se aplica, porque não é sábado."
     }
   ],
   "correcoes": [

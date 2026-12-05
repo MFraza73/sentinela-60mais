@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-05",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -3474,6 +3474,111 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina trouxe só o 'preço no direct' (02/12) e orientações de consumo; a do Procon de São Paulo deu erro ao abrir; a da Senacon não tinha notícia de golpe desde 19/11; a da Polícia Civil de Goiás (área de segurança) só trouxe a orientação do Procon Goiás para a Black Friday (25/11); a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. As buscas dos temas trouxeram calendários do 13º salário e orientações de anos anteriores. No pacote de sinal, as páginas da Polícia Civil e do Procon de Mato Grosso não abriram (robots.txt). A página de orientações sobre consignado da Febraban não abriu (a ferramenta pediu uma autorização que ninguém respondeu). Revisão de sexta: as duas fontes do alerta de 02/12 (falsa prova de vida) foram reabertas e mantêm a orientação; sem correção. A fila volta a ficar sem item aguardando e sem recorrente de reserva: a publicação de segunda-feira (07/12) pode sair sem alerta se a varredura não achar golpe novo nem outro recorrente. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py rodaram; o checar_quiz.py não se aplica, porque não é sábado."
+    },
+    {
+      "data": "2026-12-05",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 19,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste",
+        "sul",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo apareceu confirmado em duas fontes independentes nos últimos 14 dias, e a busca por um recorrente de reserva não achou orientação primária dos últimos 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Golpe que troca o código QR do Pix em lojas pela internet",
+          "decisao": "Não é novo: a orientação do Procon de São Paulo é de 16/09/2026, fora da janela de 14 dias; o golpe mira compras em loja virtual, com relevância 2 para 60+.",
+          "indicado_por": {
+            "nome": "Procon de São Paulo",
+            "url": "https://www.procon.sp.gov.br/procon-sp-orienta-consumidores-sobre-novo-golpe-que-altera-qr-code-do-pix-em-compras-online/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso prêmio por videochamada no WhatsApp, com rosto e voz de apresentador de TV feitos no computador",
+          "decisao": "Não é novo nem confirmado: a reportagem do Metrópoles é de 19/01/2026 e se apoia na empresa imitada, sem orientação de fonte primária; o checar_fontes.py reprovou (POUCAS_FONTES, SEM_PRIMARIA, FORA_DA_JANELA).",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpista-usa-ia-e-imita-apresentador-de-tv-em-premio-fake-de-r-50-mil",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso aluguel de temporada (tema Temporada de verão)",
+          "decisao": "Não é novo: a orientação do Procon de Londrina é de 27/10/2026, num site municipal fora da lista; com relevância 2 para 60+, não serve como recorrente.",
+          "indicado_por": {
+            "nome": "Procon de Londrina",
+            "url": "https://blog.londrina.pr.gov.br/?p=246021",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falsas reservas de hotel e pousada pelas redes sociais (tema Temporada de verão)",
+          "decisao": "Não é novo: a nota do Ministério do Turismo é de 22/07/2026; relevância 2 para 60+.",
+          "indicado_por": {
+            "nome": "Ministério do Turismo",
+            "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/vai-viajar-confira-dicas-para-nao-cair-em-golpes",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp",
+          "decisao": "Não confirmado: só as checagens do Boatos.org descrevem as mensagens, sem fonte primária. É o mesmo golpe avaliado desde 24/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Golpe que usa o nome do Procon de Sergipe para cobrar Pix",
+          "decisao": "Só indica: o site do Procon de Sergipe está no pacote de sinal (a ferramenta não abre), e a busca do dia não trouxe a mesma orientação numa fonte que abra.",
+          "indicado_por": {
+            "nome": "Procon de Sergipe",
+            "url": "https://sejuc.se.gov.br/procon-sergipe-alerta-sobre-golpes-que-utilizam-o-nome-do-orgao-para-exigir-pagamentos-via-pix/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Clonagem do WhatsApp com pedido do código de 6 números (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: as orientações primárias que abriram são de 2020 (Procon de São Paulo) e 2019 (Governo de Goiás), e a página da Anatel deu erro ao abrir; o checar_fontes.py reprovou (ORIENTACAO_VENCIDA).",
+          "indicado_por": {
+            "nome": "Procon de São Paulo",
+            "url": "https://www.procon.sp.gov.br/golpe-do-whatsapp/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falsa venda em perfil invadido de rede social (busca de recorrente de reserva)",
+          "decisao": "Não entra: a orientação da Polícia Civil do Paraná é de 06/11/2023, fora dos 12 meses, e a relevância para 60+ é 2.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-orienta-populacao-para-evitar-o-golpe-da-falsa-venda-nas-redes-sociais",
+            "origem": "policia"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "quiz": "2026-12-05-quiz",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não trouxe golpe novo desde o 'preço no direct' (02/12); a busca-ponte do Procon de São Paulo devolveu títulos soltos, e o único golpe (código QR do Pix trocado) é de 16/09; a da Senacon não tem notícia de golpe desde 19/11. O pacote nordeste não tem página de notícias validada, e suas buscas trouxeram notas de prefeituras e de 2019. As buscas dos temas trouxeram calendários do 13º salário e orientações de aluguel de temporada de outubro e julho. A página da Anatel voltou a dar erro ao abrir (outra notícia do mesmo site; o alerta de fim de ano falha desde 02/12), e a do Procon de Goiás sobre consignado deu erro. A fila segue sem item aguardando e sem recorrente de reserva: a publicação de segunda-feira (07/12) pode sair sem alerta se a varredura não achar golpe novo nem recorrente. Nenhum alerta extra: nenhum golpe foi guardado hoje. O 'É golpe ou não?' usa o falso empréstimo publicado em 04/12, com a página do INSS reaberta hoje. O checar_fontes.py e o checar_quiz.py rodaram; o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito."
     }
   ],
   "correcoes": [
@@ -3538,6 +3643,28 @@
       ],
       "card_pergunta": "*É golpe ou não?*\nChegou no WhatsApp, de um número novo, com a foto de alguém da família: \"Esse é o meu novo número. Salva aí.\"\nLogo depois, a pessoa pede um Pix para uma conta urgente.\nO que você acha? A resposta sai amanhã.",
       "card_resposta": "*É golpe: o falso parente.*\nO golpista usa a foto de alguém da família num número novo.\nLogo pede dinheiro com pressa.\nNão faça o Pix. Ligue para o número antigo da pessoa e confirme.\n*Número novo pedindo dinheiro? Ligue para o antigo.*"
+    },
+    {
+      "id": "2026-12-05-quiz",
+      "publicado_em": "2026-12-05",
+      "resposta_em": "2026-12-06",
+      "golpe": "falso-emprestimo-consignado",
+      "canal": "ligação",
+      "mensagem": "Bom dia, aqui é do INSS. Você tem um empréstimo liberado, descontado direto da aposentadoria. Para o dinheiro cair hoje, preciso da senha do seu banco e do número da sua conta.",
+      "resposta": "golpe",
+      "sinal": "Uma ligação oferece um empréstimo que você não pediu e pede a senha do banco.",
+      "explicacao": "É o golpe do falso empréstimo. O INSS não oferece empréstimo por ligação, mensagem ou WhatsApp. Ninguém precisa da sua senha para pagar você. Desligue sem passar senha nem dados.",
+      "para_lembrar": "Empréstimo que você não pediu? Não passe sua senha.",
+      "fontes": [
+        {
+          "nome": "INSS: alerta para golpes com consignado (atualizada em 26/10/2026)",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-para-golpes-com-consignado",
+          "origem": "orgao",
+          "data": "2026-10-26"
+        }
+      ],
+      "card_pergunta": "*É golpe ou não?*\nVocê atende o telefone e ouve: \"Aqui é do INSS. Você tem um empréstimo liberado, descontado da aposentadoria.\"\nPara o dinheiro cair hoje, a pessoa pede a senha do seu banco.\nO que você acha? A resposta sai amanhã.",
+      "card_resposta": "*É golpe: o falso empréstimo.*\nO INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.\nNinguém precisa da sua senha para pagar você.\nDesligue sem passar senha nem dados.\n*Empréstimo que você não pediu? Não passe sua senha.*"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-05",
+  "atualizado_em": "2026-12-06",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -745,6 +745,51 @@
         "card_whatsapp": "*Golpe do falso empréstimo*\nLigação ou WhatsApp oferece empréstimo descontado da aposentadoria.\nO INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.\nDesligue sem passar senha, dados ou documentos.\n*Empréstimo que você não pediu? Não passe sua senha.*"
       },
       "motivo_status": "Publicado em 04/12/2026 como golpe que continua circulando: a fila não tinha golpe novo, e as duas fontes foram abertas e aprovadas hoje."
+    },
+    {
+      "golpe": "falso-motoboy",
+      "nome": "Golpe do falso motoboy que busca o cartão em casa",
+      "adicionado_em": "2026-12-06",
+      "noticiado_em": "2026-07-01",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/minas-gerais/aposentado-entrega-cartao-a-golpistas-e-perde-quase-r-10-mil-em-bh",
+        "origem": "imprensa"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falso-motoboy",
+        "tipo": "recorrente",
+        "titulo": "Golpe do falso motoboy: nunca entregue seu cartão",
+        "como_chega": "Uma ligação de alguém que diz ser do seu banco. Ele diz que clonaram seu cartão ou que há compras suspeitas.",
+        "o_que_pedem": "Sua senha e o seu cartão. Depois, uma pessoa vai buscar o cartão na sua casa.",
+        "sinal": "O banco nunca manda ninguém buscar seu cartão em casa.",
+        "o_que_fazer": "Desligue sem entregar o cartão nem dizer a senha.",
+        "para_lembrar": "Banco não busca cartão em casa. Desligue.",
+        "fontes": [
+          {
+            "nome": "Febraban: golpe da falsa central, as várias versões (01/07/2026)",
+            "url": "https://portal.febraban.org.br/noticia/4471/pt-br/",
+            "origem": "banco",
+            "data": "2026-07-01"
+          },
+          {
+            "nome": "Febraban: golpe do falso motoboy (21/01/2025)",
+            "url": "https://portal.febraban.org.br/DetalheAntifraude/3/pt-br/",
+            "origem": "banco",
+            "data": "2025-01-21"
+          },
+          {
+            "nome": "Polícia Civil do Espírito Santo: orientação sobre o golpe do motoboy (04/08/2021)",
+            "url": "https://pc.es.gov.br/Not%C3%ADcia/policia-civil-orienta-sobre-o-golpe-do-motoboy",
+            "origem": "policia",
+            "data": "2021-08-04"
+          }
+        ],
+        "card_whatsapp": "*Golpe do falso motoboy*\nLigação de falso banco diz que clonaram seu cartão.\nDepois, alguém vai buscar o cartão na sua casa.\nO banco nunca manda buscar cartão em casa.\nDesligue sem entregar o cartão nem dizer a senha.\n*Banco não busca cartão em casa. Desligue.*"
+      }
     }
   ],
   "execucoes": [
@@ -3579,6 +3624,95 @@
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "quiz": "2026-12-05-quiz",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não trouxe golpe novo desde o 'preço no direct' (02/12); a busca-ponte do Procon de São Paulo devolveu títulos soltos, e o único golpe (código QR do Pix trocado) é de 16/09; a da Senacon não tem notícia de golpe desde 19/11. O pacote nordeste não tem página de notícias validada, e suas buscas trouxeram notas de prefeituras e de 2019. As buscas dos temas trouxeram calendários do 13º salário e orientações de aluguel de temporada de outubro e julho. A página da Anatel voltou a dar erro ao abrir (outra notícia do mesmo site; o alerta de fim de ano falha desde 02/12), e a do Procon de Goiás sobre consignado deu erro. A fila segue sem item aguardando e sem recorrente de reserva: a publicação de segunda-feira (07/12) pode sair sem alerta se a varredura não achar golpe novo nem recorrente. Nenhum alerta extra: nenhum golpe foi guardado hoje. O 'É golpe ou não?' usa o falso empréstimo publicado em 04/12, com a página do INSS reaberta hoje. O checar_fontes.py e o checar_quiz.py rodaram; o checar_alerta.py e o gerar_imagem.py não foram usados, porque nenhum alerta foi escrito."
+    },
+    {
+      "data": "2026-12-06",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 20,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte",
+        "sinal-norte",
+        "sudeste-centro-oeste",
+        "nordeste",
+        "norte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 6,
+      "aprovados": 1,
+      "resultado": "na-fila",
+      "escolhido": "falso-motoboy",
+      "motivo": "Nenhum golpe novo apareceu confirmado nos últimos 14 dias; o falso motoboy entrou na fila como golpe que continua circulando, para a publicação de segunda-feira.",
+      "decisoes": [
+        {
+          "golpe": "Falso motoboy que busca o cartão em casa (busca de recorrente de reserva)",
+          "decisao": "Na fila como recorrente, relevância 3: a Febraban mantém, em página de 01/07/2026 aberta hoje, que os bancos nunca pedem o cartão por motoboy; a página da Febraban sobre o golpe e a Polícia Civil do Espírito Santo descrevem o mesmo mecanismo e a mesma ação (desligar, não entregar o cartão); não foi publicado nas últimas 26 semanas. A orientação da Agência SP (21/10/2026) não entrou porque o site está fora da lista. O checar_fontes.py e o checar_alerta.py aprovaram.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/minas-gerais/aposentado-entrega-cartao-a-golpistas-e-perde-quase-r-10-mil-em-bh",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por mensagem de texto (SMS) com link",
+          "decisao": "Não é novo: o Metrópoles noticiou em 24/11, mas a falsa prova de vida foi publicada em 02/12, e o link por mensagem não muda o sinal nem a ação; o checar_fontes.py reprovou (JA_PUBLICADO).",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa central bancária que pede Pix para conta segura",
+          "decisao": "Não é novo: é o mesmo golpe do alerta do falso gerente, publicado em 09/11; o checar_fontes.py reprovou (JA_PUBLICADO).",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná (Polícia Civil do Paraná)",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpes-da-falsa-central-bancaria-saiba-como-se-proteger",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso advogado",
+          "decisao": "Não é novo: a Polícia Civil do Paraná noticiou prisões em 02/12, sem orientação nova, e o golpe foi publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-7-suspeitos-de-integrar-grupo-interestadual-especializado-no-golpe-do-falso",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsas ameaças de facção por mensagem, com pedido de Pix",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Paraná é de 14/10/2025, e o golpe tem relevância 2 para 60+.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/Golpes-por-mensagens-PCPR-reforca-orientacoes-populacao-sobre-falsas-ameacas",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpes de fim de ano: loja falsa, falso investimento e Pix em dobro (tema Natal e fim de ano)",
+          "decisao": "Não é novo: a página do Governo de Rondônia mostra 02/12/2026 no topo, mas o texto da Polícia Civil é de 15/12/2023.",
+          "indicado_por": {
+            "nome": "Polícia Civil de Rondônia",
+            "url": "https://rondonia.ro.gov.br/policia-civil-de-rondonia-alerta-sobre-golpes-durante-o-final-do-ano-e-como-evita-los/",
+            "origem": "policia"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não trouxe golpe novo desde o 'preço no direct' (02/12); a do Procon de São Paulo não abriu (a ferramenta pediu uma autorização que ninguém podia dar, numa execução sem acompanhamento); a da Senacon não tem notícia de golpe desde 19/11; a da Polícia Civil do Paraná só trouxe a prisão de suspeitos do falso advogado (02/12); a da Polícia Civil de Santa Catarina não trouxe golpe. As buscas dos temas trouxeram calendários do 13º salário, orientações antigas de aluguel de temporada e a página da Anatel sobre golpes de fim de ano, que voltou a dar erro ao abrir (falha desde 02/12). A reserva de recorrentes estava vazia; o falso motoboy entrou como recorrente para garantir a publicação de segunda-feira (07/12). Nenhum alerta extra: hoje não é sábado e o golpe guardado é recorrente. O checar_fontes.py e o checar_alerta.py rodaram; o gerar_imagem.py não foi usado, porque nenhum alerta foi publicado."
     }
   ],
   "correcoes": [

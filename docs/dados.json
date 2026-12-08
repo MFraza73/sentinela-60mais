@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-07",
+  "atualizado_em": "2026-12-08",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -3887,6 +3887,99 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não trouxe golpe novo (bebidas adulteradas em 03/12 e o 'preço no direct' em 02/12); a busca-ponte do Procon de São Paulo não devolveu a página de notícias, e a página de lista aberta deu erro; a busca-ponte da Senacon devolveu a página de últimas notícias do Ministério da Justiça, sem golpe novo desde 19/11; a da Polícia Civil de Goiás devolveu a página de notícias da Segurança Pública, sem golpe novo; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. As buscas dos temas trouxeram calendários do 13º salário e orientações antigas de aluguel de temporada. A nota do INSS sobre a falsa devolução dos descontos pede login. Revisão de segunda-feira: as fontes primárias dos 4 alertas mais recentes (cobrança do governo, falso parente, falsa prova de vida, falso empréstimo) foram reabertas e mantêm a orientação; nenhuma correção. A página da Febraban sobre o motoboy (DetalheAntifraude) não foi reaberta hoje: a ferramenta pediu uma autorização que ninguém podia dar; as outras duas fontes do alerta foram reabertas. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py rodaram."
+    },
+    {
+      "data": "2026-12-08",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 17,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes nos últimos 14 dias, e nenhum golpe recorrente teve orientação primária recente para entrar na reserva.",
+      "decisoes": [
+        {
+          "golpe": "Golpe do bilhete premiado",
+          "decisao": "Não entra: a Polícia Civil do Paraná orientou sobre ele em 27/11, mas é um golpe feito em pessoa, na rua, e não por meio digital ou telefone. A página da notícia não pôde ser aberta: a ferramenta pediu uma autorização que ninguém podia dar.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná (leitura direta)",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-orienta-populacao-sobre-como-identificar-e-evitar-o-golpe-do-bilhete-premiado",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa mensagem do INSS por SMS pedindo atualização cadastral e prova de vida",
+          "decisao": "Não é novo: o Metrópoles noticiou em 24/11, com nota do INSS, mas é o mesmo golpe da falsa prova de vida, publicado em 02/12.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso aluguel de casa na temporada de verão (tema Temporada de verão)",
+          "decisao": "Não entra: a orientação da Polícia Civil do Paraná é de 08/01/2026 e a do Procon de Londrina, de 27/10/2026, fora da janela de 14 dias e fora da lista de fontes; o checar_fontes.py reprovou (poucas fontes, fora da janela). Com relevância 2 para 60+, também não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná (Agência Estadual de Notícias)",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpe-do-aluguel-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa promoção de Natal de supermercado pelo WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: só a agência de checagem Boatos.org (26/11) descreve a mensagem, sem fonte primária; e o golpe do link de promoção falsa foi publicado em 20/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falsas ameaças de facção por mensagem pedindo Pix",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Paraná é de 14/10/2025, sem notícia recente, e a relevância para 60+ é 2, o que não permite entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/Golpes-por-mensagens-PCPR-reforca-orientacoes-populacao-sobre-falsas-ameacas",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "WhatsApp clonado com o pedido do código de seis números (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: nunca foi publicado e tem relevância 3, mas as orientações primárias abertas são antigas (Procon de São Paulo, 2020; Polícia Civil do Rio Grande do Sul, 2020; Ministério Público de Minas, 2021), e a da Polícia Civil de Goiás deu erro ao abrir. Falta orientação primária dos últimos 12 meses.",
+          "indicado_por": {
+            "nome": "Procon de São Paulo",
+            "url": "https://www.procon.sp.gov.br/golpe-do-whatsapp/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falsa central do banco",
+          "decisao": "Não é novo: aparece em páginas de bancos e no Metrópoles (prisão de quadrilha no Distrito Federal), mas o golpe do falso gerente do banco foi publicado em 09/11, dentro das últimas 26 semanas.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/na-mira/golpe-da-falsa-central-bancaria-causa-prejuizo-de-r-450-mil-a-idosos-do-df",
+            "origem": "imprensa"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban não trouxe golpe novo (só fiscalização do consignado em 25/11 e crime organizado em 07/12); a do Procon de Santa Catarina não trouxe golpe novo desde o 'preço no direct' (02/12); a busca-ponte do Procon de São Paulo não devolveu a primeira página de notícias e não foi lida; a da Senacon não tinha golpe novo; a da Polícia Civil de Santa Catarina trouxe só uma fraude contra empresa (07/12); na da Polícia Civil do Paraná, a busca-ponte devolveu uma página de lista com o bilhete premiado (27/11), mas a notícia não abriu: a ferramenta pediu uma autorização que ninguém podia dar. As buscas dos temas trouxeram calendários do 13º salário e orientações antigas de aluguel de temporada. A reserva de recorrentes continua com 1 item (falsa devolução dos descontos do INSS): a busca pelo WhatsApp clonado só achou orientações de 2020 e 2021. O checar_fontes.py rodou."
     }
   ],
   "correcoes": [

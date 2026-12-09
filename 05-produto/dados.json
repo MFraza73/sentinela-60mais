@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-08",
+  "atualizado_em": "2026-12-09",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -360,6 +360,41 @@
       "card_whatsapp": "*Golpe do falso motoboy*\nLigação de falso banco diz que clonaram seu cartão.\nDepois, alguém vai buscar o cartão na sua casa.\nO banco nunca manda buscar cartão em casa.\nDesligue sem entregar o cartão nem dizer a senha.\n*Banco não busca cartão em casa. Desligue.*",
       "imagem": "imagens/2026-12-07-falso-motoboy.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 7 de dezembro de 2026. Golpe do falso motoboy: nunca entregue seu cartão. O sinal: O banco nunca manda ninguém buscar seu cartão em casa. O que fazer: Desligue sem entregar o cartão nem dizer a senha. Para lembrar: Banco não busca cartão em casa. Desligue."
+    },
+    {
+      "id": "2026-12-09-falsa-devolucao-descontos-inss",
+      "golpe": "falsa-devolucao-descontos-inss",
+      "publicado_em": "2026-12-09",
+      "tipo": "recorrente",
+      "titulo": "Golpe da falsa devolução da aposentadoria: não clique no link",
+      "como_chega": "Uma mensagem com link promete devolver descontos feitos na sua aposentadoria. Ela usa o nome do Instituto Nacional do Seguro Social (INSS).",
+      "o_que_pedem": "Seus dados ou que você instale um aplicativo pelo link.",
+      "sinal": "O INSS não manda link pedindo dados e não cobra taxa para devolver dinheiro.",
+      "o_que_fazer": "Não clique no link e confira só no aplicativo Meu INSS ou no telefone 135.",
+      "para_lembrar": "Devolução do INSS? Confira só no Meu INSS.",
+      "fontes": [
+        {
+          "nome": "Ministério da Previdência Social: não caia em golpes com os descontos indevidos (atualizada em 26/10/2026)",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/marco/ultimos-dias-para-contestar-descontos-indevidos-no-seu-beneficio",
+          "origem": "orgao",
+          "data": "2026-10-26"
+        },
+        {
+          "nome": "Metrópoles: INSS alerta para golpe com aplicativo que promete reembolso de descontos (13/03/2026)",
+          "url": "https://www.metropoles.com/brasil/inss-alerta-para-golpe-com-app-que-promete-reembolso-de-descontos",
+          "origem": "imprensa",
+          "data": "2026-03-13"
+        },
+        {
+          "nome": "Governo do Brasil: golpe com aplicativo falso que promete reembolso de descontos (atualizada em 26/10/2026)",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/03/governo-do-brasil-alerta-para-golpe-com-aplicativo-falso-que-promete-reembolso-de-descontos-associativos",
+          "origem": "orgao",
+          "data": "2026-10-26"
+        }
+      ],
+      "card_whatsapp": "*Golpe da falsa devolução da aposentadoria*\nMensagem com link promete devolver descontos da aposentadoria.\nO INSS não manda link pedindo dados nem cobra taxa.\nNão clique. Confira só no Meu INSS ou no 135.\n*Devolução do INSS? Confira só no Meu INSS.*",
+      "imagem": "imagens/2026-12-09-falsa-devolucao-descontos-inss.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 9 de dezembro de 2026. Golpe da falsa devolução da aposentadoria: não clique no link. O sinal: O INSS não manda link pedindo dados e não cobra taxa para devolver dinheiro. O que fazer: Não clique no link e confira só no aplicativo Meu INSS ou no telefone 135. Para lembrar: Devolução do INSS? Confira só no Meu INSS."
     }
   ],
   "fila": [
@@ -839,7 +874,7 @@
         "url": "https://www.gov.br/inss/pt-br/noticias/golpistas-estao-abordando-aposentados-e-pensionistas-com-a-oferta-de-agilizar-devolucao-de-mensalidade-descontada-1",
         "origem": "orgao"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falsa-devolucao-descontos-inss",
         "tipo": "recorrente",
@@ -870,7 +905,8 @@
           }
         ],
         "card_whatsapp": "*Golpe da falsa devolução da aposentadoria*\nMensagem com link promete devolver descontos da aposentadoria.\nO INSS não manda link pedindo dados nem cobra taxa.\nNão clique. Confira só no Meu INSS ou no 135.\n*Devolução do INSS? Confira só no Meu INSS.*"
-      }
+      },
+      "motivo_status": "Publicado em 09/12/2026 como golpe que continua circulando: nenhum golpe novo foi confirmado, e as fontes reabertas hoje mantêm a orientação."
     }
   ],
   "execucoes": [
@@ -3980,6 +4016,109 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban não trouxe golpe novo (só fiscalização do consignado em 25/11 e crime organizado em 07/12); a do Procon de Santa Catarina não trouxe golpe novo desde o 'preço no direct' (02/12); a busca-ponte do Procon de São Paulo não devolveu a primeira página de notícias e não foi lida; a da Senacon não tinha golpe novo; a da Polícia Civil de Santa Catarina trouxe só uma fraude contra empresa (07/12); na da Polícia Civil do Paraná, a busca-ponte devolveu uma página de lista com o bilhete premiado (27/11), mas a notícia não abriu: a ferramenta pediu uma autorização que ninguém podia dar. As buscas dos temas trouxeram calendários do 13º salário e orientações antigas de aluguel de temporada. A reserva de recorrentes continua com 1 item (falsa devolução dos descontos do INSS): a busca pelo WhatsApp clonado só achou orientações de 2020 e 2021. O checar_fontes.py rodou."
+    },
+    {
+      "data": "2026-12-09",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 22,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 8,
+      "aprovados": 1,
+      "resultado": "publicado",
+      "escolhido": "falsa-devolucao-descontos-inss",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes nos últimos 14 dias; a falsa devolução dos descontos da aposentadoria, golpe que continua circulando, era o único item da fila e saiu como alerta de quarta-feira.",
+      "decisoes": [
+        {
+          "golpe": "Falsa devolução dos descontos da aposentadoria (fila, recorrente)",
+          "decisao": "Publicado como golpe que continua circulando: era o único item da fila e nenhum golpe novo foi confirmado. As três fontes foram reabertas hoje: o Ministério da Previdência (atualizada em 26/10/2026) mantém que o INSS não manda links pedindo dados nem cobra taxas; a Secretaria de Comunicação (atualizada em 26/10/2026) e o Metrópoles (13/03/2026) mantêm a orientação de usar só o Meu INSS e o 135. O checar_fontes.py e o checar_alerta.py aprovaram. Não repete o último alerta: o de segunda foi do falso motoboy, por ligação.",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/noticias/golpistas-estao-abordando-aposentados-e-pensionistas-com-a-oferta-de-agilizar-devolucao-de-mensalidade-descontada-1",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso advogado que liga dizendo que o nome está numa lista de benefícios negados",
+          "decisao": "Não é novo: a nota do INSS foi publicada em 2024 e atualizada em 28/10/2026, sem notícia recente, e o golpe do falso advogado foi publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-segurados-para-nova-modalidade-de-tentativa-de-golpe-3",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso servidor do INSS que visita a casa para fazer prova de vida",
+          "decisao": "Não entra: o golpe é feito em visita à casa, não por meio digital ou telefone; a nota do INSS é de 2024, atualizada em 28/10/2026.",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/noticias/cuidado-falsarios-estao-se-passando-por-servidores-do-inss",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa promessa de devolução de descontos por telefone e WhatsApp",
+          "decisao": "Não é candidato separado: é o mesmo golpe do item da fila, publicado hoje; a reportagem da CNN Brasil é de 25/04/2025.",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/financas/golpe-do-inss-aposentados-sao-alvo-de-falsas-promessas-de-devolucao/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsos agentes de saúde e falsos planos de saúde contra idoso",
+          "decisao": "Não entra: o golpe é feito pessoalmente, não por meio digital ou telefone, e só um site fora da lista noticia (07/12), sem orientação de fonte primária.",
+          "indicado_por": {
+            "nome": "Dourados News",
+            "url": "https://www.douradosnews.com.br/policia/2026/12/07/com-jalecos-e-falsos-planos-de-saude-trio-e-preso-por-golpe-contra-idoso-em-ms.html",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Cobrança por serviço de aposentadoria que nunca é feito (mutirão da polícia para idosos)",
+          "decisao": "Não entra: é caso individual, sem meio digital descrito e sem orientação ao público; só um site fora da lista noticia (05/12).",
+          "indicado_por": {
+            "nome": "Brasil em Folhas",
+            "url": "https://brasilemfolhas.com.br/2026/12/policia-civil-faz-mutirao-para-idosos-vitimas-de-golpe/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Boleto falso da conta de luz por mensagem (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a orientação da Polícia Civil de Goiás tem atualização em 21/10/2026, mas o texto parece mais antigo, sem segunda fonte aberta hoje, e a relevância para 60+ é 2; o recorrente exige 3.",
+          "indicado_por": {
+            "nome": "Polícia Civil de Goiás",
+            "url": "https://goias.gov.br/abc/delegado-explica-como-fazer-para-nao-cair-em-golpe-do-falso-boleto/",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpes nas compras de fim de ano (tema Natal e fim de ano)",
+          "decisao": "Não é novo: a orientação primária aberta, do Procon de Goiás, é de 14/12/2020, e a busca na imprensa só trouxe reportagens sem fonte primária recente.",
+          "indicado_por": {
+            "nome": "Procon de Goiás",
+            "url": "https://goias.gov.br/seguranca/procon-goias-orienta-consumidores-sobre-golpes-mais-comuns-no-fim-de-ano-e-como-evita-los/",
+            "origem": "procon"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não trouxe golpe novo (combustível adulterado em 08/12, bebidas adulteradas em 03/12, 'preço no direct' em 02/12); a busca-ponte do Procon de São Paulo devolveu a página inicial, com títulos sem golpe novo; a da Senacon devolveu uma cópia guardada de 02/12, sem golpe novo. Nordeste não tem página regional validada. As buscas dos temas trouxeram calendários do 13º salário e orientações antigas de aluguel de temporada. A página do Procon da Paraíba não abriu (regras de acesso ilegíveis). A primeira tentativa de reabrir as fontes do item da fila foi recusada por falta de autorização; as páginas abriram depois de buscas-ponte. Revisão de quarta: as fontes do alerta do falso motoboy (Febraban, 01/07/2026; Polícia Civil do Espírito Santo, 2021) foram reabertas e mantêm a orientação; nenhuma correção. Com esta publicação, a fila e a reserva de recorrentes ficaram vazias: se nenhum golpe for confirmado até sexta, a publicação pode sair sem alerta. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py rodaram."
     }
   ],
   "correcoes": [

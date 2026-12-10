@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-09",
+  "atualizado_em": "2026-12-10",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -4119,6 +4119,100 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não trouxe golpe novo (combustível adulterado em 08/12, bebidas adulteradas em 03/12, 'preço no direct' em 02/12); a busca-ponte do Procon de São Paulo devolveu a página inicial, com títulos sem golpe novo; a da Senacon devolveu uma cópia guardada de 02/12, sem golpe novo. Nordeste não tem página regional validada. As buscas dos temas trouxeram calendários do 13º salário e orientações antigas de aluguel de temporada. A página do Procon da Paraíba não abriu (regras de acesso ilegíveis). A primeira tentativa de reabrir as fontes do item da fila foi recusada por falta de autorização; as páginas abriram depois de buscas-ponte. Revisão de quarta: as fontes do alerta do falso motoboy (Febraban, 01/07/2026; Polícia Civil do Espírito Santo, 2021) foram reabertas e mantêm a orientação; nenhuma correção. Com esta publicação, a fila e a reserva de recorrentes ficaram vazias: se nenhum golpe for confirmado até sexta, a publicação pode sair sem alerta. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py rodaram."
+    },
+    {
+      "data": "2026-12-10",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 22,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "norte",
+        "recorte",
+        "sinal-norte",
+        "sudeste-centro-oeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes nos últimos 14 dias, e a busca de um golpe recorrente para a reserva não achou orientação primária dos últimos 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Falso parente, falso funcionário do INSS e falso funcionário do banco contra idosos",
+          "decisao": "Não é novo: o Procon do Acre orientou em 04/12/2026, mas os três golpes já saíram como alerta (falso gerente em 09/11, falso parente em 30/11, falsa prova de vida em 02/12).",
+          "indicado_por": {
+            "nome": "Procon do Acre (Agência de Notícias do Acre)",
+            "url": "https://agencia.ac.gov.br/procon-ac-orienta-populacao-idosa-sobre-direitos-do-consumidor-e-prevencao-de-golpes/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso sequestro por ligação, com dinheiro, joias e cartões recolhidos na porta de casa",
+          "decisao": "Não é novo nem confirmado: o Metrópoles noticiou hoje a operação da Polícia Civil do Paraná contra o grupo, sem orientação ao público; o golpe do falso sequestro saiu em 18/11.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/grupo-que-movimentou-r-100-milhoes-extorquindo-idosos-e-alvo-de-operacao",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Links falsos para consultar indenização do INSS",
+          "decisao": "Não é novo: é o mesmo golpe da falsa devolução dos descontos da aposentadoria, publicado ontem; a nota do INSS é de 2025, atualizada em 26/10/2026. O checar_fontes.py reprovou (JA_PUBLICADO, fora da janela).",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/noticias/noticias/links-falsos-estao-circulando-nas-redes-sociais-com-a-promessa-de-consultar-suposto-direito-de-segurados-do-inss-a-indenizacao",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso atendente do Procon pelo WhatsApp oferecendo mediação",
+          "decisao": "Não é novo: a nota do Procon do Acre é de 29/10/2025, sem notícia recente, e a relevância para 60+ é 2.",
+          "indicado_por": {
+            "nome": "Procon do Acre (Agência de Notícias do Acre)",
+            "url": "https://agencia.ac.gov.br/procon-alerta-consumidores-sobre-golpes-por-whatsapp-envolvendo-falsos-servidores/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal de supermercado por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: só a agência de checagem Boatos.org descreve a mensagem, sem fonte primária; é o mesmo golpe avaliado desde 24/11.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "QR code do Pix trocado em compras pela internet",
+          "decisao": "Não é novo: a orientação do Procon de São Paulo é de 16/09/2026, fora da janela de 14 dias, e a relevância para 60+ é 2, o que não permite entrar como recorrente. O checar_fontes.py reprovou (poucas fontes, fora da janela).",
+          "indicado_por": {
+            "nome": "Procon de São Paulo",
+            "url": "https://www.procon.sp.gov.br/procon-sp-orienta-consumidores-sobre-novo-golpe-que-altera-qr-code-do-pix-em-compras-online/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "WhatsApp clonado com o pedido do código de seis números (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a CNN Brasil (12/11/2026) descreve a variação da votação falsa, mas só com um especialista, sem fonte primária; as orientações primárias abertas são antigas (Febraban, 21/01/2025; Polícia Civil do Acre, 2021; Polícia Civil de Goiás, 2019; Polícia Civil do Rio Grande do Sul, 2020). O checar_fontes.py reprovou (ORIENTACAO_VENCIDA).",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/golpe-usa-votacao-falsa-para-assumir-contas-do-whatsapp/",
+            "origem": "imprensa"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não abriu (a ferramenta não conseguiu ler as regras de acesso do site, robots.txt), nem a página 'Golpes de verão' do mesmo Procon; a do Procon de São Paulo trouxe só orientação de viagem para idosos e estágio, sem golpe novo; a da Senacon veio de uma cópia guardada de 02/12, sem golpe novo. O pacote norte não tem página de notícias validada e só devolveu páginas antigas, salvo a orientação do Procon do Acre de 04/12 sobre golpes já publicados. As buscas dos temas (13º salário, temporada de verão, Natal) trouxeram calendários de pagamento e páginas antigas. A fila está vazia e sem recorrente de reserva: o alerta de sexta-feira corre o risco de não sair. O checar_fontes.py rodou; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (nenhum alerta escrito, sem quiz, sem imagem)."
     }
   ],
   "correcoes": [

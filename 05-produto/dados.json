@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-11",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -395,6 +395,41 @@
       "card_whatsapp": "*Golpe da falsa devolução da aposentadoria*\nMensagem com link promete devolver descontos da aposentadoria.\nO INSS não manda link pedindo dados nem cobra taxa.\nNão clique. Confira só no Meu INSS ou no 135.\n*Devolução do INSS? Confira só no Meu INSS.*",
       "imagem": "imagens/2026-12-09-falsa-devolucao-descontos-inss.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 9 de dezembro de 2026. Golpe da falsa devolução da aposentadoria: não clique no link. O sinal: O INSS não manda link pedindo dados e não cobra taxa para devolver dinheiro. O que fazer: Não clique no link e confira só no aplicativo Meu INSS ou no telefone 135. Para lembrar: Devolução do INSS? Confira só no Meu INSS."
+    },
+    {
+      "id": "2026-12-11-mao-fantasma",
+      "publicado_em": "2026-12-11",
+      "golpe": "mao-fantasma",
+      "titulo": "Golpe da mão fantasma: não instale aplicativo a pedido de quem liga",
+      "como_chega": "Uma ligação de alguém que diz ser do seu banco. Ele fala de um problema de segurança na sua conta.",
+      "o_que_pedem": "Que você instale um aplicativo no celular. Com ele, o golpista mexe na sua conta de longe.",
+      "sinal": "O banco não pede para você instalar aplicativo durante uma ligação.",
+      "o_que_fazer": "Desligue sem instalar nada e procure o banco pelo telefone do site.",
+      "para_lembrar": "Pediram para instalar aplicativo? Desligue.",
+      "fontes": [
+        {
+          "nome": "PCPR alerta para golpes da falsa central bancária — Polícia Civil do Paraná, na Agência Estadual de Notícias (16/10/2026)",
+          "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpes-da-falsa-central-bancaria-saiba-como-se-proteger",
+          "origem": "policia",
+          "data": "2026-10-16"
+        },
+        {
+          "nome": "Como se proteger do golpe da falsa central de atendimento — Blog do Nubank (atualizado em 17/08/2026)",
+          "url": "https://blog.nubank.com.br/golpe-da-falsa-central-de-atendimento/",
+          "origem": "banco",
+          "data": "2026-08-17"
+        },
+        {
+          "nome": "5 golpes de pagamento que estão em alta — Correio Braziliense (28/07/2026)",
+          "url": "https://www.correiobraziliense.com.br/aqui/2026/07/28/5-golpes-de-pagamento-que-estao-em-alta-veja/",
+          "origem": "imprensa",
+          "data": "2026-07-28"
+        }
+      ],
+      "card_whatsapp": "*Golpe da mão fantasma*\nAlguém liga dizendo ser do seu banco e pede para você instalar um aplicativo.\nCom o aplicativo, o golpista mexe na sua conta de longe.\nO banco não pede isso. Desligue sem instalar nada e procure o banco pelo telefone do site.\n*Pediram para instalar aplicativo? Desligue.*",
+      "tipo": "recorrente",
+      "imagem": "imagens/2026-12-11-mao-fantasma.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 11 de dezembro de 2026. Golpe da mão fantasma: não instale aplicativo a pedido de quem liga. O sinal: O banco não pede para você instalar aplicativo durante uma ligação. O que fazer: Desligue sem instalar nada e procure o banco pelo telefone do site. Para lembrar: Pediram para instalar aplicativo? Desligue."
     }
   ],
   "fila": [
@@ -907,6 +942,52 @@
         "card_whatsapp": "*Golpe da falsa devolução da aposentadoria*\nMensagem com link promete devolver descontos da aposentadoria.\nO INSS não manda link pedindo dados nem cobra taxa.\nNão clique. Confira só no Meu INSS ou no 135.\n*Devolução do INSS? Confira só no Meu INSS.*"
       },
       "motivo_status": "Publicado em 09/12/2026 como golpe que continua circulando: nenhum golpe novo foi confirmado, e as fontes reabertas hoje mantêm a orientação."
+    },
+    {
+      "golpe": "mao-fantasma",
+      "nome": "Golpe da mão fantasma: falso atendente do banco pede para instalar aplicativo",
+      "adicionado_em": "2026-12-11",
+      "noticiado_em": "2026-10-16",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "Metrópoles",
+        "url": "https://www.metropoles.com/sao-paulo/mao-fantasma-homem-preso-sp-golpe",
+        "origem": "imprensa"
+      },
+      "status": "publicado",
+      "motivo_status": "Publicado em 11/12/2026 como golpe que continua circulando: a fila estava vazia, nenhum golpe novo foi confirmado, e as fontes abertas hoje passaram no checar_fontes.py.",
+      "alerta": {
+        "golpe": "mao-fantasma",
+        "titulo": "Golpe da mão fantasma: não instale aplicativo a pedido de quem liga",
+        "como_chega": "Uma ligação de alguém que diz ser do seu banco. Ele fala de um problema de segurança na sua conta.",
+        "o_que_pedem": "Que você instale um aplicativo no celular. Com ele, o golpista mexe na sua conta de longe.",
+        "sinal": "O banco não pede para você instalar aplicativo durante uma ligação.",
+        "o_que_fazer": "Desligue sem instalar nada e procure o banco pelo telefone do site.",
+        "para_lembrar": "Pediram para instalar aplicativo? Desligue.",
+        "fontes": [
+          {
+            "nome": "PCPR alerta para golpes da falsa central bancária — Polícia Civil do Paraná, na Agência Estadual de Notícias (16/10/2026)",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpes-da-falsa-central-bancaria-saiba-como-se-proteger",
+            "origem": "policia",
+            "data": "2026-10-16"
+          },
+          {
+            "nome": "Como se proteger do golpe da falsa central de atendimento — Blog do Nubank (atualizado em 17/08/2026)",
+            "url": "https://blog.nubank.com.br/golpe-da-falsa-central-de-atendimento/",
+            "origem": "banco",
+            "data": "2026-08-17"
+          },
+          {
+            "nome": "5 golpes de pagamento que estão em alta — Correio Braziliense (28/07/2026)",
+            "url": "https://www.correiobraziliense.com.br/aqui/2026/07/28/5-golpes-de-pagamento-que-estao-em-alta-veja/",
+            "origem": "imprensa",
+            "data": "2026-07-28"
+          }
+        ],
+        "card_whatsapp": "*Golpe da mão fantasma*\nAlguém liga dizendo ser do seu banco e pede para você instalar um aplicativo.\nCom o aplicativo, o golpista mexe na sua conta de longe.\nO banco não pede isso. Desligue sem instalar nada e procure o banco pelo telefone do site.\n*Pediram para instalar aplicativo? Desligue.*",
+        "tipo": "recorrente"
+      }
     }
   ],
   "execucoes": [
@@ -4213,6 +4294,105 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não abriu (a ferramenta não conseguiu ler as regras de acesso do site, robots.txt), nem a página 'Golpes de verão' do mesmo Procon; a do Procon de São Paulo trouxe só orientação de viagem para idosos e estágio, sem golpe novo; a da Senacon veio de uma cópia guardada de 02/12, sem golpe novo. O pacote norte não tem página de notícias validada e só devolveu páginas antigas, salvo a orientação do Procon do Acre de 04/12 sobre golpes já publicados. As buscas dos temas (13º salário, temporada de verão, Natal) trouxeram calendários de pagamento e páginas antigas. A fila está vazia e sem recorrente de reserva: o alerta de sexta-feira corre o risco de não sair. O checar_fontes.py rodou; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (nenhum alerta escrito, sem quiz, sem imagem)."
+    },
+    {
+      "data": "2026-12-11",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 28,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil de Goiás"
+      ],
+      "candidatos": 7,
+      "aprovados": 1,
+      "resultado": "publicado",
+      "escolhido": "mao-fantasma",
+      "motivo": "Sem golpe novo confirmado e com a fila vazia, o agente achou um golpe que continua circulando, com orientação primária de 16/10/2026, e o publicou.",
+      "decisoes": [
+        {
+          "golpe": "Golpe da mão fantasma: falso atendente do banco pede para instalar aplicativo (recorrente, publicado)",
+          "decisao": "Publicado como golpe que continua circulando: a fila estava vazia e nenhum golpe novo foi confirmado. É golpe por ligação, com relevância 3, nunca publicado; muda o sinal do alerta do falso gerente (09/11), que tratava do Pix para conta segura. A Polícia Civil do Paraná (16/10/2026) manda desconfiar do pedido para instalar aplicativo e procurar o banco pelos canais oficiais; o blog do Nubank (atualizado em 17/08/2026) e o Correio Braziliense (28/07/2026) dizem o mesmo. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram. Não repete o último alerta, que foi do INSS por mensagem.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/sao-paulo/mao-fantasma-homem-preso-sp-golpe",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Golpe do falso médico, que liga para a família de paciente internado pedindo Pix",
+          "decisao": "Não está confirmado: as notícias recentes são da Polícia Civil de Mato Grosso e da Polícia Civil do Distrito Federal, que a ferramenta não abre; a orientação primária aberta (Polícia Civil do Rio Grande do Sul) é de 02/12/2025, fora dos 12 meses, e não traz ação de proteção.",
+          "indicado_por": {
+            "nome": "Polícia Civil de Mato Grosso",
+            "url": "https://www.pjc.mt.gov.br/en/w/pol%C3%ADcia-civil-cumpre-mandados-contra-grupo-criminoso-especializado-no-golpe-do-falso-m%C3%A9dico",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso aluguel de temporada (tema Temporada de verão)",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Paraná é de 08/01/2026 e a do Procon de Londrina (fora da lista) é de 27/10/2026, sem notícia nos últimos 14 dias; com relevância 2 para 60+, não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa taxa de entrega de encomenda (tema Natal e fim de ano)",
+          "decisao": "Não é novo: o alerta dos Correios na Agência Brasil e na CNN Brasil é de 2024, e a busca no gov.br não trouxe orientação recente.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-08/correios-alertam-sobre-golpe-cobrando-taxa-para-retirar-encomenda",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Golpes de compras de fim de ano (Procon Goiás e Polícia Civil do Espírito Santo)",
+          "decisao": "Não é novo: as páginas abertas são de 14/12/2020 e 21/12/2021 e tratam de golpes já publicados (falso motoboy, boleto falso).",
+          "indicado_por": {
+            "nome": "Procon Goiás",
+            "url": "https://goias.gov.br/seguranca/procon-goias-orienta-consumidores-sobre-golpes-mais-comuns-no-fim-de-ano-e-como-evita-los/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal de supermercado por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falsas ameaças de facção por mensagem, com pedido de Pix",
+          "decisao": "Não é novo nem serve como recorrente: a orientação da Polícia Civil do Paraná é de 14/10/2025, fora dos 12 meses, e a relevância para 60+ é 2.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/Golpes-por-mensagens-PCPR-reforca-orientacoes-populacao-sobre-falsas-ameacas",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Revisão do alerta de 09/12 (falsa devolução dos descontos da aposentadoria)",
+          "decisao": "Sem correção: o Ministério da Previdência e a Secretaria de Comunicação (ambos atualizados em 26/10/2026) e o Metrópoles (13/03/2026) seguem no ar com a mesma orientação: o INSS não manda link pedindo dados e os canais são o Meu INSS e o 135.",
+          "indicado_por": ""
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não abriu (a ferramenta não conseguiu ler as regras de acesso do site, robots.txt); a do Procon de São Paulo trouxe só preço do prato feito, viagens de idosos e estágio; a da Senacon veio de uma cópia guardada de 02/12, sem golpe novo; a da segurança pública de Goiás (Polícia Civil) trouxe notícias até 27/11, sem golpe; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. As páginas da Febraban sobre golpes (notícias 4318 e 4471) não abriram (robots.txt), e as da Polícia Civil de Mato Grosso e da Polícia Civil do Distrito Federal também não. As buscas dos temas trouxeram calendários do 13º e páginas antigas. A fila fica sem recorrente de reserva para segunda-feira. Os quatro scripts rodaram."
     }
   ],
   "correcoes": [

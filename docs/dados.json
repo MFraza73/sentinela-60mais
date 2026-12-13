@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-13",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -987,6 +987,47 @@
         ],
         "card_whatsapp": "*Golpe da mão fantasma*\nAlguém liga dizendo ser do seu banco e pede para você instalar um aplicativo.\nCom o aplicativo, o golpista mexe na sua conta de longe.\nO banco não pede isso. Desligue sem instalar nada e procure o banco pelo telefone do site.\n*Pediram para instalar aplicativo? Desligue.*",
         "tipo": "recorrente"
+      }
+    },
+    {
+      "golpe": "falsa-taxa-encomenda",
+      "nome": "Falsa taxa de encomenda: mensagem que imita os Correios ou a Receita pede pagamento por link",
+      "adicionado_em": "2026-12-13",
+      "noticiado_em": "2026-10-27",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "tema": "Natal e fim de ano",
+      "indicado_por": {
+        "nome": "Golpe via SMS — Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/e-golpe/golpe-por-carta",
+        "origem": "orgao"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falsa-taxa-encomenda",
+        "titulo": "Falsa taxa de encomenda: não pague pelo link da mensagem",
+        "como_chega": "Uma mensagem de texto ou de WhatsApp que imita os Correios ou a Receita Federal. Ela diz que sua encomenda está parada.",
+        "o_que_pedem": "Que você pague uma taxa pequena por um link, com Pix, boleto ou cartão.",
+        "sinal": "A mensagem traz um link para pagar. Ela pode até mostrar seu nome e seu CPF certos.",
+        "o_que_fazer": "Não clique no link. Confira a encomenda só no site ou no aplicativo oficial dos Correios.",
+        "para_lembrar": "Taxa de encomenda por link? Não pague.",
+        "fontes": [
+          {
+            "nome": "Golpe via SMS — Receita Federal (atualizado em 27/10/2026)",
+            "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/e-golpe/golpe-por-carta",
+            "origem": "orgao",
+            "data": "2026-10-27"
+          },
+          {
+            "nome": "Golpe usa nome dos Correios para roubar dados e dinheiro — Metrópoles (24/08/2024)",
+            "url": "https://www.metropoles.com/brasil/golpe-usa-nome-dos-correios-para-roubar-dados-e-dinheiro-entenda",
+            "origem": "imprensa",
+            "data": "2024-08-24"
+          }
+        ],
+        "card_whatsapp": "*Falsa taxa de encomenda*\nChega uma mensagem que imita os Correios ou a Receita Federal.\nEla diz que sua encomenda está parada e traz um link para pagar uma taxa.\nNão clique. Confira a encomenda só no site ou no aplicativo oficial dos Correios.\n*Taxa de encomenda por link? Não pague.*",
+        "tipo": "recorrente",
+        "tema": "Natal e fim de ano"
       }
     }
   ],
@@ -4393,6 +4434,101 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas; a do Procon de Santa Catarina não abriu (a ferramenta não conseguiu ler as regras de acesso do site, robots.txt); a do Procon de São Paulo trouxe só preço do prato feito, viagens de idosos e estágio; a da Senacon veio de uma cópia guardada de 02/12, sem golpe novo; a da segurança pública de Goiás (Polícia Civil) trouxe notícias até 27/11, sem golpe; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. As páginas da Febraban sobre golpes (notícias 4318 e 4471) não abriram (robots.txt), e as da Polícia Civil de Mato Grosso e da Polícia Civil do Distrito Federal também não. As buscas dos temas trouxeram calendários do 13º e páginas antigas. A fila fica sem recorrente de reserva para segunda-feira. Os quatro scripts rodaram."
+    },
+    {
+      "data": "2026-12-13",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 23,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte",
+        "sinal-norte",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 7,
+      "aprovados": 1,
+      "resultado": "na-fila",
+      "escolhido": "falsa-taxa-encomenda",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes nos últimos 14 dias; a busca de reserva achou a falsa taxa de encomenda, golpe que continua circulando e é da época do Natal, com orientação da Receita Federal de 27/10/2026, e o guardou na fila.",
+      "decisoes": [
+        {
+          "golpe": "Falsa taxa de encomenda por mensagem com link (busca de recorrente de reserva, tema Natal e fim de ano)",
+          "decisao": "Guardado na fila como golpe que continua circulando, com o tema Natal e fim de ano: é golpe por mensagem de texto e WhatsApp ligado à entrega em casa, com relevância 3 na época das compras de Natal, e nunca foi publicado. A Receita Federal (página atualizada em 27/10/2026) manda não clicar no link nem pagar por ele e diz que a cobrança dos Correios só sai no site ou no aplicativo oficial; o Metrópoles (24/08/2024), com a nota dos Correios, dá a mesma orientação. O checar_fontes.py e o checar_alerta.py aprovaram.",
+          "indicado_por": {
+            "nome": "Golpe via SMS — Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/e-golpe/golpe-por-carta",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por ligação, link e visita (INSS na Agência Brasil, 10/12/2026)",
+          "decisao": "Não é novo: o golpe da falsa prova de vida saiu como alerta em 02/12, e a nota do INSS repete o mesmo sinal e a mesma ação (o INSS não liga nem manda link; use o Meu INSS ou o 135).",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso sequestro por ligação contra idosos, com sacolas recolhidas na porta (operação da Polícia Civil do Paraná, 10/12/2026)",
+          "decisao": "Não é novo nem traz orientação: a nota da operação não orienta o público, e o golpe do falso sequestro saiu como alerta em 18/11.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-10-suspeitos-de-extorquir-idosos-grupo-criminoso-movimentou-R-100-milhoes",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpes nas compras de Natal de última hora (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil de dezembro não abriu (limite de acessos do serviço de leitura, duas tentativas), e as páginas de Procon abertas são antigas (Procon-MPMG, 09/12/2025) ou não descrevem golpe.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal de loja por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, agora também com uma marca de chocolates, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/cacau-show-esta-dando-caixa-de-presente-de-natal-para-quem-responder-a-um-questionario.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada com o nome da Defensoria Pública da União",
+          "decisao": "Não confirmado: só um jornal fora da lista noticia (dezembro de 2026); a busca no gov.br não trouxe nota da Defensoria nem de outra fonte primária, e a relevância para 60+ é 2.",
+          "indicado_por": {
+            "nome": "Jornal do Brasil",
+            "url": "https://www.jb.com.br/brasil/policia/2026/12/1061820-golpe-usa-nome-da-dpu-em-falsas-audiencias-por-videochamada.html",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso aluguel de temporada (tema Temporada de verão)",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Paraná continua sendo a de 08/01/2026, sem notícia nos últimos 14 dias; com relevância 2 para 60+, não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas (cópia guardada de 12/12); a do Procon de Santa Catarina não abriu (a ferramenta não conseguiu ler as regras de acesso do site, robots.txt), pela quarta execução seguida; a do Procon de São Paulo trouxe só viagens de idosos e pesquisas de preço; a da Senacon veio de uma cópia guardada de 01/12, sem golpe novo; a da Polícia Civil do Paraná trouxe operações de 08/12 a 11/12, sem orientação ao público; a da Polícia Civil de Santa Catarina trouxe notícias até 11/12, sem golpe. A reportagem da Agência Brasil sobre as compras de Natal não abriu por limite de acessos do serviço de leitura (duas tentativas). As buscas dos temas trouxeram calendários do 13º e orientações antigas de aluguel de temporada. Não há execução registrada em 12/12 (sábado): a varredura e o 'É golpe ou não?' desta semana não saíram. A fila volta a ter um recorrente de reserva para a segunda-feira. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (domingo, sem quiz e sem alerta publicado)."
     }
   ],
   "correcoes": [

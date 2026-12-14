@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-14",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -430,6 +430,36 @@
       "tipo": "recorrente",
       "imagem": "imagens/2026-12-11-mao-fantasma.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 11 de dezembro de 2026. Golpe da mão fantasma: não instale aplicativo a pedido de quem liga. O sinal: O banco não pede para você instalar aplicativo durante uma ligação. O que fazer: Desligue sem instalar nada e procure o banco pelo telefone do site. Para lembrar: Pediram para instalar aplicativo? Desligue."
+    },
+    {
+      "id": "2026-12-14-falsa-taxa-encomenda",
+      "publicado_em": "2026-12-14",
+      "golpe": "falsa-taxa-encomenda",
+      "titulo": "Falsa taxa de encomenda: não pague pelo link da mensagem",
+      "como_chega": "Uma mensagem de texto ou de WhatsApp que imita os Correios ou a Receita Federal. Ela diz que sua encomenda está parada.",
+      "o_que_pedem": "Que você pague uma taxa pequena por um link, com Pix, boleto ou cartão.",
+      "sinal": "A mensagem traz um link para pagar. Ela pode até mostrar seu nome e seu CPF certos.",
+      "o_que_fazer": "Não clique no link. Confira a encomenda só no site ou no aplicativo oficial dos Correios.",
+      "para_lembrar": "Taxa de encomenda por link? Não pague.",
+      "fontes": [
+        {
+          "nome": "Golpe via SMS — Receita Federal (atualizado em 27/10/2026)",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/e-golpe/golpe-por-carta",
+          "origem": "orgao",
+          "data": "2026-10-27"
+        },
+        {
+          "nome": "Golpe usa nome dos Correios para roubar dados e dinheiro — Metrópoles (24/08/2024)",
+          "url": "https://www.metropoles.com/brasil/golpe-usa-nome-dos-correios-para-roubar-dados-e-dinheiro-entenda",
+          "origem": "imprensa",
+          "data": "2024-08-24"
+        }
+      ],
+      "card_whatsapp": "*Falsa taxa de encomenda*\nChega uma mensagem que imita os Correios ou a Receita Federal.\nEla diz que sua encomenda está parada e traz um link para pagar uma taxa.\nNão clique. Confira a encomenda só no site ou no aplicativo oficial dos Correios.\n*Taxa de encomenda por link? Não pague.*",
+      "tipo": "recorrente",
+      "tema": "Natal e fim de ano",
+      "imagem": "imagens/2026-12-14-falsa-taxa-encomenda.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 14 de dezembro de 2026. Falsa taxa de encomenda: não pague pelo link da mensagem. O sinal: A mensagem traz um link para pagar. Ela pode até mostrar seu nome e seu CPF certos. O que fazer: Não clique no link. Confira a encomenda só no site ou no aplicativo oficial dos Correios. Para lembrar: Taxa de encomenda por link? Não pague."
     }
   ],
   "fila": [
@@ -1002,7 +1032,7 @@
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/e-golpe/golpe-por-carta",
         "origem": "orgao"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falsa-taxa-encomenda",
         "titulo": "Falsa taxa de encomenda: não pague pelo link da mensagem",
@@ -1028,7 +1058,8 @@
         "card_whatsapp": "*Falsa taxa de encomenda*\nChega uma mensagem que imita os Correios ou a Receita Federal.\nEla diz que sua encomenda está parada e traz um link para pagar uma taxa.\nNão clique. Confira a encomenda só no site ou no aplicativo oficial dos Correios.\n*Taxa de encomenda por link? Não pague.*",
         "tipo": "recorrente",
         "tema": "Natal e fim de ano"
-      }
+      },
+      "motivo_status": "Publicado em 14/12/2026 como golpe que continua circulando, da época do Natal: não havia golpe novo confirmado na fila."
     }
   ],
   "execucoes": [
@@ -4529,6 +4560,108 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban abriu sem a lista e sem datas (cópia guardada de 12/12); a do Procon de Santa Catarina não abriu (a ferramenta não conseguiu ler as regras de acesso do site, robots.txt), pela quarta execução seguida; a do Procon de São Paulo trouxe só viagens de idosos e pesquisas de preço; a da Senacon veio de uma cópia guardada de 01/12, sem golpe novo; a da Polícia Civil do Paraná trouxe operações de 08/12 a 11/12, sem orientação ao público; a da Polícia Civil de Santa Catarina trouxe notícias até 11/12, sem golpe. A reportagem da Agência Brasil sobre as compras de Natal não abriu por limite de acessos do serviço de leitura (duas tentativas). As buscas dos temas trouxeram calendários do 13º e orientações antigas de aluguel de temporada. Não há execução registrada em 12/12 (sábado): a varredura e o 'É golpe ou não?' desta semana não saíram. A fila volta a ter um recorrente de reserva para a segunda-feira. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (domingo, sem quiz e sem alerta publicado)."
+    },
+    {
+      "data": "2026-12-14",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 27,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "publicado",
+      "escolhido": "falsa-taxa-encomenda",
+      "motivo": "Sem golpe novo confirmado, o agente publicou o golpe que estava na fila: a falsa taxa de encomenda, que continua circulando e é da época do Natal, com orientação da Receita Federal atualizada em 27/10/2026.",
+      "decisoes": [
+        {
+          "golpe": "Falsa taxa de encomenda por mensagem com link (fila, recorrente, tema Natal e fim de ano)",
+          "decisao": "Publicado: era o único item da fila e não havia golpe novo confirmado. As duas fontes foram abertas de novo hoje: a Receita Federal (atualizada em 27/10/2026) diz que a Receita, as lojas e os Correios nunca mandam link de pagamento por SMS e que a cobrança dos Correios só se paga no site oficial; o Metrópoles (24/08/2024) traz a nota dos Correios com a mesma orientação. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram. Não repete o último alerta, que foi de ligação do falso banco.",
+          "indicado_por": {
+            "nome": "Golpe via SMS — Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/e-golpe/golpe-por-carta",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Golpe da ajuda e da troca de cartão no caixa eletrônico (Febraban, 10/12/2026)",
+          "decisao": "Não entra: é golpe presencial, feito na frente do caixa eletrônico, e não por meio digital ou telefone (pergunta 1). A nota da Febraban não abriu (a ferramenta não liberou o endereço) e foi lida só pelo resumo da página inicial.",
+          "indicado_por": {
+            "nome": "Febraban",
+            "url": "https://portal.febraban.org.br/noticia/4539/pt-br/",
+            "origem": "banco"
+          }
+        },
+        {
+          "golpe": "SMS de falsa prova de vida com link para atualização cadastral do INSS",
+          "decisao": "Não é novo: o Metrópoles noticiou em 24/11/2026 com a orientação do INSS, mas o golpe da falsa prova de vida saiu como alerta em 02/12, com o mesmo sinal e a mesma ação (o INSS não manda link; use o Meu INSS ou o 135).",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso advogado que liga dizendo que o benefício do INSS foi negado",
+          "decisao": "Não é novo: a nota do INSS é de 2024 (atualizada em 28/10/2026), e o golpe do falso advogado saiu como alerta em 23/11.",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-segurados-para-nova-modalidade-de-tentativa-de-golpe-3",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Golpes digitais nas compras de Natal (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil de dezembro não abriu de novo (limite de acessos do serviço de leitura, duas tentativas), e a página da Anatel sobre golpes de fim de ano deu erro ao abrir.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal de supermercado por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Clonagem do WhatsApp com pedido do código de verificação (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: as orientações primárias abertas (Polícia Civil do Rio Grande do Sul, 02/06/2020, e Goiás, 29/01/2021) têm mais de 12 meses.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Rio Grande do Sul",
+            "url": "https://www.pc.rs.gov.br/policia-civil-alerta-para-aumento-nos-crimes-de-estelionato-envolvem-fraude-engenharia-social-e-ma-fe",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpe do cartão de crédito com resgate de valores (Procon de Mato Grosso, pacote de sinal)",
+          "decisao": "Não avaliado a fundo: veio do pacote de sinal, cujo site a ferramenta não abre, e não tinha data na busca.",
+          "indicado_por": {
+            "nome": "Procon de Mato Grosso",
+            "url": "https://www.procon.mt.gov.br/en/-/procon-mt-alerta-consumidores-sobre-golpe-do-resgate-de-valores-usados-no-cart%C3%A3o-de-cr%C3%A9dito",
+            "origem": "procon"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página da Febraban trouxe a nota de 10/12 sobre a troca de cartão no caixa eletrônico; a do Procon de Santa Catarina não abriu (robots.txt) pela quinta execução seguida, e o domínio pede revisão à mão; a do Procon de São Paulo trouxe só pesquisas de preço e direitos de idosos em viagens; a da Senacon veio de uma cópia guardada de 02/12, sem golpe novo; a da segurança pública de Goiás deu erro ao abrir; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. A Agência Brasil bateu no limite de acessos do serviço de leitura, e a página da Anatel deu erro. Revisão de segunda-feira: as fontes dos 4 alertas mais recentes abriram e mantêm a orientação, menos a página da Previdência do alerta de 09/12, que não foi reaberta (a ferramenta não liberou o endereço); as outras duas fontes daquele alerta confirmam. Nenhuma correção. A fila fica vazia e sem recorrente de reserva para quarta-feira. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram."
     }
   ],
   "correcoes": [

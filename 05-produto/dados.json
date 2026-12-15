@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -1060,6 +1060,51 @@
         "tema": "Natal e fim de ano"
       },
       "motivo_status": "Publicado em 14/12/2026 como golpe que continua circulando, da época do Natal: não havia golpe novo confirmado na fila."
+    },
+    {
+      "golpe": "falsa-revisao-aposentadoria",
+      "nome": "Falsa revisão da aposentadoria: ligação ou mensagem em nome do INSS pede dados, fotos de documentos ou taxa",
+      "adicionado_em": "2026-12-15",
+      "noticiado_em": "2026-10-26",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "Blog meutudo",
+        "url": "https://meutudo.com.br/blog/noticias/2026/12/10/golpe-da-revisao-do-13-mira-aposentados-no-fim-de-ano-veja-como-identificar",
+        "origem": "outro"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falsa-revisao-aposentadoria",
+        "titulo": "Golpe da falsa revisão da aposentadoria: desligue e ligue 135",
+        "como_chega": "Uma ligação ou mensagem fala em revisão da sua aposentadoria. Ela usa o nome do Instituto Nacional do Seguro Social (INSS).",
+        "o_que_pedem": "Seus dados, fotos dos seus documentos ou uma taxa adiantada.",
+        "sinal": "O INSS não pede dados nem fotos de documentos por ligação ou mensagem.",
+        "o_que_fazer": "Desligue ou não responda. Depois, ligue você para o 135, a central do INSS.",
+        "para_lembrar": "Revisão da aposentadoria? Desligue e ligue 135.",
+        "fontes": [
+          {
+            "nome": "INSS: alerta sobre tentativas de golpe envolvendo revisões de benefícios (atualizada em 26/10/2026)",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-sobre-tentativas-de-golpe-envolvendo-revisoes-de-beneficios",
+            "origem": "orgao",
+            "data": "2026-10-26"
+          },
+          {
+            "nome": "Correio Braziliense: saiba como se proteger de fraudes do INSS (15/04/2026)",
+            "url": "https://www.correiobraziliense.com.br/aqui/2026/04/15/fuja-de-golpes-saiba-como-se-proteger-de-fraudes-do-inss/",
+            "origem": "imprensa",
+            "data": "2026-04-15"
+          },
+          {
+            "nome": "Metrópoles: os 5 golpes que mais lesam aposentados e como evitar (06/09/2025)",
+            "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/veja-os-5-golpes-que-mais-lesam-aposentados-no-brasil-e-como-evitar",
+            "origem": "imprensa",
+            "data": "2025-09-06"
+          }
+        ],
+        "tipo": "recorrente",
+        "card_whatsapp": "*Golpe da falsa revisão da aposentadoria*\nUma ligação ou mensagem fala em revisão da sua aposentadoria.\nO Instituto Nacional do Seguro Social (INSS) não pede dados nem fotos de documentos por ligação ou mensagem.\nDesligue ou não responda. Depois, ligue você para o 135, a central do INSS.\n*Revisão da aposentadoria? Desligue e ligue 135.*"
+      }
     }
   ],
   "execucoes": [
@@ -4662,6 +4707,99 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página da Febraban trouxe a nota de 10/12 sobre a troca de cartão no caixa eletrônico; a do Procon de Santa Catarina não abriu (robots.txt) pela quinta execução seguida, e o domínio pede revisão à mão; a do Procon de São Paulo trouxe só pesquisas de preço e direitos de idosos em viagens; a da Senacon veio de uma cópia guardada de 02/12, sem golpe novo; a da segurança pública de Goiás deu erro ao abrir; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. A Agência Brasil bateu no limite de acessos do serviço de leitura, e a página da Anatel deu erro. Revisão de segunda-feira: as fontes dos 4 alertas mais recentes abriram e mantêm a orientação, menos a página da Previdência do alerta de 09/12, que não foi reaberta (a ferramenta não liberou o endereço); as outras duas fontes daquele alerta confirmam. Nenhuma correção. A fila fica vazia e sem recorrente de reserva para quarta-feira. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram."
+    },
+    {
+      "data": "2026-12-15",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 23,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil do Paraná"
+      ],
+      "candidatos": 7,
+      "aprovados": 1,
+      "resultado": "na-fila",
+      "escolhido": "falsa-revisao-aposentadoria",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes nos últimos 14 dias; a busca de reserva achou a falsa revisão da aposentadoria, golpe que continua circulando, com orientação do INSS atualizada em 26/10/2026, e o guardou na fila.",
+      "decisoes": [
+        {
+          "golpe": "Falsa revisão da aposentadoria, por ligação ou mensagem em nome do INSS (recorrente)",
+          "decisao": "Guardado na fila como golpe que continua circulando: relevância 3 e nunca publicado. Um blog de empresa de crédito, que não confirma nada, noticiou em 10/12/2026 a versão da 'revisão do 13º'. O INSS (página de 2021, atualizada em 26/10/2026) diz que não entra em contato para pedir dados nem fotos de documentos e manda desligar e conferir no 135. O Correio Braziliense (15/04/2026) e o Metrópoles (06/09/2025) descrevem a falsa revisão com cobrança de taxa e mandam conferir no 135. O pretexto e o sinal são diferentes dos da falsa prova de vida e da falsa devolução de descontos, já publicadas. O checar_fontes.py e o checar_alerta.py aprovaram.",
+          "indicado_por": {
+            "nome": "Blog meutudo",
+            "url": "https://meutudo.com.br/blog/noticias/2026/12/10/golpe-da-revisao-do-13-mira-aposentados-no-fim-de-ano-veja-como-identificar",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por ligação ou link (INSS, 10/12/2026)",
+          "decisao": "Não é novo: o golpe da falsa prova de vida saiu como alerta em 02/12 e já foi avaliado em 13/12.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Ofertas falsas nas compras de Natal (tema Natal e fim de ano)",
+          "decisao": "Não é novo: a reportagem da Agência Brasil (12/12/2026) abriu hoje e descreve ofertas por link que levam a site falso, o mesmo golpe da promoção falsa publicado em 20/11, com a mesma ação (não clicar e comprar no aplicativo oficial da loja).",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Uso do nome da Febraban em falsa transação suspeita e em falso empréstimo",
+          "decisao": "Não é novo: a reportagem é de 09/10/2026, fora da janela de 14 dias, e os dois mecanismos repetem o falso gerente (09/11) e o falso empréstimo (04/12).",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/economia/2026/10/7518160-febraban-alerta-sobre-criminosos-que-usam-seu-nome-em-golpes.html",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Mensagem do gov.br no WhatsApp para cadastrar e-mail de recuperação",
+          "decisao": "Não entra como golpe: segundo a checagem, o governo manda mesmo esse aviso, e golpistas podem imitá-lo. Só a agência de checagem foi aberta. Pode servir para um 'É golpe ou não?' com resposta 'não é golpe', se uma página do governo confirmar.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/tecnologia/mensagem-do-gov-br-no-whatsapp-para-cadastrar-e-mail-de-recuperacao-de-conta-e-golpe.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário ou jogo no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/coca-cola-esta-dando-r-300-de-presente-de-natal-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso aluguel de temporada (tema Temporada de verão)",
+          "decisao": "Não é novo: a busca trouxe as mesmas orientações já avaliadas, sem notícia nos últimos 14 dias; com relevância 2 para 60+, não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página da Febraban não trouxe golpe novo desde a troca de cartão no caixa eletrônico (10/12), que é golpe presencial; a do Procon de Santa Catarina não abriu (robots.txt) pela sexta execução seguida, e o domínio pede revisão à mão; a de notícias do Procon de São Paulo não abriu (a ferramenta pediu uma autorização que ninguém podia dar), e a página inicial, lida no lugar, trouxe só preços e direitos de idosos em viagens; a página de notícias do consumidor da Senacon também não abriu pelo mesmo motivo, e a de últimas notícias do Ministério da Justiça veio de uma cópia guardada de 02/12, sem golpe novo; a da Polícia Civil do Paraná veio de uma cópia de 14/12, só com operações e prisões; a da Polícia Civil de Santa Catarina não abriu (robots.txt). A nota da Agência Brasil de 10/12 sobre a prova de vida não abriu hoje, por limite de acessos do serviço de leitura (duas tentativas). A página do INSS sobre revisões veio de uma cópia guardada de 29/10/2026: o texto é de 2021, com atualização em 26/10/2026, e precisa ser reaberta no dia da publicação. A fila tem 1 recorrente de reserva; o mínimo desejado é 2. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (terça-feira, sem quiz e sem alerta publicado)."
     }
   ],
   "correcoes": [

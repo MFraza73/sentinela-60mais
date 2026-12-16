@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -460,6 +460,41 @@
       "tema": "Natal e fim de ano",
       "imagem": "imagens/2026-12-14-falsa-taxa-encomenda.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 14 de dezembro de 2026. Falsa taxa de encomenda: não pague pelo link da mensagem. O sinal: A mensagem traz um link para pagar. Ela pode até mostrar seu nome e seu CPF certos. O que fazer: Não clique no link. Confira a encomenda só no site ou no aplicativo oficial dos Correios. Para lembrar: Taxa de encomenda por link? Não pague."
+    },
+    {
+      "id": "2026-12-16-falsa-revisao-aposentadoria",
+      "publicado_em": "2026-12-16",
+      "golpe": "falsa-revisao-aposentadoria",
+      "titulo": "Golpe da falsa revisão da aposentadoria: desligue e ligue 135",
+      "como_chega": "Uma ligação ou mensagem fala em revisão da sua aposentadoria. Ela usa o nome do Instituto Nacional do Seguro Social (INSS).",
+      "o_que_pedem": "Seus dados, fotos dos seus documentos ou uma taxa adiantada.",
+      "sinal": "O INSS não pede dados nem fotos de documentos por ligação ou mensagem.",
+      "o_que_fazer": "Desligue ou não responda. Depois, ligue você para o 135, a central do INSS.",
+      "para_lembrar": "Revisão da aposentadoria? Desligue e ligue 135.",
+      "fontes": [
+        {
+          "nome": "INSS: alerta sobre tentativas de golpe envolvendo revisões de benefícios (atualizada em 26/10/2026)",
+          "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-sobre-tentativas-de-golpe-envolvendo-revisoes-de-beneficios",
+          "origem": "orgao",
+          "data": "2026-10-26"
+        },
+        {
+          "nome": "Correio Braziliense: saiba como se proteger de fraudes do INSS (15/04/2026)",
+          "url": "https://www.correiobraziliense.com.br/aqui/2026/04/15/fuja-de-golpes-saiba-como-se-proteger-de-fraudes-do-inss/",
+          "origem": "imprensa",
+          "data": "2026-04-15"
+        },
+        {
+          "nome": "Metrópoles: os 5 golpes que mais lesam aposentados e como evitar (06/09/2025)",
+          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/veja-os-5-golpes-que-mais-lesam-aposentados-no-brasil-e-como-evitar",
+          "origem": "imprensa",
+          "data": "2025-09-06"
+        }
+      ],
+      "tipo": "recorrente",
+      "card_whatsapp": "*Golpe da falsa revisão da aposentadoria*\nUma ligação ou mensagem fala em revisão da sua aposentadoria.\nO Instituto Nacional do Seguro Social (INSS) não pede dados nem fotos de documentos por ligação ou mensagem.\nDesligue ou não responda. Depois, ligue você para o 135, a central do INSS.\n*Revisão da aposentadoria? Desligue e ligue 135.*",
+      "imagem": "imagens/2026-12-16-falsa-revisao-aposentadoria.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 16 de dezembro de 2026. Golpe da falsa revisão da aposentadoria: desligue e ligue 135. O sinal: O INSS não pede dados nem fotos de documentos por ligação ou mensagem. O que fazer: Desligue ou não responda. Depois, ligue você para o 135, a central do INSS. Para lembrar: Revisão da aposentadoria? Desligue e ligue 135."
     }
   ],
   "fila": [
@@ -1073,7 +1108,7 @@
         "url": "https://meutudo.com.br/blog/noticias/2026/12/10/golpe-da-revisao-do-13-mira-aposentados-no-fim-de-ano-veja-como-identificar",
         "origem": "outro"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falsa-revisao-aposentadoria",
         "titulo": "Golpe da falsa revisão da aposentadoria: desligue e ligue 135",
@@ -1104,6 +1139,52 @@
         ],
         "tipo": "recorrente",
         "card_whatsapp": "*Golpe da falsa revisão da aposentadoria*\nUma ligação ou mensagem fala em revisão da sua aposentadoria.\nO Instituto Nacional do Seguro Social (INSS) não pede dados nem fotos de documentos por ligação ou mensagem.\nDesligue ou não responda. Depois, ligue você para o 135, a central do INSS.\n*Revisão da aposentadoria? Desligue e ligue 135.*"
+      },
+      "motivo_status": "Publicado em 16/12/2026: sem golpe novo confirmado na fila, saiu o golpe que continua circulando."
+    },
+    {
+      "golpe": "falso-bloqueio-cpf",
+      "nome": "Falso bloqueio do CPF: mensagem que imita a Receita Federal ameaça bloquear o CPF e manda um link",
+      "adicionado_em": "2026-12-16",
+      "noticiado_em": "2026-10-28",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "Receita Federal",
+        "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+        "origem": "orgao"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falso-bloqueio-cpf",
+        "titulo": "Golpe do falso bloqueio do CPF: não clique no link",
+        "como_chega": "Uma mensagem ou e-mail que imita a Receita Federal. Ela traz seu nome e diz que seu CPF tem um problema.",
+        "o_que_pedem": "Que você abra um link, pague uma taxa ou passe seus dados.",
+        "sinal": "Pressa e ameaça de bloquear seu CPF ou sua conta no banco.",
+        "o_que_fazer": "Não clique no link. Confira seu CPF no site da Receita, digitando você o endereço.",
+        "para_lembrar": "Ameaça de bloquear o CPF? Não clique.",
+        "fontes": [
+          {
+            "nome": "Receita Federal: golpes usam nome e CPF do contribuinte para simular cobranças (atualizada em 28/10/2026)",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao",
+            "data": "2026-10-28"
+          },
+          {
+            "nome": "Correio Braziliense: golpe da regularização do CPF (25/02/2026)",
+            "url": "https://www.correiobraziliense.com.br/revista-do-correio/2026/02/7362583-golpe-da-regularizacao-do-cpf-11-dicas-para-nao-ser-a-proxima-vitima.html",
+            "origem": "imprensa",
+            "data": "2026-02-25"
+          },
+          {
+            "nome": "Banco do Brasil: falso bloqueio de CPF, como funciona o golpe (atualizada em 06/05/2026)",
+            "url": "https://blog.bb.com.br/falso-bloqueio-cpf-golpe/",
+            "origem": "banco",
+            "data": "2026-05-06"
+          }
+        ],
+        "tipo": "recorrente",
+        "card_whatsapp": "*Golpe do falso bloqueio do CPF*\nChega uma mensagem ou e-mail que imita a Receita Federal.\nEla tem pressa e ameaça bloquear seu CPF ou sua conta no banco.\nNão clique no link. Confira seu CPF no site da Receita, digitando você o endereço.\n*Ameaça de bloquear o CPF? Não clique.*"
       }
     }
   ],
@@ -4800,6 +4881,101 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página da Febraban não trouxe golpe novo desde a troca de cartão no caixa eletrônico (10/12), que é golpe presencial; a do Procon de Santa Catarina não abriu (robots.txt) pela sexta execução seguida, e o domínio pede revisão à mão; a de notícias do Procon de São Paulo não abriu (a ferramenta pediu uma autorização que ninguém podia dar), e a página inicial, lida no lugar, trouxe só preços e direitos de idosos em viagens; a página de notícias do consumidor da Senacon também não abriu pelo mesmo motivo, e a de últimas notícias do Ministério da Justiça veio de uma cópia guardada de 02/12, sem golpe novo; a da Polícia Civil do Paraná veio de uma cópia de 14/12, só com operações e prisões; a da Polícia Civil de Santa Catarina não abriu (robots.txt). A nota da Agência Brasil de 10/12 sobre a prova de vida não abriu hoje, por limite de acessos do serviço de leitura (duas tentativas). A página do INSS sobre revisões veio de uma cópia guardada de 29/10/2026: o texto é de 2021, com atualização em 26/10/2026, e precisa ser reaberta no dia da publicação. A fila tem 1 recorrente de reserva; o mínimo desejado é 2. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (terça-feira, sem quiz e sem alerta publicado)."
+    },
+    {
+      "data": "2026-12-16",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 25,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste",
+        "sul",
+        "sudeste-centro-oeste",
+        "norte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 1,
+      "resultado": "publicado",
+      "escolhido": "falsa-revisao-aposentadoria",
+      "motivo": "Sem golpe novo confirmado, o agente publicou o golpe que estava na fila: a falsa revisão da aposentadoria, que continua circulando, com orientação do INSS atualizada em 26/10/2026.",
+      "decisoes": [
+        {
+          "golpe": "Falsa revisão da aposentadoria, por ligação ou mensagem em nome do INSS (fila, recorrente)",
+          "decisao": "Publicado: era o único item da fila e não havia golpe novo confirmado. As três fontes foram abertas de novo hoje: o INSS (atualizada em 26/10/2026, lida numa cópia guardada de 29/10) diz que não liga para pedir dados nem pede fotos de documentos, e manda desligar e conferir no 135; o Correio Braziliense (15/04/2026) e o Metrópoles (06/09/2025) descrevem a falsa revisão com cobrança de taxa e indicam o 135. O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram. Não repete o último alerta, que foi de encomenda.",
+          "indicado_por": {
+            "nome": "Blog meutudo",
+            "url": "https://meutudo.com.br/blog/noticias/2026/12/10/golpe-da-revisao-do-13-mira-aposentados-no-fim-de-ano-veja-como-identificar",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso bloqueio do CPF por mensagem ou e-mail que imita a Receita Federal (busca de recorrente de reserva)",
+          "decisao": "Guardado na fila como golpe que continua circulando, com relevância 3: nunca foi publicado. A Receita Federal (atualizada em 28/10/2026) descreve páginas falsas com nome e CPF da pessoa, prazo curto e ameaça de bloquear o CPF ou a conta, e manda conferir no site oficial, digitando o endereço. O Correio Braziliense (25/02/2026) e o Banco do Brasil (06/05/2026) descrevem a mesma ameaça e mandam não clicar. É próximo da falsa cobrança do governo (27/11), mas o sinal (ameaça de bloqueio) e a ação (conferir o CPF no site) são outros. Em 28/11 ficou de fora porque só havia uma fonte. O checar_fontes.py e o checar_alerta.py aprovaram.",
+          "indicado_por": {
+            "nome": "Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos defensores públicos e juízes",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil de dezembro de 2026, com o alerta da Defensoria Pública da União, não abriu (limite de acessos do serviço de leitura, duas tentativas). A nota da Polícia Civil do Ceará (08/10/2026) descreve o golpe, mas não traz orientação ao público; a do Correio Braziliense é de 22/09/2026. Sem notícia recente aberta, fica fora da janela de 14 dias. A ação também repete a do falso advogado, publicado em 23/11: não pagar e confirmar por um número conhecido.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por ligação ou link (INSS, dezembro de 2026)",
+          "decisao": "Não é novo: o golpe da falsa prova de vida saiu como alerta em 02/12 e já foi avaliado em 13/12 e 15/12.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Ofertas falsas nas compras de Natal (tema Natal e fim de ano)",
+          "decisao": "Não é novo: é o mesmo golpe da promoção falsa publicado em 20/11, com a mesma ação, como a execução de 15/12 já conferiu.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Golpe da ajuda e da troca de cartão no caixa eletrônico (Febraban, 10/12/2026)",
+          "decisao": "Não entra: é golpe presencial, e não por meio digital ou telefone, como já avaliado em 14/12.",
+          "indicado_por": {
+            "nome": "Febraban",
+            "url": "https://portal.febraban.org.br/noticia/4539/pt-br/",
+            "origem": "banco"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página da Febraban (cópia guardada de 15/12) não trouxe golpe novo; a do Procon de Santa Catarina não abriu (erro no site), pela sétima execução seguida, e o domínio pede revisão à mão; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e direitos de idosos em viagens; no lugar da página da Senacon, que a busca não devolveu, foi lida a de últimas notícias do Ministério da Justiça, numa cópia guardada de 02/12. O pacote Nordeste trouxe só páginas antigas ou de prefeituras. A reportagem da Agência Brasil sobre as falsas audiências não abriu por limite de acessos (duas tentativas), e a página da Anatel sobre WhatsApp falso deu erro. Revisão de quarta-feira: as duas fontes do alerta de 14/12 (Receita Federal, em cópia guardada de 13/11, e Metrópoles) abriram e mantêm a orientação. Nenhuma correção. A página do INSS do alerta de hoje também veio de uma cópia guardada, de 29/10. A fila tem 1 recorrente de reserva; o mínimo desejado é 2. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram."
     }
   ],
   "correcoes": [

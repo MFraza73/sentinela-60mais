@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -1185,6 +1185,51 @@
         ],
         "tipo": "recorrente",
         "card_whatsapp": "*Golpe do falso bloqueio do CPF*\nChega uma mensagem ou e-mail que imita a Receita Federal.\nEla tem pressa e ameaça bloquear seu CPF ou sua conta no banco.\nNão clique no link. Confira seu CPF no site da Receita, digitando você o endereço.\n*Ameaça de bloquear o CPF? Não clique.*"
+      }
+    },
+    {
+      "golpe": "falso-investimento",
+      "nome": "Falso investimento: promessa de ganho alto e garantido",
+      "adicionado_em": "2026-12-17",
+      "noticiado_em": "2026-08-19",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "Portal do Investidor (Comissão de Valores Mobiliários)",
+        "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+        "origem": "orgao"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falso-investimento",
+        "titulo": "Golpe do falso investimento: confirme antes de mandar dinheiro",
+        "como_chega": "Uma mensagem ou um convite para um grupo na internet oferece um investimento.",
+        "o_que_pedem": "Que você mande dinheiro logo, para não perder a chance.",
+        "sinal": "Promessa de ganho alto e garantido, com pressa para você decidir.",
+        "o_que_fazer": "Não mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.",
+        "para_lembrar": "Ganho alto e garantido? Não mande dinheiro.",
+        "fontes": [
+          {
+            "nome": "Portal do Investidor, da Comissão de Valores Mobiliários: como investir com segurança aos 60+ (19/08/2026)",
+            "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+            "origem": "orgao",
+            "data": "2026-08-19"
+          },
+          {
+            "nome": "Correio Braziliense: 5 dicas de segurança para não cair em golpes de investimento online (19/05/2026)",
+            "url": "https://www.correiobraziliense.com.br/aqui/2026/05/19/5-dicas-de-seguranca-para-nao-cair-em-golpes-de-investimento-online/",
+            "origem": "imprensa",
+            "data": "2026-05-19"
+          },
+          {
+            "nome": "Febraban: dicas para se proteger do golpe do falso investimento (28/02/2024)",
+            "url": "https://portal.febraban.org.br/noticia/4068/pt-br/",
+            "origem": "banco",
+            "data": "2024-02-28"
+          }
+        ],
+        "tipo": "recorrente",
+        "card_whatsapp": "*Golpe do falso investimento*\nUma mensagem ou um grupo na internet oferece um investimento.\nPromete ganho alto e garantido e tem pressa.\nNão mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.\n*Ganho alto e garantido? Não mande dinheiro.*"
       }
     }
   ],
@@ -4976,6 +5021,101 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página da Febraban (cópia guardada de 15/12) não trouxe golpe novo; a do Procon de Santa Catarina não abriu (erro no site), pela sétima execução seguida, e o domínio pede revisão à mão; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e direitos de idosos em viagens; no lugar da página da Senacon, que a busca não devolveu, foi lida a de últimas notícias do Ministério da Justiça, numa cópia guardada de 02/12. O pacote Nordeste trouxe só páginas antigas ou de prefeituras. A reportagem da Agência Brasil sobre as falsas audiências não abriu por limite de acessos (duas tentativas), e a página da Anatel sobre WhatsApp falso deu erro. Revisão de quarta-feira: as duas fontes do alerta de 14/12 (Receita Federal, em cópia guardada de 13/11, e Metrópoles) abriram e mantêm a orientação. Nenhuma correção. A página do INSS do alerta de hoje também veio de uma cópia guardada, de 29/10. A fila tem 1 recorrente de reserva; o mínimo desejado é 2. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram."
+    },
+    {
+      "data": "2026-12-17",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 39,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "norte",
+        "recorte",
+        "sinal-norte",
+        "sul",
+        "sudeste-centro-oeste",
+        "nordeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 1,
+      "resultado": "na-fila",
+      "escolhido": "falso-investimento",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes nos últimos 14 dias; a busca de reserva achou o falso investimento, golpe que continua circulando, com orientação da Comissão de Valores Mobiliários de 19/08/2026 para quem tem 60 anos ou mais, e o guardou na fila.",
+      "decisoes": [
+        {
+          "golpe": "Falso investimento, com promessa de ganho alto e garantido (busca de recorrente de reserva)",
+          "decisao": "Guardado na fila como golpe que continua circulando, com relevância 3: nunca foi publicado, e a Comissão de Valores Mobiliários (CVM) orienta de modo específico quem tem 60 anos ou mais. A CVM (19/08/2026) e o Correio Braziliense (19/05/2026) descrevem os mesmos sinais, ganho alto e garantido e pressa para decidir, e mandam conferir antes se a empresa tem autorização. A Febraban (28/02/2024) completa o mecanismo: grupos de mensagem e perfis falsos. A CVM não cita o WhatsApp, só canais não oficiais. O checar_fontes.py e o checar_alerta.py aprovaram.",
+          "indicado_por": {
+            "nome": "Portal do Investidor (Comissão de Valores Mobiliários)",
+            "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos defensores públicos e juízes",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil (11/12/2026) não abriu de novo e foi lida só numa cópia de outro site, fora da lista. O Correio Braziliense (02/09/2026) descreve a audiência falsa e orienta, mas nenhuma fonte primária aberta faz as duas coisas: a Polícia Civil do Ceará (08/10/2026) descreve sem orientar, e a Febraban (28/10/2026) orienta sem citar audiência. O sinal e a ação também repetem os do falso advogado, publicado em 23/11. Se a Defensoria ou outra fonte primária da lista publicar a orientação, pode entrar como variação.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso médico que cobra Pix da família de paciente internado (busca de recorrente de reserva)",
+          "decisao": "Não entra por enquanto: é golpe por ligação e nunca foi publicado, mas faltou orientação primária recente. O hospital estadual Hecad, de Goiás (04/05/2026), só diz que toda cobrança é indevida; a Polícia Civil do Rio Grande do Sul (02/12/2025) descreve a operação sem orientar; a CNN Brasil (16/06/2025) traz a orientação de não pagar e confirmar com o hospital. As páginas dos hospitais universitários no gov.br deram erro ao abrir.",
+          "indicado_por": {
+            "nome": "Hospital da UFRJ (HU Brasil)",
+            "url": "https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-sudeste/ch-ufrj/comunicacao/ultimas-noticias/alerta-de-golpe",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa ligação da Central 135, com número parecido (busca de recorrente de reserva)",
+          "decisao": "Não entra: o INSS (atualizada em 26/10/2026) diz que a Central 135 não liga para pedir dados, mas os pretextos são a prova de vida e a devolução de descontos, já publicados em 02/12 e 09/12, com a mesma ação do alerta de ontem: desligar e ligar para o 135.",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/e-fake-inss-nao-liga-da-central-135-para-pedir-dados-aos-cidadaos",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por ligação ou link (INSS, dezembro de 2026)",
+          "decisao": "Não é novo: o golpe da falsa prova de vida saiu como alerta em 02/12 e já foi avaliado em 13/12, 15/12 e 16/12.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/supermercados-bh-esta-dando-r-1-000-de-presente-de-natal-em-troca-de-respostas-a-um-questionario.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso aluguel e falsa reserva de hospedagem (tema Temporada de verão)",
+          "decisao": "Não é novo: a busca do tema só trouxe reportagens de setembro de 2026 ou mais antigas, fora da janela de 14 dias; com relevância 2 para 60+, não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/cidades-df/2026/09/7498012-cuidados-para-nao-cair-em-golpes-ao-reservar-hospedagem.html",
+            "origem": "imprensa"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a página de notícias da Febraban (cópia guardada de 16/12) abriu sem a lista; a do Procon de Santa Catarina não abriu (robots.txt), pela oitava execução seguida, e o domínio pede revisão à mão; a do Procon de São Paulo, lida pela página inicial (cópia de 16/12), trouxe só preços e juros; no lugar da página da Senacon, que a busca não devolveu, foi lida a de últimas notícias do Ministério da Justiça, numa cópia guardada de 02/12, sem golpe novo. O pacote norte não tem página de notícias validada e só devolveu páginas antigas ou já avaliadas. A reportagem da Agência Brasil sobre as falsas audiências não abriu por limite de acessos do serviço de leitura (duas tentativas). Quatro páginas de hospitais universitários no gov.br deram erro e uma pediu login. A busca sobre clonagem do WhatsApp não trouxe orientação primária recente. A fila volta a ter 2 recorrentes de reserva, o mínimo desejado. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (quinta-feira, sem quiz e sem alerta publicado)."
     }
   ],
   "correcoes": [

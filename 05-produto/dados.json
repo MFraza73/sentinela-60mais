@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -495,6 +495,41 @@
       "card_whatsapp": "*Golpe da falsa revisão da aposentadoria*\nUma ligação ou mensagem fala em revisão da sua aposentadoria.\nO Instituto Nacional do Seguro Social (INSS) não pede dados nem fotos de documentos por ligação ou mensagem.\nDesligue ou não responda. Depois, ligue você para o 135, a central do INSS.\n*Revisão da aposentadoria? Desligue e ligue 135.*",
       "imagem": "imagens/2026-12-16-falsa-revisao-aposentadoria.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 16 de dezembro de 2026. Golpe da falsa revisão da aposentadoria: desligue e ligue 135. O sinal: O INSS não pede dados nem fotos de documentos por ligação ou mensagem. O que fazer: Desligue ou não responda. Depois, ligue você para o 135, a central do INSS. Para lembrar: Revisão da aposentadoria? Desligue e ligue 135."
+    },
+    {
+      "id": "2026-12-18-falso-presente",
+      "publicado_em": "2026-12-18",
+      "golpe": "falso-presente",
+      "titulo": "Golpe do falso presente: não passe o cartão na entrega",
+      "como_chega": "Alguém avisa, por mensagem ou ligação, que você ganhou um presente. Depois, um entregador leva flores ou chocolates à sua casa.",
+      "o_que_pedem": "Uma taxa pela entrega, paga só com cartão na maquininha.",
+      "sinal": "O entregador só aceita cartão e não diz quem mandou o presente.",
+      "o_que_fazer": "Recuse a entrega e não passe o cartão.",
+      "para_lembrar": "Presente com taxa? Não passe o cartão.",
+      "fontes": [
+        {
+          "nome": "Febraban: os 5 golpes mais aplicados nas compras de Natal (18/12/2024)",
+          "url": "https://portal.febraban.org.br/noticia/4236/pt-br/",
+          "origem": "banco",
+          "data": "2024-12-18"
+        },
+        {
+          "nome": "Polícia Civil do Paraná: operação contra o golpe do presente, com orientação ao público (25/11/2025)",
+          "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-28-pessoas-em-operacao-contra-organizacao-que-movimentou-R-9-milhoes-com-golpes",
+          "origem": "policia",
+          "data": "2025-11-25"
+        },
+        {
+          "nome": "Correio Braziliense: golpe do presente, como funciona e como se proteger (26/11/2025)",
+          "url": "https://www.correiobraziliense.com.br/aqui/2025/11/26/golpe-do-presente-operacao-desmonta-quadrilha-que-fez-270-vitimas/",
+          "origem": "imprensa",
+          "data": "2025-11-26"
+        }
+      ],
+      "card_whatsapp": "*Golpe do falso presente*\nAlguém avisa que você ganhou um presente. Um entregador leva flores ou chocolates à sua casa.\nEle cobra uma taxa, só no cartão, e não diz quem mandou.\nRecuse a entrega e não passe o cartão.\n*Presente com taxa? Não passe o cartão.*",
+      "tema": "Natal e fim de ano",
+      "imagem": "imagens/2026-12-18-falso-presente.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 18 de dezembro de 2026. Golpe do falso presente: não passe o cartão na entrega. O sinal: O entregador só aceita cartão e não diz quem mandou o presente. O que fazer: Recuse a entrega e não passe o cartão. Para lembrar: Presente com taxa? Não passe o cartão."
     }
   ],
   "fila": [
@@ -1231,6 +1266,52 @@
         "tipo": "recorrente",
         "card_whatsapp": "*Golpe do falso investimento*\nUma mensagem ou um grupo na internet oferece um investimento.\nPromete ganho alto e garantido e tem pressa.\nNão mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.\n*Ganho alto e garantido? Não mande dinheiro.*"
       }
+    },
+    {
+      "golpe": "falso-presente",
+      "nome": "Falso presente: entregador leva flores ou brinde e cobra uma taxa só no cartão",
+      "adicionado_em": "2026-12-18",
+      "noticiado_em": "2026-12-17",
+      "relevancia": 3,
+      "tema": "Natal e fim de ano",
+      "indicado_por": {
+        "nome": "Febraban",
+        "url": "https://portal.febraban.org.br/",
+        "origem": "banco"
+      },
+      "status": "publicado",
+      "alerta": {
+        "golpe": "falso-presente",
+        "titulo": "Golpe do falso presente: não passe o cartão na entrega",
+        "como_chega": "Alguém avisa, por mensagem ou ligação, que você ganhou um presente. Depois, um entregador leva flores ou chocolates à sua casa.",
+        "o_que_pedem": "Uma taxa pela entrega, paga só com cartão na maquininha.",
+        "sinal": "O entregador só aceita cartão e não diz quem mandou o presente.",
+        "o_que_fazer": "Recuse a entrega e não passe o cartão.",
+        "para_lembrar": "Presente com taxa? Não passe o cartão.",
+        "fontes": [
+          {
+            "nome": "Febraban: os 5 golpes mais aplicados nas compras de Natal (18/12/2024)",
+            "url": "https://portal.febraban.org.br/noticia/4236/pt-br/",
+            "origem": "banco",
+            "data": "2024-12-18"
+          },
+          {
+            "nome": "Polícia Civil do Paraná: operação contra o golpe do presente, com orientação ao público (25/11/2025)",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-prende-28-pessoas-em-operacao-contra-organizacao-que-movimentou-R-9-milhoes-com-golpes",
+            "origem": "policia",
+            "data": "2025-11-25"
+          },
+          {
+            "nome": "Correio Braziliense: golpe do presente, como funciona e como se proteger (26/11/2025)",
+            "url": "https://www.correiobraziliense.com.br/aqui/2025/11/26/golpe-do-presente-operacao-desmonta-quadrilha-que-fez-270-vitimas/",
+            "origem": "imprensa",
+            "data": "2025-11-26"
+          }
+        ],
+        "card_whatsapp": "*Golpe do falso presente*\nAlguém avisa que você ganhou um presente. Um entregador leva flores ou chocolates à sua casa.\nEle cobra uma taxa, só no cartão, e não diz quem mandou.\nRecuse a entrega e não passe o cartão.\n*Presente com taxa? Não passe o cartão.*",
+        "tema": "Natal e fim de ano"
+      },
+      "motivo_status": "Publicado em 18/12/2026: único golpe novo confirmado, com relevância 3 e da época do Natal."
     }
   ],
   "execucoes": [
@@ -5116,6 +5197,123 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página de notícias da Febraban (cópia guardada de 16/12) abriu sem a lista; a do Procon de Santa Catarina não abriu (robots.txt), pela oitava execução seguida, e o domínio pede revisão à mão; a do Procon de São Paulo, lida pela página inicial (cópia de 16/12), trouxe só preços e juros; no lugar da página da Senacon, que a busca não devolveu, foi lida a de últimas notícias do Ministério da Justiça, numa cópia guardada de 02/12, sem golpe novo. O pacote norte não tem página de notícias validada e só devolveu páginas antigas ou já avaliadas. A reportagem da Agência Brasil sobre as falsas audiências não abriu por limite de acessos do serviço de leitura (duas tentativas). Quatro páginas de hospitais universitários no gov.br deram erro e uma pediu login. A busca sobre clonagem do WhatsApp não trouxe orientação primária recente. A fila volta a ter 2 recorrentes de reserva, o mínimo desejado. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários hoje (quinta-feira, sem quiz e sem alerta publicado)."
+    },
+    {
+      "data": "2026-12-18",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 32,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil de Goiás"
+      ],
+      "candidatos": 7,
+      "aprovados": 1,
+      "resultado": "publicado",
+      "escolhido": "falso-presente",
+      "motivo": "O golpe do falso presente voltou ao noticiário em 17/12/2026, é da época do Natal e foi confirmado pela Febraban e pela Polícia Civil do Paraná; golpe novo passa na frente dos dois recorrentes da fila.",
+      "decisoes": [
+        {
+          "golpe": "Golpe do falso presente: entregador leva flores ou chocolates e cobra taxa só no cartão (tema Natal e fim de ano)",
+          "decisao": "Publicado: é golpe que começa por mensagem ou ligação, é da época e nunca foi publicado, com relevância 3 (chega em casa, e as vítimas em São Paulo são sobretudo idosas). É novo: a Febraban o listou em 17/12/2026 entre os 5 golpes do fim de ano, e o Metrópoles noticiou no mesmo dia prisões por falsas entregas de presente. Está confirmado: a Febraban (18/12/2024) manda não aceitar a abordagem, e a Polícia Civil do Paraná (25/11/2025) manda desconfiar do entregador que só aceita cartão e não diz quem enviou; o Correio Braziliense (26/11/2025) descreve o aviso por ligação ou mensagem. O pretexto e o sinal são diferentes dos do falso motoboy (07/12). O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram.",
+          "indicado_por": {
+            "nome": "Febraban",
+            "url": "https://portal.febraban.org.br/",
+            "origem": "banco"
+          }
+        },
+        {
+          "golpe": "Falso bloqueio do CPF (fila, recorrente)",
+          "decisao": "Fica na fila: golpe novo vem antes de recorrente. As fontes foram abertas e mantêm a orientação; o checar_fontes.py aprovou.",
+          "indicado_por": {
+            "nome": "Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso investimento (fila, recorrente)",
+          "decisao": "Fica na fila: golpe novo vem antes de recorrente.",
+          "indicado_por": {
+            "nome": "Portal do Investidor (Comissão de Valores Mobiliários)",
+            "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso funcionário da previdência estadual do Piauí, por telefone e WhatsApp",
+          "decisao": "Não confirmado: só um site fora da lista noticiou (17/12/2026), e a busca no site do governo do Piauí não trouxe a nota. O mecanismo repete o dos golpes do INSS já publicados.",
+          "indicado_por": {
+            "nome": "GP1",
+            "url": "https://www.gp1.com.br/piaui/noticia/2026/12/17/piauiprev-alerta-aposentados-e-pensionistas-sobre-golpes-por-telefone-e-whatsapp-638612.html",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falsas vendas, troca de cartão e maquininha quebrada nas compras de Natal (tema Natal e fim de ano)",
+          "decisao": "Não entra: a falsa venda por link é o golpe da promoção falsa, publicado em 20/11; a troca de cartão e a maquininha quebrada são golpes presenciais.",
+          "indicado_por": {
+            "nome": "O Tempo",
+            "url": "https://www.otempo.com.br/economia/2026/12/17/compras-de-fim-de-ano-febraban-alerta-para-os-5-golpes-mais-comuns-no-natal",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos defensores públicos e juízes",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil não abriu de novo, e a busca não trouxe fonte primária nova da lista.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por ligação ou link (INSS, dezembro de 2026)",
+          "decisao": "Não é novo: saiu como alerta em 02/12 e já foi avaliado nas últimas execuções.",
+          "indicado_por": {
+            "nome": "ClicRDC",
+            "url": "https://clicrdc.com.br/economia/inss-alerta-aposentaados-e-pensionistas-sobre-golpes-envolvendo-a-prova-de-vida/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só na agência de checagem Boatos.org, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/coca-cola-esta-dando-r-300-de-presente-de-natal-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso aluguel e falso pacote de viagem (tema Temporada de verão)",
+          "decisao": "Não é novo: a busca do tema não trouxe notícia de golpe dos últimos 14 dias; com relevância 2 para 60+, não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/turismo/2026/11/7543297-black-friday-de-viagens-2026-veja-ofertas-e-como-evitar-golpes.html",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Revisão do alerta de 16/12 (falsa revisão da aposentadoria)",
+          "decisao": "Sem correção: o INSS (atualizada em 26/10/2026, em cópia guardada de 29/10), o Correio Braziliense (15/04/2026) e o Metrópoles (06/09/2025) abriram e mantêm a mesma orientação.",
+          "indicado_por": ""
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "observacao": "A nota da Febraban de 17/12/2026 sobre os 5 golpes do fim de ano não abriu (a ferramenta pediu uma autorização que ninguém podia dar): o título e a data foram vistos na página inicial da Febraban, e o conteúdo, no jornal O Tempo, que não conta para confirmar. Por isso, as fontes do alerta são as páginas abertas de 2024 e 2025, que trazem a mesma descrição. Na leitura direta, a página da Febraban abriu em cópia guardada de 17/12; a do Procon de Santa Catarina abriu numa cópia antiga, só com notícias de 2014; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12; a da Polícia Civil de Goiás trouxe só operações; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. A Agência Brasil não abriu por limite de acessos do serviço de leitura, e a página da Anatel sobre golpes de fim de ano deu erro. A fila tem 2 recorrentes de reserva. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram."
     }
   ],
   "correcoes": [

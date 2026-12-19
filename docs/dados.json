@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-18",
+  "atualizado_em": "2026-12-19",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -5314,6 +5314,102 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "A nota da Febraban de 17/12/2026 sobre os 5 golpes do fim de ano não abriu (a ferramenta pediu uma autorização que ninguém podia dar): o título e a data foram vistos na página inicial da Febraban, e o conteúdo, no jornal O Tempo, que não conta para confirmar. Por isso, as fontes do alerta são as páginas abertas de 2024 e 2025, que trazem a mesma descrição. Na leitura direta, a página da Febraban abriu em cópia guardada de 17/12; a do Procon de Santa Catarina abriu numa cópia antiga, só com notícias de 2014; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12; a da Polícia Civil de Goiás trouxe só operações; a busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. A Agência Brasil não abriu por limite de acessos do serviço de leitura, e a página da Anatel sobre golpes de fim de ano deu erro. A fila tem 2 recorrentes de reserva. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram."
+    },
+    {
+      "data": "2026-12-19",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 30,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste",
+        "sul",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, com uma delas primária, nos últimos 14 dias. Saiu o \"É golpe ou não?\" da semana, com um aviso verdadeiro sobre a prova de vida.",
+      "decisoes": [
+        {
+          "golpe": "Falsa cobrança em nome de hospital, por Pix, a famílias e pacientes",
+          "decisao": "Não confirmado: é relevante e nunca foi publicado, e um jornal regional noticiou em 18/12/2026 o alerta da Prefeitura de Praia Grande (SP). Faltou fonte primária da lista que conte o golpe e diga o que fazer: a Polícia Civil do Rio Grande do Sul (02/12/2025) só conta a operação, e o hospital estadual Hecad, de Goiás (04/05/2026), só diz que toda cobrança é indevida. As outras páginas de Goiás são de 2018 a 2025, e as dos hospitais universitários deram erro ao abrir.",
+          "indicado_por": {
+            "nome": "BS9",
+            "url": "https://www.bs9.com.br/litoral/2026/12/18/praia-grande-alerta-sobre-golpes-de-cobranca-por-servicos-de-saude-do-hospital-irma-dulce.html",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Casal que visita idosos em nome da Secretaria de Saúde e fotografa o rosto (Paulista, PE)",
+          "decisao": "Não entra: a Prefeitura do Paulista alertou em 16/12/2026, e o caso é grave para quem tem 60 anos ou mais, mas a abordagem é uma visita em casa, e não por meio digital ou telefone (pergunta 1). Também só há a nota da prefeitura e jornais que a reproduzem.",
+          "indicado_por": {
+            "nome": "Portal de Prefeitura",
+            "url": "https://portaldeprefeitura.com.br/pernambuco/2026/12/17/paulista-alerta-para-golpe-em-nome-da-secretaria-de-saude-contra-idosos.html",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos defensores públicos e juízes",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil não abriu (limite de acessos do serviço de leitura, duas tentativas). A nota da Febraban sobre o falso advogado (28/10/2026) foi aberta e cita chamadas de vídeo, mas não a audiência falsa. O sinal e a ação repetem os do falso advogado, publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa votação pelo WhatsApp, que conecta a conta da vítima a outro aparelho",
+          "decisao": "Não confirmado: a checagem aberta é de 03/11/2026, fora da janela de 14 dias, e as buscas não trouxeram fonte primária que descreva esse golpe.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/mia-esta-participando-de-um-concurso-de-bale-e-pede-seu-voto-em-site.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso presente de Natal por questionário no WhatsApp (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só em agência de checagem e em sites fora da lista, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/cacau-show-esta-dando-caixa-de-presente-de-natal-para-quem-responder-a-um-questionario.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por ligação ou link (INSS, 09/12/2026)",
+          "decisao": "Não é novo: saiu como alerta em 02/12. A página do INSS abriu hoje e serviu de fonte para o \"É golpe ou não?\".",
+          "indicado_por": {
+            "nome": "Instituto Nacional do Seguro Social",
+            "url": "https://www.gov.br/inss/pt-br/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Golpes das compras de fim de ano (Febraban, 17/12/2026, tema Natal e fim de ano)",
+          "decisao": "Não é novo: já avaliado ontem. O falso presente saiu como alerta em 18/12, e a promoção falsa, em 20/11. A nota não abriu.",
+          "indicado_por": {
+            "nome": "Febraban",
+            "url": "https://portal.febraban.org.br/noticia/4542/pt-br/",
+            "origem": "banco"
+          }
+        }
+      ],
+      "tema": "13º salário; Temporada de verão; Natal e fim de ano",
+      "quiz": "2026-12-19-quiz",
+      "observacao": "O \"É golpe ou não?\" tem, pela primeira vez, a resposta \"não é golpe\": o INSS (09/12/2026 e 01/10/2026) diz que o governo manda avisos de prova de vida pelo WhatsApp, por conta com selo azul e sem link, e ensina a conferir no 135. O INSS descreve o aviso, mas não publica o texto exato: a mensagem foi montada com o que as páginas dizem. A página de 01/10 veio de uma cópia guardada de 23/10. Na leitura direta, a Febraban não trouxe golpe novo desde 17/12; a do Procon de Santa Catarina voltou a abrir, pelo endereço da lista de notícias (category/noticias), e não trouxe golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12. O pacote nordeste só trouxe páginas antigas ou de prefeituras. As buscas dos temas 13º salário, Temporada de verão e Natal não trouxeram golpe novo confirmado. A fila segue com 2 recorrentes de reserva, aprovados hoje no checar_fontes.py. O checar_quiz.py rodou; o checar_alerta.py e o gerar_imagem.py não foram necessários, porque não houve alerta novo."
     }
   ],
   "correcoes": [
@@ -5400,6 +5496,33 @@
       ],
       "card_pergunta": "*É golpe ou não?*\nVocê atende o telefone e ouve: \"Aqui é do INSS. Você tem um empréstimo liberado, descontado da aposentadoria.\"\nPara o dinheiro cair hoje, a pessoa pede a senha do seu banco.\nO que você acha? A resposta sai amanhã.",
       "card_resposta": "*É golpe: o falso empréstimo.*\nO INSS não oferece empréstimo por ligação, mensagem ou WhatsApp.\nNinguém precisa da sua senha para pagar você.\nDesligue sem passar senha nem dados.\n*Empréstimo que você não pediu? Não passe sua senha.*"
+    },
+    {
+      "id": "2026-12-19-quiz",
+      "publicado_em": "2026-12-19",
+      "resposta_em": "2026-12-20",
+      "canal": "WhatsApp",
+      "mensagem": "Governo do Brasil (conta com selo azul): sua prova de vida do INSS está vencida ou perto de vencer. Para atualizar, vá ao banco onde você recebe o benefício ou abra o serviço \"Prova de Vida\" no aplicativo Meu INSS.",
+      "resposta": "nao-golpe",
+      "sinal": "A conta tem o selo azul, não há link e ninguém pede dados nem dinheiro.",
+      "explicacao": "O governo manda mesmo esse aviso pelo WhatsApp. O aviso verdadeiro nunca traz link. Se vier com link, não clique. Na dúvida, ligue para o 135, a central do Instituto Nacional do Seguro Social (INSS).",
+      "para_lembrar": "Com ou sem link, confira o aviso no 135.",
+      "fontes": [
+        {
+          "nome": "INSS: orientação sobre prova de vida e alerta para golpes (09/12/2026)",
+          "url": "https://www.gov.br/inss/pt-br/inss-orienta-sobre-prova-de-vida-e-alerta-para-golpes",
+          "origem": "orgao",
+          "data": "2026-12-09"
+        },
+        {
+          "nome": "INSS: aviso aos cidadãos sobre a prova de vida (01/10/2026)",
+          "url": "https://www.gov.br/inss/pt-br/assuntos/inss-alerta-cidadaos-sobre-realizacao-da-prova-de-vida",
+          "origem": "orgao",
+          "data": "2026-10-01"
+        }
+      ],
+      "card_pergunta": "*É golpe ou não?*\nChegou no WhatsApp, de uma conta do governo com selo azul: \"Sua prova de vida está vencida ou perto de vencer.\"\nA mensagem manda ir ao banco ou abrir o aplicativo Meu INSS. Não há link.\nO que você acha? A resposta sai amanhã.",
+      "card_resposta": "*Não é golpe: é um aviso verdadeiro.*\nO governo manda mesmo esse aviso pelo WhatsApp, por uma conta com selo azul.\nO aviso verdadeiro não traz link e não pede dados nem dinheiro.\nSe vier com link, não clique. Na dúvida, ligue para o 135, a central do Instituto Nacional do Seguro Social (INSS).\n*Com ou sem link, confira o aviso no 135.*"
     }
   ]
 }

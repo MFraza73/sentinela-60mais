@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-20",
+  "atualizado_em": "2026-12-21",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -530,6 +530,34 @@
       "tema": "Natal e fim de ano",
       "imagem": "imagens/2026-12-18-falso-presente.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 18 de dezembro de 2026. Golpe do falso presente: não passe o cartão na entrega. O sinal: O entregador só aceita cartão e não diz quem mandou o presente. O que fazer: Recuse a entrega e não passe o cartão. Para lembrar: Presente com taxa? Não passe o cartão."
+    },
+    {
+      "id": "2026-12-21-falso-medico-hospital",
+      "publicado_em": "2026-12-21",
+      "golpe": "falso-medico-hospital",
+      "titulo": "Golpe do falso médico: desligue e ligue para o hospital",
+      "como_chega": "Alguém liga ou manda mensagem para a família de quem está internado. A pessoa diz que é médico ou funcionário do hospital.",
+      "o_que_pedem": "Um Pix para pagar um exame ou tratamento de urgência.",
+      "sinal": "O pedido de dinheiro chega por ligação ou mensagem, com pressa para pagar.",
+      "o_que_fazer": "Não pague. Desligue e ligue para o hospital, no número que você já conhece.",
+      "para_lembrar": "Pediram Pix pelo hospital? Desligue e confirme.",
+      "fontes": [
+        {
+          "nome": "Polícia Civil do Rio Grande do Sul: cuidados para evitar o golpe do falso plano de saúde (06/08/2025)",
+          "url": "https://www.pc.rs.gov.br/policia-civil-reforca-cuidados-para-evitar-o-golpe-do-falso-plano-de-saude",
+          "origem": "policia",
+          "data": "2025-08-06"
+        },
+        {
+          "nome": "CNN Brasil: familiares de pacientes são alvo de golpe em hospitais de Porto Alegre (16/06/2025)",
+          "url": "https://www.cnnbrasil.com.br/nacional/sul/rs/familiares-de-pacientes-sao-alvo-de-golpe-em-hospitais-de-porto-alegre/",
+          "origem": "imprensa",
+          "data": "2025-06-16"
+        }
+      ],
+      "card_whatsapp": "*Golpe do falso médico*\nAlguém liga ou manda mensagem e diz que é do hospital.\nConta que o parente internado precisa de um exame e pede um Pix com pressa.\nNão pague. Desligue e ligue para o hospital, no número que você já conhece.\n*Pediram Pix pelo hospital? Desligue e confirme.*",
+      "imagem": "imagens/2026-12-21-falso-medico-hospital.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 21 de dezembro de 2026. Golpe do falso médico: desligue e ligue para o hospital. O sinal: O pedido de dinheiro chega por ligação ou mensagem, com pressa para pagar. O que fazer: Não pague. Desligue e ligue para o hospital, no número que você já conhece. Para lembrar: Pediram Pix pelo hospital? Desligue e confirme."
     }
   ],
   "fila": [
@@ -1324,7 +1352,7 @@
         "url": "https://www.bs9.com.br/litoral/2026/12/18/praia-grande-alerta-sobre-golpes-de-cobranca-por-servicos-de-saude-do-hospital-irma-dulce.html",
         "origem": "outro"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falso-medico-hospital",
         "titulo": "Golpe do falso médico: desligue e ligue para o hospital",
@@ -1348,7 +1376,8 @@
           }
         ],
         "card_whatsapp": "*Golpe do falso médico*\nAlguém liga ou manda mensagem e diz que é do hospital.\nConta que o parente internado precisa de um exame e pede um Pix com pressa.\nNão pague. Desligue e ligue para o hospital, no número que você já conhece.\n*Pediram Pix pelo hospital? Desligue e confirme.*"
-      }
+      },
+      "motivo_status": "Publicado em 21/12/2026: golpe novo de relevância 3, com as duas fontes reabertas hoje e mantendo a orientação."
     }
   ],
   "execucoes": [
@@ -5545,6 +5574,118 @@
       ],
       "tema": "13º salário; Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a página da Febraban não trouxe golpe novo desde 17/12, e a nota daquele dia sobre os 5 golpes do fim de ano não abriu (a ferramenta pediu uma autorização que ninguém podia dar); a do Procon de Santa Catarina abriu pelo endereço da lista de notícias (category/noticias), sem golpe; a do Procon de São Paulo, lida pela página inicial (cópia guardada de 19/12), trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12; a da Polícia Civil do Paraná trouxe só operações, e a da Polícia Civil de Santa Catarina voltou a abrir, também sem alerta de golpe. A página da Anatel sobre golpes de fim de ano deu erro. A busca do tema 13º salário, que termina hoje, trouxe só calendário de pagamento. O pacote sinal-norte trouxe só páginas antigas. Para confirmar o falso médico, as buscas foram além do rodízio. Na segunda-feira, o agente precisa reabrir as duas fontes antes de publicar. A fila tem 1 golpe novo e 2 recorrentes de reserva, aprovados hoje no checar_fontes.py. O checar_fontes.py e o checar_alerta.py rodaram; o checar_quiz.py e o gerar_imagem.py não foram necessários (domingo, sem quiz novo e sem alerta publicado)."
+    },
+    {
+      "data": "2026-12-21",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 23,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "publicado",
+      "escolhido": "falso-medico-hospital",
+      "motivo": "O golpe do falso médico, que pede Pix à família de quem está internado, era o único golpe novo da fila, com relevância 3; as duas fontes foram reabertas hoje e mantêm a orientação, e ele passa na frente dos dois recorrentes.",
+      "decisoes": [
+        {
+          "golpe": "Falso médico que pede Pix à família de quem está internado (fila)",
+          "decisao": "Publicado: golpe novo, de relevância 3, noticiado em 18/12/2026. A Polícia Civil do Rio Grande do Sul (06/08/2025) e a CNN Brasil (16/06/2025), reabertas hoje, continuam mandando desligar, não pagar e confirmar com o hospital por um canal de confiança. É diferente do último alerta (falso presente, entrega em casa). O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram; o verificador de fontes avisou que a orientação é de 2025, e a leitura confirmou que continua válida.",
+          "indicado_por": {
+            "nome": "BS9",
+            "url": "https://www.bs9.com.br/litoral/2026/12/18/praia-grande-alerta-sobre-golpes-de-cobranca-por-servicos-de-saude-do-hospital-irma-dulce.html",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso bloqueio do CPF (fila, recorrente)",
+          "decisao": "Fica na fila: golpe novo vem antes de recorrente. O checar_fontes.py aprovou de novo.",
+          "indicado_por": {
+            "nome": "Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso investimento (fila, recorrente)",
+          "decisao": "Fica na fila: golpe novo vem antes de recorrente. O checar_fontes.py aprovou de novo.",
+          "indicado_por": {
+            "nome": "Portal do Investidor (Comissão de Valores Mobiliários)",
+            "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Golpe do falso traficante, por ligação com ameaça e pedido de Pix",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Espírito Santo é de 08/10/2025, e não houve notícia nos últimos 14 dias. Não é um dos recorrentes de maior alcance para quem tem 60 anos ou mais.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Espírito Santo",
+            "url": "https://pc.es.gov.br/Noticia/policia-civil-orienta-sobre-golpe-do-falso-traficante",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso cashback ou resgate de valores do cartão, em nome do Procon ou do Banco Central",
+          "decisao": "Não é novo: o Procon de Santa Catarina descreveu o golpe em 06/10/2026, fora da janela de 14 dias, e o alerta do Procon de Mato Grosso, do pacote de sinal, não confirma.",
+          "indicado_por": {
+            "nome": "Procon de Mato Grosso",
+            "url": "https://www.procon.mt.gov.br/en/-/procon-mt-alerta-consumidores-sobre-golpe-do-resgate-de-valores-usados-no-cart%C3%A3o-de-cr%C3%A9dito",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Golpes nas compras de Natal de última hora (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil não abriu (limite de acessos do serviço de leitura, duas tentativas). Pelo título, trata de compras pela internet, assunto do alerta da promoção falsa, publicado em 20/11.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso prêmio de Natal por questionário no WhatsApp, em nome de um supermercado (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: continua só em agência de checagem, sem fonte primária.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/brasil/assai-esta-dando-premio-de-r-1-000-em-promocao-de-natal-de-2026-por-meio-de-questionario-no-whatsapp.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falsa cobrança do governo pelo WhatsApp (Distrito Federal)",
+          "decisao": "Não é novo: a reportagem do Metrópoles é de 05/11/2026, e o golpe saiu como alerta em 27/11.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-usam-logo-do-governo-para-tentar-roubar-dados-de-moradores-do-df",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos defensores e juízes",
+          "decisao": "Não confirmado: continua sem fonte primária da lista; a reportagem da Agência Brasil não foi aberta hoje por causa do limite de acessos.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina (cópia guardada de 20/12) trouxe só combustíveis, Natal e aluguel, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços de verão e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12. As buscas-ponte da Polícia Civil de Goiás e da de Mato Grosso do Sul não devolveram a página de notícias. A Agência Brasil não abriu por limite de acessos do serviço de leitura (duas tentativas). A busca do tema Natal trouxe só alertas de prefeituras, e a do tema Temporada de verão, só páginas antigas ou casos individuais. A fila tem 2 recorrentes de reserva (falso bloqueio do CPF e falso investimento), então não foi preciso buscar outro. Revisão de segunda-feira: as fontes primárias dos 4 alertas mais recentes (falso presente, falsa revisão da aposentadoria, falsa taxa de encomenda e mão fantasma) foram reabertas e mantêm a orientação; nenhuma correção. O pacote sul entrou só para reabrir a fonte do falso médico. Rodaram o checar_fontes.py, o checar_alerta.py e o gerar_imagem.py; o checar_quiz.py não foi necessário (segunda-feira)."
     }
   ],
   "correcoes": [

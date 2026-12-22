@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-21",
+  "atualizado_em": "2026-12-22",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -5686,6 +5686,91 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina (cópia guardada de 20/12) trouxe só combustíveis, Natal e aluguel, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços de verão e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12. As buscas-ponte da Polícia Civil de Goiás e da de Mato Grosso do Sul não devolveram a página de notícias. A Agência Brasil não abriu por limite de acessos do serviço de leitura (duas tentativas). A busca do tema Natal trouxe só alertas de prefeituras, e a do tema Temporada de verão, só páginas antigas ou casos individuais. A fila tem 2 recorrentes de reserva (falso bloqueio do CPF e falso investimento), então não foi preciso buscar outro. Revisão de segunda-feira: as fontes primárias dos 4 alertas mais recentes (falso presente, falsa revisão da aposentadoria, falsa taxa de encomenda e mão fantasma) foram reabertas e mantêm a orientação; nenhuma correção. O pacote sul entrou só para reabrir a fonte do falso médico. Rodaram o checar_fontes.py, o checar_alerta.py e o gerar_imagem.py; o checar_quiz.py não foi necessário (segunda-feira)."
+    },
+    {
+      "data": "2026-12-22",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 17,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 6,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, uma delas primária. A fila continua com 2 golpes que continuam circulando, prontos para a publicação de quarta-feira.",
+      "decisoes": [
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos advogados e falsos juízes",
+          "decisao": "Não confirmado: a Polícia Civil do Ceará (08/10/2026) descreve o golpe, mas a página fala só da operação e não traz orientação ao público; a reportagem da Agência Brasil não abriu (limite de acessos do serviço de leitura, duas tentativas). O sinal e a ação repetem os do falso advogado, publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Lojas falsas, Pix e boletos nas compras de fim de ano (tema Natal e fim de ano)",
+          "decisao": "Não entra: a reportagem da CNN Brasil (21/12/2026) se baseia no levantamento de uma empresa que vende serviço contra golpes, o que não conta como fonte, e não traz órgão público. A loja falsa por link saiu como alerta em 20/11.",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/brasil/lojas-falsas-pix-e-boletos-levantamento-aponta-principais-golpes-no-fim-de-ano/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso advogado que liga para o aposentado e fala de uma lista de benefícios negados pelo INSS",
+          "decisao": "Não é novo: o INSS (publicado em 2024, atualizado em 28/10/2026) descreve o golpe, mas ele é uma variação do falso advogado, publicado em 23/11, com o mesmo sinal e a mesma ação.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/inss-alerta-segurados-para-nova-modalidade-de-tentativa-de-golpe-3",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsas plataformas de investimento anunciadas com notícias falsas sobre pessoas famosas",
+          "decisao": "Não é novo: é o falso investimento, que já está na fila como golpe que continua circulando. A checagem do Boatos.org só indica.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/entretenimento/luciano-huck-sofreu-atentado-apos-entrevista-sobre-plataforma-de-investimento.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso funcionário de telefonia que faz o reconhecimento facial do idoso para entrar no banco (Aparecida de Goiânia)",
+          "decisao": "Não entra: é um caso individual, com abordagem que a notícia não diz se foi por telefone ou em casa, e a reportagem (15/12/2026) fala só da prisão, sem orientação ao público.",
+          "indicado_por": {
+            "nome": "O Hoje",
+            "url": "https://ohoje.com/2026/12/15/trio-e-preso-suspeito-de-aplicar-golpe-do-reconhecimento-facial-contra-idoso-em-aparecida-de-goiania/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Golpe que usa o nome do órgão de pagamento de aposentados e pensionistas federais (Decipex)",
+          "decisao": "Não confirmado: a página do Portal do Servidor pede login e não abriu; sem a página, a busca só indica.",
+          "indicado_por": {
+            "nome": "Portal do Servidor",
+            "url": "https://www.gov.br/servidor/pt-br/acesso-a-informacao/servidor/decipex/materias/alerta-de-seguranca-golpe-usa-o-nome-da-decipex-para-enganar-aposentados-e-pensionistas",
+            "origem": "orgao"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina trouxe só combustíveis, Natal, aluguel e o Guia de Verão (21/12), sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12; a da Polícia Civil do Paraná trouxe só prisões (falso advogado, 17/12), sem orientação nova; a da Polícia Civil de Santa Catarina, nenhum alerta de golpe. A Agência Brasil não abriu por limite de acessos do serviço de leitura (duas tentativas). A busca do tema Temporada de verão trouxe só páginas antigas ou casos individuais, e a do tema Natal, só alertas de prefeituras. Para confirmar a falsa audiência, uma busca foi feita fora do rodízio, em fontes de confirmação. A fila tem 2 recorrentes de reserva (falso bloqueio do CPF e falso investimento), aprovados hoje de novo no checar_fontes.py, então não foi preciso buscar outro. Rodou o checar_fontes.py; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários (nenhum alerta escrito, terça-feira)."
     }
   ],
   "correcoes": [

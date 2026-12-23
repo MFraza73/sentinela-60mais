@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-23",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -558,6 +558,41 @@
       "card_whatsapp": "*Golpe do falso médico*\nAlguém liga ou manda mensagem e diz que é do hospital.\nConta que o parente internado precisa de um exame e pede um Pix com pressa.\nNão pague. Desligue e ligue para o hospital, no número que você já conhece.\n*Pediram Pix pelo hospital? Desligue e confirme.*",
       "imagem": "imagens/2026-12-21-falso-medico-hospital.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 21 de dezembro de 2026. Golpe do falso médico: desligue e ligue para o hospital. O sinal: O pedido de dinheiro chega por ligação ou mensagem, com pressa para pagar. O que fazer: Não pague. Desligue e ligue para o hospital, no número que você já conhece. Para lembrar: Pediram Pix pelo hospital? Desligue e confirme."
+    },
+    {
+      "id": "2026-12-23-falso-investimento",
+      "publicado_em": "2026-12-23",
+      "golpe": "falso-investimento",
+      "titulo": "Golpe do falso investimento: confirme antes de mandar dinheiro",
+      "como_chega": "Uma mensagem ou um convite para um grupo na internet oferece um investimento.",
+      "o_que_pedem": "Que você mande dinheiro logo, para não perder a chance.",
+      "sinal": "Promessa de ganho alto e garantido, com pressa para você decidir.",
+      "o_que_fazer": "Não mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.",
+      "para_lembrar": "Ganho alto e garantido? Não mande dinheiro.",
+      "fontes": [
+        {
+          "nome": "Portal do Investidor, da Comissão de Valores Mobiliários: como investir com segurança aos 60+ (19/08/2026)",
+          "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+          "origem": "orgao",
+          "data": "2026-08-19"
+        },
+        {
+          "nome": "Correio Braziliense: 5 dicas de segurança para não cair em golpes de investimento online (19/05/2026)",
+          "url": "https://www.correiobraziliense.com.br/aqui/2026/05/19/5-dicas-de-seguranca-para-nao-cair-em-golpes-de-investimento-online/",
+          "origem": "imprensa",
+          "data": "2026-05-19"
+        },
+        {
+          "nome": "Febraban: dicas para se proteger do golpe do falso investimento (28/02/2024)",
+          "url": "https://portal.febraban.org.br/noticia/4068/pt-br/",
+          "origem": "banco",
+          "data": "2024-02-28"
+        }
+      ],
+      "tipo": "recorrente",
+      "card_whatsapp": "*Golpe do falso investimento*\nUma mensagem ou um grupo na internet oferece um investimento.\nPromete ganho alto e garantido e tem pressa.\nNão mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.\n*Ganho alto e garantido? Não mande dinheiro.*",
+      "imagem": "imagens/2026-12-23-falso-investimento.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 23 de dezembro de 2026. Golpe do falso investimento: confirme antes de mandar dinheiro. O sinal: Promessa de ganho alto e garantido, com pressa para você decidir. O que fazer: Não mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização. Para lembrar: Ganho alto e garantido? Não mande dinheiro."
     }
   ],
   "fila": [
@@ -1262,7 +1297,7 @@
         "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
         "origem": "orgao"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falso-investimento",
         "titulo": "Golpe do falso investimento: confirme antes de mandar dinheiro",
@@ -1293,7 +1328,8 @@
         ],
         "tipo": "recorrente",
         "card_whatsapp": "*Golpe do falso investimento*\nUma mensagem ou um grupo na internet oferece um investimento.\nPromete ganho alto e garantido e tem pressa.\nNão mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.\n*Ganho alto e garantido? Não mande dinheiro.*"
-      }
+      },
+      "motivo_status": "Publicado em 23/12/2026: sem golpe novo na fila, foi o recorrente com a orientação primária mais antiga."
     },
     {
       "golpe": "falso-presente",
@@ -5771,6 +5807,100 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina trouxe só combustíveis, Natal, aluguel e o Guia de Verão (21/12), sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12; a da Polícia Civil do Paraná trouxe só prisões (falso advogado, 17/12), sem orientação nova; a da Polícia Civil de Santa Catarina, nenhum alerta de golpe. A Agência Brasil não abriu por limite de acessos do serviço de leitura (duas tentativas). A busca do tema Temporada de verão trouxe só páginas antigas ou casos individuais, e a do tema Natal, só alertas de prefeituras. Para confirmar a falsa audiência, uma busca foi feita fora do rodízio, em fontes de confirmação. A fila tem 2 recorrentes de reserva (falso bloqueio do CPF e falso investimento), aprovados hoje de novo no checar_fontes.py, então não foi preciso buscar outro. Rodou o checar_fontes.py; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários (nenhum alerta escrito, terça-feira)."
+    },
+    {
+      "data": "2026-12-23",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 18,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste",
+        "sul"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 5,
+      "aprovados": 0,
+      "resultado": "publicado",
+      "escolhido": "falso-investimento",
+      "motivo": "Nenhum golpe novo foi confirmado hoje e a fila não tinha golpe novo; entre os dois golpes que continuam circulando, saiu o falso investimento, de orientação primária mais antiga, com as fontes reabertas hoje mantendo a orientação.",
+      "decisoes": [
+        {
+          "golpe": "Falso investimento (fila, recorrente)",
+          "decisao": "Publicado: sem golpe novo na fila, é o recorrente de relevância 3 com a orientação primária mais antiga (19/08/2026). O Portal do Investidor, da CVM, e o Correio Braziliense (19/05/2026), reabertos hoje, mantêm o sinal (ganho alto e garantido, pressa) e a orientação de conferir a autorização nos canais oficiais. É diferente do último alerta (falso médico, ligação para a família). O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram.",
+          "indicado_por": {
+            "nome": "Portal do Investidor (Comissão de Valores Mobiliários)",
+            "url": "https://www.gov.br/investidor/pt-br/penso-logo-invisto/nunca-se-investiu-tanto-aos-60-como-fazer-isso-com-seguranca",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso bloqueio do CPF (fila, recorrente)",
+          "decisao": "Fica na fila como reserva para a próxima publicação.",
+          "indicado_por": {
+            "nome": "Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida por mensagem, ligação ou visita em casa",
+          "decisao": "Não é novo: a Agência Brasil (10/12/2026) traz o alerta do INSS, mas sem técnica nova, e o golpe saiu como alerta em 02/12, dentro das últimas 8 semanas.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa atualização cadastral do INSS por mensagem de texto (Distrito Federal)",
+          "decisao": "Não é novo: a reportagem do Metrópoles é de 24/11/2026, fora da janela de 14 dias, e é a mesma falsa prova de vida publicada em 02/12.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "QR Code falso em sites, lojas e boletos",
+          "decisao": "Não é novo: a Febraban publicou o alerta em 20/10/2026, fora da janela de 14 dias, e o setor bancário sozinho não confirma; não é um dos recorrentes de maior alcance para quem tem 60 anos ou mais.",
+          "indicado_por": {
+            "nome": "Febraban",
+            "url": "https://portal.febraban.org.br/noticia/4508/pt-br/",
+            "origem": "banco"
+          }
+        },
+        {
+          "golpe": "Golpe que usa o nome do Procon para cobrar por Pix (Sergipe)",
+          "decisao": "Não confirmado: veio só do pacote de sinal, cujo site não abre pela ferramenta, e não apareceu em fonte que confirma.",
+          "indicado_por": {
+            "nome": "Procon de Sergipe",
+            "url": "https://sejuc.se.gov.br/procon-sergipe-alerta-sobre-golpes-que-utilizam-o-nome-do-orgao-para-exigir-pagamentos-via-pix/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falsas plataformas de investimento anunciadas com notícias falsas sobre pessoas famosas",
+          "decisao": "Não entra como item novo: é o falso investimento, publicado hoje. As checagens do Boatos.org só indicam.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/entretenimento/wagner-moura-sofreu-atentado-apos-entrevista-com-galipolo-sobre-plataforma-de-investimento.html",
+            "origem": "checador"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina trouxe só combustíveis, Guia de Verão e aluguel (até 21/12), sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12. O pacote nordeste não tem página de notícias validada. A Agência Brasil abriu na segunda tentativa (a primeira bateu no limite de acessos do serviço de leitura). A busca do pacote nordeste trouxe só prefeituras e páginas antigas; a do tema Natal, só prefeituras; a do tema Temporada de verão, só páginas antigas ou casos individuais. Revisão de quarta-feira: as fontes do falso médico (Polícia Civil do Rio Grande do Sul e CNN Brasil) foram reabertas e mantêm a orientação; nenhuma correção. O pacote sul entrou só para reabrir a fonte do falso médico. Com a publicação de hoje, a fila fica com 1 recorrente de reserva (falso bloqueio do CPF): a próxima varredura deve buscar outro. Rodaram o checar_fontes.py, o checar_alerta.py e o gerar_imagem.py; o checar_quiz.py não foi necessário (quarta-feira)."
     }
   ],
   "correcoes": [

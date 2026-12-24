@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-23",
+  "atualizado_em": "2026-12-24",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -5901,6 +5901,118 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina trouxe só combustíveis, Guia de Verão e aluguel (até 21/12), sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços e juros; no lugar da página da Senacon, foi lida a de últimas notícias do Ministério da Justiça, em cópia de 02/12. O pacote nordeste não tem página de notícias validada. A Agência Brasil abriu na segunda tentativa (a primeira bateu no limite de acessos do serviço de leitura). A busca do pacote nordeste trouxe só prefeituras e páginas antigas; a do tema Natal, só prefeituras; a do tema Temporada de verão, só páginas antigas ou casos individuais. Revisão de quarta-feira: as fontes do falso médico (Polícia Civil do Rio Grande do Sul e CNN Brasil) foram reabertas e mantêm a orientação; nenhuma correção. O pacote sul entrou só para reabrir a fonte do falso médico. Com a publicação de hoje, a fila fica com 1 recorrente de reserva (falso bloqueio do CPF): a próxima varredura deve buscar outro. Rodaram o checar_fontes.py, o checar_alerta.py e o gerar_imagem.py; o checar_quiz.py não foi necessário (quarta-feira)."
+    },
+    {
+      "data": "2026-12-24",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 15,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "norte",
+        "recorte",
+        "sul",
+        "sinal-norte"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, uma delas primária, e a busca de reserva não achou orientação primária dos últimos 12 meses para outro golpe que continua circulando. A fila segue com 1 recorrente, o falso bloqueio do CPF, pronto para a publicação de sexta-feira.",
+      "decisoes": [
+        {
+          "golpe": "Golpes de fim de ano: loja falsa, falso investimento e perfil invadido (Polícia Civil de Rondônia, tema Natal e fim de ano)",
+          "decisao": "Não é novo: a página mostra a data de hoje no topo, mas foi publicada em 15/12/2023; a loja falsa por link e o falso investimento já saíram como alerta em 20/11 e 23/12.",
+          "indicado_por": {
+            "nome": "Polícia Civil de Rondônia",
+            "url": "https://rondonia.ro.gov.br/policia-civil-de-rondonia-alerta-sobre-golpes-durante-o-final-do-ano-e-como-evita-los/",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Golpes contra pessoas idosas por falsos parentes, falsos funcionários do INSS e de bancos (Procon do Acre)",
+          "decisao": "Não é novo: a nota de 04/12/2026 é uma orientação geral, sem descrever um mecanismo próprio, e os golpes citados (falso parente, falso INSS, falso gerente) já saíram como alerta.",
+          "indicado_por": {
+            "nome": "Procon do Acre (Agência de Notícias do Acre)",
+            "url": "https://agencia.ac.gov.br/procon-ac-orienta-populacao-idosa-sobre-direitos-do-consumidor-e-prevencao-de-golpes/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso atendente do Procon pelo WhatsApp que oferece mediação e pede dados",
+          "decisao": "Não é novo: a nota do Procon do Acre é de 29/10/2025, fora da janela de 14 dias e dos 12 meses exigidos para recorrente; a relevância para 60+ é 2.",
+          "indicado_por": {
+            "nome": "Procon do Acre (Agência de Notícias do Acre)",
+            "url": "https://agencia.ac.gov.br/procon-alerta-consumidores-sobre-golpes-por-whatsapp-envolvendo-falsos-servidores/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falsa pendência no gov.br por WhatsApp, com link de pagamento",
+          "decisao": "Não é novo: a reportagem do Metrópoles é de 05/11/2026 e o golpe já saiu como alerta em 27/11 (falsa cobrança do governo pelo WhatsApp).",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-usam-logo-do-governo-para-tentar-roubar-dados-de-moradores-do-df",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos advogados e juízes",
+          "decisao": "Não confirmado: voltou na busca de imprensa, mas nenhuma fonte primária nova apareceu desde a avaliação de 22/12; o sinal e a ação repetem os do falso advogado, publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsas plataformas de investimento anunciadas com notícias falsas sobre pessoas famosas",
+          "decisao": "Não é novo: é o falso investimento, publicado ontem (23/12). A checagem do Boatos.org só indica.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/entretenimento/wagner-moura-sofreu-atentado-apos-entrevista-com-galipolo-sobre-plataforma-de-investimento.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "WhatsApp clonado com o pedido do código de seis números (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a orientação primária que abriu hoje (Polícia Civil do Acre, 10/03/2021) tem mais de 12 meses, como nas buscas de 05/12, 08/12, 10/12 e 14/12.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Acre (Agência de Notícias do Acre)",
+            "url": "https://agencia.ac.gov.br/policia-civil-alerta-usuarios-sobre-golpe-do-whatsapp/",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso prêmio ou sorteio por WhatsApp que cobra taxa para liberar o valor (busca de recorrente de reserva, tema Natal e fim de ano)",
+          "decisao": "Não entra: a orientação da Secretaria da Fazenda do Paraná (17/01/2025) tem mais de 12 meses e trata de um programa estadual; sem notícia recente nem segunda fonte.",
+          "indicado_por": {
+            "nome": "Secretaria da Fazenda do Paraná (Agência Estadual de Notícias)",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/Secretaria-da-Fazenda-alerta-sobre-golpe-com-falsos-premios-do-Nota-Parana",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso bloqueio do CPF (fila, recorrente)",
+          "decisao": "Fica na fila como recorrente de reserva para sexta-feira; o checar_fontes.py aprovou de novo hoje.",
+          "indicado_por": {
+            "nome": "Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias (cópia guardada de 23/12); a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, pedágios, combustíveis e o Guia de Verão, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços; a da Senacon veio numa cópia guardada de 21/11, sem notícias de dezembro. O pacote norte não tem página de notícias validada e só devolveu páginas antigas; a página da Polícia Civil de Rondônia mostra a data de hoje no topo, mas é de 2023. No pacote sinal-norte, a página da Segurança Pública do Tocantins não abriu (robots.txt). A busca do tema Natal só trouxe sorteios oficiais e Procons municipais, e a do tema Temporada de verão, reportagens antigas ou casos individuais. A fila tem só 1 recorrente de reserva, abaixo do mínimo de 2: a busca de reserva (WhatsApp clonado e falso prêmio) não achou orientação primária dos últimos 12 meses. Rodou o checar_fontes.py; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários (nenhum alerta escrito, quinta-feira)."
     }
   ],
   "correcoes": [

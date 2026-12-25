@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-25",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -593,6 +593,41 @@
       "card_whatsapp": "*Golpe do falso investimento*\nUma mensagem ou um grupo na internet oferece um investimento.\nPromete ganho alto e garantido e tem pressa.\nNão mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização.\n*Ganho alto e garantido? Não mande dinheiro.*",
       "imagem": "imagens/2026-12-23-falso-investimento.png",
       "imagem_alt": "Alerta de golpe do Sentinela 60+, 23 de dezembro de 2026. Golpe do falso investimento: confirme antes de mandar dinheiro. O sinal: Promessa de ganho alto e garantido, com pressa para você decidir. O que fazer: Não mande dinheiro. Antes, confira no site da Comissão de Valores Mobiliários (CVM) se a empresa tem autorização. Para lembrar: Ganho alto e garantido? Não mande dinheiro."
+    },
+    {
+      "id": "2026-12-25-falso-bloqueio-cpf",
+      "publicado_em": "2026-12-25",
+      "golpe": "falso-bloqueio-cpf",
+      "titulo": "Golpe do falso bloqueio do CPF: não clique no link",
+      "como_chega": "Uma mensagem ou e-mail que imita a Receita Federal. Ela traz seu nome e diz que seu CPF tem um problema.",
+      "o_que_pedem": "Que você abra um link, pague uma taxa ou passe seus dados.",
+      "sinal": "Pressa e ameaça de bloquear seu CPF ou sua conta no banco.",
+      "o_que_fazer": "Não clique no link. Confira seu CPF no site da Receita, digitando você o endereço.",
+      "para_lembrar": "Ameaça de bloquear o CPF? Não clique.",
+      "fontes": [
+        {
+          "nome": "Receita Federal: golpes usam nome e CPF do contribuinte para simular cobranças (atualizada em 28/10/2026)",
+          "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+          "origem": "orgao",
+          "data": "2026-10-28"
+        },
+        {
+          "nome": "Correio Braziliense: golpe da regularização do CPF (25/02/2026)",
+          "url": "https://www.correiobraziliense.com.br/revista-do-correio/2026/02/7362583-golpe-da-regularizacao-do-cpf-11-dicas-para-nao-ser-a-proxima-vitima.html",
+          "origem": "imprensa",
+          "data": "2026-02-25"
+        },
+        {
+          "nome": "Banco do Brasil: falso bloqueio de CPF, como funciona o golpe (atualizada em 06/05/2026)",
+          "url": "https://blog.bb.com.br/falso-bloqueio-cpf-golpe/",
+          "origem": "banco",
+          "data": "2026-05-06"
+        }
+      ],
+      "tipo": "recorrente",
+      "card_whatsapp": "*Golpe do falso bloqueio do CPF*\nChega uma mensagem ou e-mail que imita a Receita Federal.\nEla tem pressa e ameaça bloquear seu CPF ou sua conta no banco.\nNão clique no link. Confira seu CPF no site da Receita, digitando você o endereço.\n*Ameaça de bloquear o CPF? Não clique.*",
+      "imagem": "imagens/2026-12-25-falso-bloqueio-cpf.png",
+      "imagem_alt": "Alerta de golpe do Sentinela 60+, 25 de dezembro de 2026. Golpe do falso bloqueio do CPF: não clique no link. O sinal: Pressa e ameaça de bloquear seu CPF ou sua conta no banco. O que fazer: Não clique no link. Confira seu CPF no site da Receita, digitando você o endereço. Para lembrar: Ameaça de bloquear o CPF? Não clique."
     }
   ],
   "fila": [
@@ -1252,7 +1287,7 @@
         "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
         "origem": "orgao"
       },
-      "status": "aguardando",
+      "status": "publicado",
       "alerta": {
         "golpe": "falso-bloqueio-cpf",
         "titulo": "Golpe do falso bloqueio do CPF: não clique no link",
@@ -1283,7 +1318,8 @@
         ],
         "tipo": "recorrente",
         "card_whatsapp": "*Golpe do falso bloqueio do CPF*\nChega uma mensagem ou e-mail que imita a Receita Federal.\nEla tem pressa e ameaça bloquear seu CPF ou sua conta no banco.\nNão clique no link. Confira seu CPF no site da Receita, digitando você o endereço.\n*Ameaça de bloquear o CPF? Não clique.*"
-      }
+      },
+      "motivo_status": "Publicado em 25/12/2026: sem golpe novo na fila, era o único golpe que continua circulando, com as fontes reabertas hoje mantendo a orientação."
     },
     {
       "golpe": "falso-investimento",
@@ -6013,6 +6049,109 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias (cópia guardada de 23/12); a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, pedágios, combustíveis e o Guia de Verão, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços; a da Senacon veio numa cópia guardada de 21/11, sem notícias de dezembro. O pacote norte não tem página de notícias validada e só devolveu páginas antigas; a página da Polícia Civil de Rondônia mostra a data de hoje no topo, mas é de 2023. No pacote sinal-norte, a página da Segurança Pública do Tocantins não abriu (robots.txt). A busca do tema Natal só trouxe sorteios oficiais e Procons municipais, e a do tema Temporada de verão, reportagens antigas ou casos individuais. A fila tem só 1 recorrente de reserva, abaixo do mínimo de 2: a busca de reserva (WhatsApp clonado e falso prêmio) não achou orientação primária dos últimos 12 meses. Rodou o checar_fontes.py; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários (nenhum alerta escrito, quinta-feira)."
+    },
+    {
+      "data": "2026-12-25",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 22,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil de Goiás"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "publicado",
+      "escolhido": "falso-bloqueio-cpf",
+      "motivo": "Nenhum golpe novo foi confirmado hoje e a fila não tinha golpe novo; saiu o falso bloqueio do CPF, único golpe que continua circulando na fila, com as fontes reabertas hoje mantendo a orientação.",
+      "decisoes": [
+        {
+          "golpe": "Falso bloqueio do CPF (fila, recorrente)",
+          "decisao": "Publicado: sem golpe novo na fila, era o único golpe que continua circulando, com relevância 3. A Receita Federal (atualizada em 28/10/2026) e o Correio Braziliense (25/02/2026), reabertos hoje, mantêm o sinal (pressa e ameaça de bloquear o CPF ou a conta) e a orientação de não usar o link e conferir no site oficial, digitando o endereço. É diferente do último alerta (falso investimento, convite para investir). O checar_fontes.py, o checar_alerta.py e o gerar_imagem.py aprovaram.",
+          "indicado_por": {
+            "nome": "Receita Federal",
+            "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2025/dezembro/golpes-usam-nome-e-cpf-do-contribuinte-para-simular-cobrancas-da-receita-federal",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Bolão falso da Mega da Virada, oferecido por mensagem ou rede social (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: o Correio Braziliense (18/12/2026) descreve o golpe, mas ouve só o dono de uma lotérica, que tem interesse comercial no tema; a página de cuidados da Caixa (novembro de 2026) não abriu, e as notícias da Agência Brasil sobre sites falsos são de 2025.",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/revista-do-correio/2026/12/7556970-bolao-da-mega-da-virada-conheca-os-cuidados-para-nao-cair-em-golpes.html",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos advogados e juízes",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil não abriu (limite de acessos do serviço de leitura, duas tentativas), e nenhuma fonte primária nova apareceu; o sinal e a ação repetem os do falso advogado, publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso aluguel de temporada (tema Temporada de verão)",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Paraná é de 08/01/2026, fora da janela de 14 dias; com relevância 2 para quem tem 60 anos ou mais, não pode entrar como golpe que continua circulando.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falsa promoção com perfil falso de pessoa famosa, feito com inteligência artificial, que cobra o frete",
+          "decisao": "Não é novo: a nota do Procon do Espírito Santo é de 19/08/2024, e a promoção falsa por link já saiu como alerta em 20/11.",
+          "indicado_por": {
+            "nome": "Procon do Espírito Santo",
+            "url": "https://procon.es.gov.br/Noticia/procon-es-alerta-golpes-pela-internet-usam-perfis-falsos-e-inteligencia-artificial-para-enganar-consumidores",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Golpes nas compras de fim de ano: link falso, cartão clonado e falso portador (tema Natal e fim de ano)",
+          "decisao": "Não é novo: a página da Polícia Civil do Espírito Santo é de 21/12/2021, e os golpes citados já saíram como alerta (promoção falsa em 20/11, falso motoboy em 07/12).",
+          "indicado_por": {
+            "nome": "Polícia Civil do Espírito Santo",
+            "url": "https://pc.es.gov.br/Not%C3%ADcia/policia-civil-da-dicas-para-nao-cair-em-golpes-nas-compras-de-fim-de-ano",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "WhatsApp clonado que pede dinheiro a parentes e amigos (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: as orientações abertas hoje, publicadas em goias.gov.br, são de 26/11/2019 e 29/01/2021, com mais de 12 meses.",
+          "indicado_por": {
+            "nome": "Governo de Goiás",
+            "url": "https://goias.gov.br/metrobus/atencao-policia-civil-orienta-sobre-golpe-do-whatsapp/",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Boleto falso (busca de recorrente de reserva)",
+          "decisao": "Não entra: a busca no pacote federal só trouxe prefeituras, conselhos profissionais e uma entrevista sem data recente; nenhuma orientação primária dos últimos 12 meses.",
+          "indicado_por": {
+            "nome": "Governo de Goiás",
+            "url": "https://goias.gov.br/abc/delegado-explica-como-fazer-para-nao-cair-em-golpe-do-falso-boleto/",
+            "origem": "outro"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias; a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, pedágios, combustíveis e o Guia de Verão, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços de Natal e de verão; a da Senacon veio numa cópia guardada de 21/11, sem notícias de dezembro; a da Polícia Civil de Goiás trouxe só operações, sem orientação ao público. A busca-ponte da Polícia Civil de Mato Grosso do Sul não devolveu a página de notícias. A Agência Brasil não abriu por limite de acessos do serviço de leitura (duas tentativas), e a página da Caixa sobre a Mega da Virada deu erro ao abrir. A busca do tema Natal trouxe só reportagens já avaliadas, e a do tema Temporada de verão, só páginas antigas ou de prefeituras. Revisão de sexta-feira: as fontes do falso investimento (Portal do Investidor, da Comissão de Valores Mobiliários, em cópia guardada de 17/12, e Correio Braziliense) foram reabertas e mantêm a orientação; nenhuma correção. Com a publicação de hoje, a fila fica sem recorrente de reserva: a busca de reserva (WhatsApp clonado e boleto falso) não achou orientação primária dos últimos 12 meses, e a próxima varredura deve buscar outro. Rodaram o checar_fontes.py, o checar_alerta.py e o gerar_imagem.py; o checar_quiz.py não foi necessário (sexta-feira)."
     }
   ],
   "correcoes": [

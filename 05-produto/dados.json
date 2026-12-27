@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-26",
+  "atualizado_em": "2026-12-27",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -6256,6 +6256,112 @@
       "tema": "Temporada de verão; Natal e fim de ano",
       "quiz": "2026-12-26-quiz",
       "observacao": "Na leitura direta, a lista de notícias da Febraban (cópia guardada de 25/12) não trouxe golpe novo depois de 17/12; a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, pedágios, combustíveis e o Guia de Verão, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços de Natal e de verão; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias de dezembro. O pacote nordeste e o sinal-nordeste só trouxeram páginas antigas ou de prefeituras. A Agência Brasil não abriu por limite de acessos do serviço de leitura (duas tentativas). A busca do tema Natal só trouxe prefeituras e operações, e a do tema Temporada de verão, só casos individuais e páginas antigas. A fila segue sem recorrente de reserva: a falsa central repete o falso gerente (09/11), e nem o Pix por engano nem as falsas ameaças por mensagem têm orientação primária da lista dos últimos 12 meses; a próxima varredura deve buscar outro. O \"É golpe ou não?\" usa a página da Receita Federal (atualizada em 28/10/2026), aberta hoje numa cópia guardada de 23/11; a Receita descreve a mensagem, mas não publica o texto exato, que foi montado com o que a página diz. O checar_quiz.py rodou e aprovou; o checar_alerta.py, o checar_fontes.py e o gerar_imagem.py não foram necessários, porque nenhum candidato passou nas quatro perguntas e não houve alerta novo."
+    },
+    {
+      "data": "2026-12-27",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 21,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte",
+        "sinal-norte",
+        "sudeste-centro-oeste",
+        "bancos-orientacao"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, com uma delas primária, nos últimos 14 dias, e nenhum golpe recorrente de reserva teve orientação primária com data dos últimos 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Mensagem de \"linha suspensa\" que cobra fatura atrasada da operadora num site falso",
+          "decisao": "Não confirmado: só a checagem do Boatos.org (26/12/2026) descreve o golpe, e checagem não confirma. A página de golpes da Anatel (atualizada em 30/04/2026) não fala dele, e as buscas no gov.br, nos Procons do Sudeste e Centro-Oeste e na imprensa não trouxeram fonte primária. O checar_fontes.py reprovou (falta a segunda fonte que confirma).",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/tecnologia/mensagem-enviada-pelo-whatsapp-promete-evitar-o-cancelamento-da-linha-da-vivo-claro-e-tim-mediante-pagamento-em-site-externo.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "SMS de falsa prova de vida do INSS com link para \"renovar\"",
+          "decisao": "Não é novo: a reportagem do Metrópoles é de 24/11/2026, fora da janela de 14 dias, e a falsa prova de vida saiu como alerta em 02/12.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso cashback em nome do Procon, com taxa para liberar o dinheiro",
+          "decisao": "Não é novo: o alerta do Procon de Santa Catarina é de 06/10/2026, fora da janela de 14 dias; a relevância para quem tem 60 anos ou mais é 2, então não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Procon de Santa Catarina",
+            "url": "https://www.procon.sc.gov.br/procon-sc-alerta-cuidado-com-golpe-do-cashback-e-promessa-de-devolucao-de-dinheiro/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Plataforma falsa de investimento anunciada com notícia falsa sobre pessoa famosa",
+          "decisao": "Não é novo: as checagens do Boatos.org descrevem o falso investimento, publicado como alerta em 23/12. Checagem só indica.",
+          "indicado_por": {
+            "nome": "Boatos.org",
+            "url": "https://www.boatos.org/entretenimento/wagner-moura-sofreu-atentado-apos-entrevista-com-galipolo-sobre-plataforma-de-investimento.html",
+            "origem": "checador"
+          }
+        },
+        {
+          "golpe": "Falso advogado (prisões da Polícia Civil do Paraná no litoral de São Paulo, 17/12/2026)",
+          "decisao": "Não entra: é operação policial sem orientação nova ao público, e o falso advogado saiu como alerta em 23/11, dentro das últimas 8 semanas.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-e-PMSP-prendem-dois-investigados-por-golpe-do-falso-advogado-em-operacao-no-litoral-de",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "WhatsApp invadido pelo código de verificação, inclusive com falsa votação de concurso de dança (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: as orientações primárias encontradas são antigas (Procon de São Paulo, 2020; Polícia Civil de Goiás, 2019) ou sem data (página de conta invadida da Polícia Civil do Paraná), e as reportagens recentes da CNN Brasil (12/11/2026) e do Metrópoles (28/10/2026) não trazem órgão oficial.",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/golpe-usa-votacao-falsa-para-assumir-contas-do-whatsapp/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "QR Code do Pix trocado na página de pagamento de loja online",
+          "decisao": "Não entra: a orientação do Procon de São Paulo é de 16/09/2026, fora da janela de 14 dias, e a relevância para quem tem 60 anos ou mais é 2, então não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Procon de São Paulo",
+            "url": "https://www.procon.sp.gov.br/procon-sp-orienta-consumidores-sobre-novo-golpe-que-altera-qr-code-do-pix-em-compras-online/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Aluguel falso de casa de temporada (tema Temporada de verão)",
+          "decisao": "Não entra: a busca do tema só trouxe reportagens de dezembro de 2025 e janeiro de 2026, fora da janela de 14 dias, sem fonte primária recente.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-01/especialista-alerta-para-golpes-em-alugueis-de-casas-no-verao",
+            "origem": "imprensa"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias (cópia guardada de 26/12); a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, pedágios, combustíveis e o Guia de Verão, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços de Natal e de verão; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias de dezembro (terceira execução seguida); a da Polícia Civil do Paraná trouxe só a operação contra o falso advogado (17/12), sem orientação nova; a da Polícia Civil de Santa Catarina, só operações até 18/12. O pacote sul e o sinal-norte só trouxeram páginas antigas. A busca do tema Natal só trouxe prefeituras e operações, e a do tema Temporada de verão, só páginas de 2025 e do começo de 2026. A fila segue sem nenhum item aguardando e sem recorrente de reserva: nem o WhatsApp invadido pelo código nem os outros candidatos têm orientação primária da lista com data dos últimos 12 meses. A publicação de segunda-feira (28/12) corre o risco de sair sem alerta se a varredura dela não achar golpe novo ou recorrente. O checar_fontes.py rodou e reprovou o candidato da linha suspensa; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários, porque nenhum candidato passou nas quatro perguntas, não houve alerta novo e domingo não tem quiz."
     }
   ],
   "correcoes": [

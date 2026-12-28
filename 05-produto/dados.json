@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-27",
+  "atualizado_em": "2026-12-28",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -6362,6 +6362,120 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban abriu sem as notícias (cópia guardada de 26/12); a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, pedágios, combustíveis e o Guia de Verão, sem golpe; a do Procon de São Paulo, lida pela página inicial, trouxe só preços de Natal e de verão; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias de dezembro (terceira execução seguida); a da Polícia Civil do Paraná trouxe só a operação contra o falso advogado (17/12), sem orientação nova; a da Polícia Civil de Santa Catarina, só operações até 18/12. O pacote sul e o sinal-norte só trouxeram páginas antigas. A busca do tema Natal só trouxe prefeituras e operações, e a do tema Temporada de verão, só páginas de 2025 e do começo de 2026. A fila segue sem nenhum item aguardando e sem recorrente de reserva: nem o WhatsApp invadido pelo código nem os outros candidatos têm orientação primária da lista com data dos últimos 12 meses. A publicação de segunda-feira (28/12) corre o risco de sair sem alerta se a varredura dela não achar golpe novo ou recorrente. O checar_fontes.py rodou e reprovou o candidato da linha suspensa; o checar_alerta.py, o checar_quiz.py e o gerar_imagem.py não foram necessários, porque nenhum candidato passou nas quatro perguntas, não houve alerta novo e domingo não tem quiz."
+    },
+    {
+      "data": "2026-12-28",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 21,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste",
+        "sul",
+        "norte",
+        "nordeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Procon de São Paulo",
+        "Senacon"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "sem-alerta",
+      "escolhido": "",
+      "motivo": "A fila não tinha nenhum golpe aguardando, nenhum golpe novo foi confirmado em duas fontes com uma primária nos últimos 14 dias, e a busca de recorrente de reserva (voz clonada por inteligência artificial) não achou orientação primária dos últimos 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Falsa audiência por videochamada, com falsos juízes e defensores, para roubar dados do banco",
+          "decisao": "Não confirmado: a reportagem da Agência Brasil de dezembro de 2026 não abriu (limite de acessos do serviço de leitura, duas tentativas), e nenhuma fonte primária da lista descreve a audiência falsa com orientação ao público. O sinal e a ação repetem os do falso advogado, publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Troca do cartão e maquininha com visor quebrado nas compras de fim de ano (tema Natal e fim de ano)",
+          "decisao": "Não entra: a Febraban listou os dois em 17/12/2026, mas são golpes presenciais, e não por meio digital ou telefone (pergunta 1), como já avaliado em 18/12.",
+          "indicado_por": {
+            "nome": "Febraban",
+            "url": "https://portal.febraban.org.br/noticia/4542/pt-br/",
+            "origem": "banco"
+          }
+        },
+        {
+          "golpe": "Golpe do falso traficante, por ligação com ameaça e pedido de Pix",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Espírito Santo é de 08/10/2025, sem notícia nos últimos 14 dias, e tem mais de 12 meses, então não pode entrar como recorrente.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Espírito Santo",
+            "url": "https://pc.es.gov.br/Not%C3%ADcia/policia-civil-orienta-sobre-golpe-do-falso-traficante",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Site falso do Detran em anúncio patrocinado do buscador, com boleto ou Pix falso",
+          "decisao": "Não é novo: a nota do Detran de Goiás é de 04/11/2025, atualizada em 23/06/2026, fora da janela de 14 dias; a relevância para quem tem 60 anos ou mais é 2, então não pode entrar como recorrente. O checar_fontes.py reprovou (fora da janela e falta a segunda fonte).",
+          "indicado_por": {
+            "nome": "Detran de Goiás",
+            "url": "https://goias.gov.br/detran/detran-go-aciona-justica-para-tentar-barrar-golpes-e-proteger-usuarios/",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Promoção falsa com perfil falso e voz de pessoa famosa imitada por inteligência artificial",
+          "decisao": "Não é novo: o alerta do Procon do Espírito Santo é de 19/08/2024, e a promoção falsa por link saiu como alerta em 20/11.",
+          "indicado_por": {
+            "nome": "Procon do Espírito Santo",
+            "url": "https://procon.es.gov.br/Noticia/procon-es-alerta-golpes-pela-internet-usam-perfis-falsos-e-inteligencia-artificial-para-enganar-consumidores",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Voz clonada por inteligência artificial que imita um parente e pede dinheiro com urgência (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a reportagem do Correio Braziliense (04/10/2026) descreve o golpe e orienta desligar, ligar de volta para o número salvo e combinar uma palavra de segurança, mas nenhuma fonte primária da lista com data dos últimos 12 meses foi aberta: a página da Anatel pediu verificação de pessoa, a do Ministério da Justiça (atualizada em 26/10/2026) não fala de voz clonada e a cartilha da Polícia Civil do Paraná não tem data. O checar_fontes.py reprovou (falta fonte primária).",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/cbradar/golpe-voz-clonada-inteligencia-artificial/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Cobrança falsa pelo WhatsApp com a logo do governo e link para pagar boleto ou Pix",
+          "decisao": "Não é novo: a reportagem do Metrópoles é de 05/11/2026, e o golpe saiu como alerta em 27/11, dentro das últimas 8 semanas.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-usam-logo-do-governo-para-tentar-roubar-dados-de-moradores-do-df",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Site falso e boleto falso do IPVA com desconto maior que o oficial",
+          "decisao": "Não é novo: a orientação da força-tarefa do Ministério Público de Minas Gerais é de 28/01/2026, fora da janela de 14 dias; o tema IPVA e IPTU só entra em vigor em 02/01. Vale procurar de novo na próxima semana.",
+          "indicado_por": {
+            "nome": "Procon do Ministério Público de Minas Gerais",
+            "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/forca-tarefa-orienta-populacao-para-evitar-golpes-envolvendo-o-ipva.shtml",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Revisão dos 4 alertas mais recentes (falso bloqueio do CPF, falso investimento, falso médico do hospital e falso presente)",
+          "decisao": "Sem correção: as fontes primárias reabertas hoje (Receita Federal, atualizada em 28/10/2026; Portal do Investidor, da CVM, 19/08/2026; Polícia Civil do Rio Grande do Sul, 06/08/2025; Febraban, 18/12/2024; Polícia Civil do Paraná, 25/11/2025) e o blog do Banco do Brasil continuam no ar e mantêm a orientação. As reportagens da CNN Brasil e do Correio Braziliense não foram reabertas, porque a ferramenta pediu uma permissão que ninguém podia dar.",
+          "indicado_por": {
+            "nome": "Revisão de segunda-feira",
+            "url": "",
+            "origem": "outro"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Faltou reserva de recorrentes: a fila está sem nenhum item aguardando desde 25/12, e nenhum recorrente passou nas regras. Na leitura direta, a lista de notícias da Febraban abriu sem as notícias (só menus); a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, combustíveis e bebidas adulteradas; a do Procon de São Paulo, lida pela página inicial (cópia guardada de 27/12), só preços de Natal e de verão; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias de dezembro (quarta execução seguida: pede revisão à mão). As buscas-ponte da Polícia Civil de Goiás e da de Mato Grosso do Sul não devolveram a página de notícias (Goiás devolveu só a lista geral do governo, sem golpe; Mato Grosso do Sul, só um sistema interno), por isso não foram lidas. A reportagem da Agência Brasil sobre a falsa audiência não abriu (limite de acessos do serviço de leitura, duas tentativas), e a página da Anatel sobre golpes com voz e vídeo falsos pediu verificação de pessoa. Na revisão de segunda-feira, as reportagens da CNN Brasil e do Correio Braziliense não foram reabertas porque a ferramenta pediu permissão. Os scripts checar_fontes.py rodaram; checar_alerta.py e gerar_imagem.py não foram necessários, porque nenhum alerta foi escrito."
     }
   ],
   "correcoes": [

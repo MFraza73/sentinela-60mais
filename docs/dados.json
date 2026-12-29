@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-28",
+  "atualizado_em": "2026-12-29",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -1450,6 +1450,45 @@
         "card_whatsapp": "*Golpe do falso médico*\nAlguém liga ou manda mensagem e diz que é do hospital.\nConta que o parente internado precisa de um exame e pede um Pix com pressa.\nNão pague. Desligue e ligue para o hospital, no número que você já conhece.\n*Pediram Pix pelo hospital? Desligue e confirme.*"
       },
       "motivo_status": "Publicado em 21/12/2026: golpe novo de relevância 3, com as duas fontes reabertas hoje e mantendo a orientação."
+    },
+    {
+      "golpe": "falso-valores-a-receber",
+      "nome": "Falso dinheiro esquecido no banco: mensagem que imita o Banco Central com link para sacar valores a receber",
+      "adicionado_em": "2026-12-29",
+      "noticiado_em": "2026-08-24",
+      "relevancia": 3,
+      "tipo": "recorrente",
+      "indicado_por": {
+        "nome": "Blog Nubank",
+        "url": "https://blog.nubank.com.br/golpe-saque-imediato-banco-central/",
+        "origem": "banco"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falso-valores-a-receber",
+        "titulo": "Golpe do falso dinheiro esquecido no banco: não clique no link",
+        "como_chega": "Uma mensagem no WhatsApp que imita o Banco Central. Ela diz que você tem dinheiro esquecido para sacar na hora.",
+        "o_que_pedem": "Que você clique num link para receber o dinheiro. O link rouba seus dados.",
+        "sinal": "O Banco Central não manda link nem entra em contato sobre dinheiro esquecido.",
+        "o_que_fazer": "Não clique no link. Consulte só no site oficial do Banco Central, digitando você o endereço.",
+        "para_lembrar": "Dinheiro esquecido por mensagem? Não clique.",
+        "fontes": [
+          {
+            "nome": "Gov.br: Consultar e solicitar a devolução de Valores a Receber, do Banco Central (27/01/2026)",
+            "url": "https://www.gov.br/pt-br/servicos/consultar-e-solicitar-a-devolucao-de-valores-a-receber",
+            "origem": "orgao",
+            "data": "2026-01-27"
+          },
+          {
+            "nome": "Blog Nubank: novo golpe do saque imediato do Banco Central (24/08/2026)",
+            "url": "https://blog.nubank.com.br/golpe-saque-imediato-banco-central/",
+            "origem": "banco",
+            "data": "2026-08-24"
+          }
+        ],
+        "tipo": "recorrente",
+        "card_whatsapp": "*Golpe do falso dinheiro esquecido no banco*\nChega uma mensagem que imita o Banco Central e oferece dinheiro esquecido para sacar na hora.\nO Banco Central não manda link nem entra em contato sobre isso.\nNão clique no link. Consulte só no site oficial do Banco Central, digitando você o endereço.\n*Dinheiro esquecido por mensagem? Não clique.*"
+      }
     }
   ],
   "execucoes": [
@@ -6476,6 +6515,110 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Faltou reserva de recorrentes: a fila está sem nenhum item aguardando desde 25/12, e nenhum recorrente passou nas regras. Na leitura direta, a lista de notícias da Febraban abriu sem as notícias (só menus); a do Procon de Santa Catarina trouxe até 23/12 só ceia por aplicativo, combustíveis e bebidas adulteradas; a do Procon de São Paulo, lida pela página inicial (cópia guardada de 27/12), só preços de Natal e de verão; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias de dezembro (quarta execução seguida: pede revisão à mão). As buscas-ponte da Polícia Civil de Goiás e da de Mato Grosso do Sul não devolveram a página de notícias (Goiás devolveu só a lista geral do governo, sem golpe; Mato Grosso do Sul, só um sistema interno), por isso não foram lidas. A reportagem da Agência Brasil sobre a falsa audiência não abriu (limite de acessos do serviço de leitura, duas tentativas), e a página da Anatel sobre golpes com voz e vídeo falsos pediu verificação de pessoa. Na revisão de segunda-feira, as reportagens da CNN Brasil e do Correio Braziliense não foram reabertas porque a ferramenta pediu permissão. Os scripts checar_fontes.py rodaram; checar_alerta.py e gerar_imagem.py não foram necessários, porque nenhum alerta foi escrito."
+    },
+    {
+      "data": "2026-12-29",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 21,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sul",
+        "recorte",
+        "sudeste-centro-oeste",
+        "bancos-orientacao"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon",
+        "Polícia Civil do Paraná",
+        "Polícia Civil de Santa Catarina"
+      ],
+      "candidatos": 8,
+      "aprovados": 1,
+      "resultado": "na-fila",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, com uma delas primária, nos últimos 14 dias; entrou na fila, como golpe que continua circulando, o falso dinheiro esquecido no banco, com orientação do Banco Central no gov.br.",
+      "decisoes": [
+        {
+          "golpe": "Falso dinheiro esquecido no banco: mensagem no WhatsApp que imita o Banco Central e manda clicar num link para sacar valores a receber (busca de recorrente de reserva)",
+          "decisao": "Guardado na fila como golpe que continua circulando, com relevância 3: chega pelo WhatsApp e mexe com dinheiro no banco. A página do serviço Valores a Receber no gov.br (atualizada em 27/01/2026), aberta hoje, diz que o Banco Central não envia links nem entra em contato e que o único site é o oficial; o blog do Nubank (24/08/2026) descreve a mensagem com link e dá a mesma orientação. Não foi publicado nas últimas 26 semanas. O checar_fontes.py aprovou como recorrente (avisos de domínio amplo e de recorrente conferidos: a página é do serviço do Banco Central) e o checar_alerta.py aprovou na primeira tentativa.",
+          "indicado_por": {
+            "nome": "Blog Nubank",
+            "url": "https://blog.nubank.com.br/golpe-saque-imediato-banco-central/",
+            "origem": "banco"
+          }
+        },
+        {
+          "golpe": "Bolão falso da Mega da Virada, oferecido por mensagem ou rede social (tema Natal e fim de ano)",
+          "decisao": "Não confirmado: o Correio Braziliense (18/12/2026) ouve só o dono de uma lotérica, que tem interesse comercial no tema; as duas páginas da Caixa sobre a Mega da Virada 2026 não abriram (erro do site), e a Agência Brasil de 03/11/2026 não traz alerta de golpe.",
+          "indicado_por": {
+            "nome": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/revista-do-correio/2026/12/7556970-bolao-da-mega-da-virada-conheca-os-cuidados-para-nao-cair-em-golpes.html",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Aluguel falso de casa de temporada com pagamento por Pix fora da plataforma (tema Temporada de verão)",
+          "decisao": "Não é novo: o alerta da Polícia Civil do Paraná é de 08/01/2026, fora da janela de 14 dias, e a relevância para quem tem 60 anos ou mais é 2, então não pode entrar como golpe que continua circulando.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso atendimento judicial pelo WhatsApp ou por ligação, em nome do Superior Tribunal de Justiça",
+          "decisao": "Não entra: o alerta do tribunal (23/12/2026) é de um site fora da lista de fontes, que só indica, e o sinal e a ação repetem os do falso advogado, publicado em 23/11, dentro das últimas 8 semanas.",
+          "indicado_por": {
+            "nome": "Superior Tribunal de Justiça",
+            "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23122026-STJ-alerta-para-o-golpe-do-falso-atendimento-judicial.aspx",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Lojas falsas, Pix e boletos nas compras de fim de ano (tema Natal e fim de ano)",
+          "decisao": "Não entra: a reportagem da CNN Brasil (21/12/2026) se baseia no levantamento de uma empresa que vende serviço contra golpes, sem órgão público, como já avaliado em 22/12; a promoção falsa por link saiu como alerta em 20/11.",
+          "indicado_por": {
+            "nome": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/brasil/lojas-falsas-pix-e-boletos-levantamento-aponta-principais-golpes-no-fim-de-ano/",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Mensagem de texto de falsa prova de vida do INSS com link para atualizar o cadastro",
+          "decisao": "Não é novo: a reportagem do Metrópoles é de 24/11/2026, fora da janela de 14 dias, e a falsa prova de vida saiu como alerta em 02/12.",
+          "indicado_por": {
+            "nome": "Metrópoles",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falso servidor do Instituto Nacional do Seguro Social (INSS) que vai à casa do aposentado pedir dados e foto",
+          "decisao": "Não entra: é golpe presencial, e não por meio digital ou telefone (pergunta 1); a nota do INSS é de 18/04/2024.",
+          "indicado_por": {
+            "nome": "INSS",
+            "url": "https://www.gov.br/inss/pt-br/noticias/cuidado-falsarios-estao-se-passando-por-servidores-do-inss",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsa revisão do 13º salário para aposentados no fim de ano",
+          "decisao": "Não entra: só um blog de empresa de crédito (10/12/2026), fora da lista e com interesse comercial no tema, descreve a variação; o sinal e a ação repetem os da falsa revisão da aposentadoria, publicada em 16/12.",
+          "indicado_por": {
+            "nome": "Blog meutudo",
+            "url": "https://meutudo.com.br/blog/noticias/2026/12/10/golpe-da-revisao-do-13-mira-aposentados-no-fim-de-ano-veja-como-identificar/",
+            "origem": "outro"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban abriu de novo sem as notícias (só menus); a do Procon de Santa Catarina trouxe até 28/12 só trocas de presentes, ceia por aplicativo, pedágios e combustíveis, sem golpe; a da Senacon veio numa cópia guardada de 02/12, sem notícias depois de 01/12 (quinta execução seguida sem notícias recentes: pede revisão à mão); a da Polícia Civil do Paraná trouxe até 28/12 só prisões e orientações de verão, sem golpe; a da Polícia Civil de Santa Catarina, só operações de 17 e 18/12. A busca-ponte do Procon de São Paulo não devolveu a primeira página de notícias (só páginas internas da lista), por isso ela não foi lida. As páginas da Caixa sobre a Mega da Virada 2026 não abriram (erro do site), e a reportagem da Agência Brasil sobre recursos esquecidos (dezembro de 2026) não abriu por limite de acessos do serviço de leitura (duas tentativas). A fila ganhou 1 golpe que continua circulando (falso dinheiro esquecido no banco), mas segue abaixo da reserva de 2: a próxima varredura deve buscar outro. Os scripts checar_fontes.py e checar_alerta.py rodaram e aprovaram; gerar_imagem.py e checar_quiz.py não foram necessários, porque não houve alerta publicado e terça não tem quiz."
     }
   ],
   "correcoes": [

@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -6741,6 +6741,101 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban abriu de novo sem as notícias (só menus); a do Procon de Santa Catarina trouxe até 29/12 só fogos de artifício, trocas de presentes, ceia por aplicativo e pedágios, sem golpe; a da Senacon veio numa cópia guardada de 21/11, sem notícias depois de 19/11 (sexta execução seguida sem notícias recentes: pede revisão à mão). A busca-ponte do Procon de São Paulo devolveu só páginas internas da lista, por isso ela não foi lida. Nos pacotes nordeste e sinal-nordeste só vieram páginas de prefeituras e notícias antigas. As duas notícias da Caixa sobre a Mega da Virada 2026 não abriram (erro do site). A fila ficou sem nenhum item aguardando e sem reserva de recorrentes: a próxima varredura deve buscar dois. Na revisão de quarta, não havia alerta do dia de publicação anterior (28/12 saiu sem alerta); o último alerta, de 25/12, foi revisado na segunda. Os scripts checar_fontes.py, checar_alerta.py e gerar_imagem.py rodaram e aprovaram o que foi publicado."
+    },
+    {
+      "data": "2026-12-31",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 16,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "norte",
+        "recorte",
+        "sinal-norte",
+        "sul",
+        "sudeste-centro-oeste",
+        "nordeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon"
+      ],
+      "candidatos": 7,
+      "aprovados": 0,
+      "resultado": "nada-novo",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, com uma delas primária, nos últimos 14 dias, e as buscas de recorrente de reserva (voz clonada e WhatsApp clonado) só acharam orientações primárias com mais de 12 meses.",
+      "decisoes": [
+        {
+          "golpe": "Ligação muda que grava a voz para clonar com inteligência artificial e pedir Pix a parentes (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a orientação da Polícia Civil do Amazonas saiu na agência de notícias do governo do estado, site fora da lista, em 04/12/2025, com mais de 12 meses; a reportagem do Metrópoles (20/12/2025) não cita fonte oficial nem traz orientação. O checar_fontes.py reprovou (domínio fora da lista, falta fonte primária).",
+          "indicado_por": {
+            "nome": "Agência Amazonas de Notícias",
+            "url": "https://www.agenciaamazonas.am.gov.br/noticias/pc-am-alerta-para-golpe-da-ligacao-muda-usado-para-clonar-vozes-de-vitimas/",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Lojas falsas e sites clonados nas compras de Natal de última hora (tema Natal e fim de ano)",
+          "decisao": "Não é novo: a reportagem da Agência Brasil é de 12/12/2026, fora da janela de 14 dias, ouve sobretudo empresas e especialistas, e a promoção falsa por link saiu como alerta em 20/11, dentro das últimas 8 semanas. O checar_fontes.py reprovou (fora da janela, falta fonte primária).",
+          "indicado_por": {
+            "nome": "Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Aluguel falso de casa de temporada com Pix fora da plataforma (tema Temporada de verão)",
+          "decisao": "Não é novo: o alerta da Polícia Civil do Paraná continua sendo o de 08/01/2026, fora da janela de 14 dias, e a relevância para quem tem 60 anos ou mais é 2, então não pode entrar como golpe que continua circulando. O checar_fontes.py reprovou (fora da janela).",
+          "indicado_por": {
+            "nome": "Polícia Civil do Paraná",
+            "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-alerta-sobre-golpes-em-alugueis-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Falso precatório: pedem pagamento adiantado para liberar dinheiro de aposentados e pensionistas",
+          "decisao": "Não é novo: a nota da previdência do Acre é de 12/11/2024, e o mecanismo (pagar antes para receber um valor) repete o do falso advogado, publicado em 23/11.",
+          "indicado_por": {
+            "nome": "Agência de Notícias do Acre",
+            "url": "https://agencia.ac.gov.br/acreprevidencia-alerta-aposentados-e-pensionistas-contra-golpe-de-precatorio/",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falso atendente do Procon pelo WhatsApp que pede dados pessoais",
+          "decisao": "Não é novo: o alerta do Procon do Acre é de 29/10/2025, fora da janela de 14 dias; com relevância 2 para quem tem 60 anos ou mais, não pode entrar como golpe que continua circulando.",
+          "indicado_por": {
+            "nome": "Agência de Notícias do Acre",
+            "url": "https://agencia.ac.gov.br/procon-alerta-consumidores-sobre-golpes-por-whatsapp-envolvendo-falsos-servidores/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Golpes do fim de ano: loja falsa, falso investimento com o 13º e conta de rede social invadida (tema Natal e fim de ano)",
+          "decisao": "Não é novo: a página da Polícia Civil de Rondônia é de 15/12/2023, e a loja falsa e o falso investimento já saíram como alerta (20/11 e 23/12).",
+          "indicado_por": {
+            "nome": "Governo de Rondônia (Polícia Civil)",
+            "url": "https://rondonia.ro.gov.br/policia-civil-de-rondonia-alerta-sobre-golpes-durante-o-final-do-ano-e-como-evita-los/",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "WhatsApp clonado que pede dinheiro a parentes e amigos (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: as orientações primárias abertas hoje são antigas (Polícia Civil de Rondônia, 30/10/2019; Polícia Civil do Amazonas, 03/10/2024), com mais de 12 meses, como nas buscas anteriores.",
+          "indicado_por": {
+            "nome": "Governo de Rondônia (Polícia Civil)",
+            "url": "https://rondonia.ro.gov.br/policia-civil-alerta-sobre-o-aumento-de-golpes-por-mensagens-e-links-enviados-por-celular/",
+            "origem": "policia"
+          }
+        }
+      ],
+      "tema": "Temporada de verão; Natal e fim de ano",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban veio numa cópia guardada de 30/12, com as notícias de 16, 17 e 29/12 (a de 29/12 trata de sanções no crédito consignado, sem golpe); a do Procon de Santa Catarina trouxe até 29/12 só fogos de artifício, trocas de presentes e ceia por aplicativo, sem golpe; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias depois de 19/11 (sétima execução seguida sem notícias recentes: pede revisão à mão). A busca-ponte do Procon de São Paulo devolveu só páginas internas da lista, por isso ela não foi lida. No pacote norte não há página de notícias validada; as buscas nos pacotes norte e sinal-norte trouxeram só páginas de 2019 a 2025. A fila segue sem nenhum item aguardando e sem reserva de recorrentes: a publicação de sexta, 01/01, pode sair sem alerta. O checar_fontes.py rodou e reprovou os três candidatos testados; checar_alerta.py, gerar_imagem.py e checar_quiz.py não foram necessários, porque nenhum alerta foi escrito e quinta não tem quiz."
     }
   ],
   "correcoes": [

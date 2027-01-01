@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2026-12-31",
+  "atualizado_em": "2027-01-01",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -6836,6 +6836,107 @@
       ],
       "tema": "Temporada de verão; Natal e fim de ano",
       "observacao": "Na leitura direta, a lista de notícias da Febraban veio numa cópia guardada de 30/12, com as notícias de 16, 17 e 29/12 (a de 29/12 trata de sanções no crédito consignado, sem golpe); a do Procon de Santa Catarina trouxe até 29/12 só fogos de artifício, trocas de presentes e ceia por aplicativo, sem golpe; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias depois de 19/11 (sétima execução seguida sem notícias recentes: pede revisão à mão). A busca-ponte do Procon de São Paulo devolveu só páginas internas da lista, por isso ela não foi lida. No pacote norte não há página de notícias validada; as buscas nos pacotes norte e sinal-norte trouxeram só páginas de 2019 a 2025. A fila segue sem nenhum item aguardando e sem reserva de recorrentes: a publicação de sexta, 01/01, pode sair sem alerta. O checar_fontes.py rodou e reprovou os três candidatos testados; checar_alerta.py, gerar_imagem.py e checar_quiz.py não foram necessários, porque nenhum alerta foi escrito e quinta não tem quiz."
+    },
+    {
+      "data": "2027-01-01",
+      "modo": "publicacao",
+      "tipo": "automatica",
+      "consultas": 17,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "sudeste-centro-oeste",
+        "recorte",
+        "sinal-sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon"
+      ],
+      "candidatos": 8,
+      "aprovados": 0,
+      "resultado": "sem-alerta",
+      "escolhido": "",
+      "motivo": "Nenhum golpe novo foi confirmado em duas fontes, com uma delas primária, nos últimos 14 dias, e a fila não tem nenhum golpe que continua circulando de reserva.",
+      "decisoes": [
+        {
+          "golpe": "Aluguel falso de casa de temporada, com Pix fora da plataforma (tema Temporada de verão)",
+          "decisao": "Não confirmado: o checar_fontes.py aprovou a dupla Polícia Civil do Paraná (08/01/2026) e Procon de Santa Catarina (21/12/2026), mas a página do Procon só cita \"golpes do falso aluguel\", sem dizer como o golpe funciona nem o que fazer; o guia em si fica num site fora da lista e não abriu. Sem a mesma ação nas duas fontes, a resposta à pergunta 3 é não. Com relevância 2, também não pode entrar como golpe que continua circulando.",
+          "indicado_por": {
+            "nome": "Procon de Santa Catarina: Guia de Verão 2027",
+            "url": "https://www.procon.sc.gov.br/primeiro-dia-do-verao-procon-sc-disponibiliza-guia-de-verao-2027-com-orientacoes-para-consumidores-e-turistas/",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Site falso e Pix falso para pagar o IPVA com desconto",
+          "decisao": "Não é novo: a orientação do Ministério Público de Minas Gerais é de 28/01/2026, fora da janela de 14 dias, e não há segunda fonte; o tema do IPVA só entra em vigor amanhã, 02/01. O checar_fontes.py reprovou (poucas fontes, fora da janela).",
+          "indicado_por": {
+            "nome": "MPMG: força-tarefa orienta população para evitar golpes envolvendo o IPVA",
+            "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/forca-tarefa-orienta-populacao-para-evitar-golpes-envolvendo-o-ipva.shtml",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso advogado que cobra taxa para liberar dinheiro de processo",
+          "decisao": "Não é novo: a nota da Febraban é de 28/10/2026, fora da janela, e o golpe saiu como alerta em 23/11, dentro das últimas 8 semanas. O checar_fontes.py reprovou (poucas fontes, fora da janela, já publicado).",
+          "indicado_por": {
+            "nome": "Febraban: abordagens do golpe do falso advogado",
+            "url": "https://portal.febraban.org.br/noticia/4512/pt-br/",
+            "origem": "banco"
+          }
+        },
+        {
+          "golpe": "Falsa prova de vida do INSS por mensagem de texto com link",
+          "decisao": "Não é novo: a reportagem do Metrópoles com a nota do INSS é de 24/11/2026, fora da janela, e a falsa prova de vida saiu como alerta em 02/12.",
+          "indicado_por": {
+            "nome": "Metrópoles: golpistas enviam mensagens falsas solicitando atualização cadastral do INSS",
+            "url": "https://www.metropoles.com/distrito-federal/golpistas-enviam-mensagens-falsas-solicitando-atualizacao-cadastral-do-inss",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Golpe do falso traficante, por ligação com ameaça e pedido de Pix",
+          "decisao": "Não é novo: a orientação da Polícia Civil do Espírito Santo continua sendo a de 08/10/2025, com mais de 12 meses, então também não serve como golpe que continua circulando.",
+          "indicado_por": {
+            "nome": "Polícia Civil do Espírito Santo: golpe do falso traficante",
+            "url": "https://pc.es.gov.br/Not%C3%ADcia/policia-civil-orienta-sobre-golpe-do-falso-traficante",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Perfis falsos e voz imitada por inteligência artificial em falsas promoções",
+          "decisao": "Não é novo: o alerta do Procon do Espírito Santo é de 19/08/2024.",
+          "indicado_por": {
+            "nome": "Procon-ES: golpes pela internet usam perfis falsos e inteligência artificial",
+            "url": "https://procon.es.gov.br/Noticia/procon-es-alerta-golpes-pela-internet-usam-perfis-falsos-e-inteligencia-artificial-para-enganar-consumidores",
+            "origem": "procon"
+          }
+        },
+        {
+          "golpe": "Falso resgate de valores usados no cartão de crédito",
+          "decisao": "Só sinal: o alerta do Procon de Mato Grosso apareceu na busca, mas o site não abre para a ferramenta, e nenhuma outra fonte da lista descreve o golpe. Fica para as próximas varreduras.",
+          "indicado_por": {
+            "nome": "Procon-MT: golpe do resgate de valores usados no cartão de crédito",
+            "url": "https://www.procon.mt.gov.br/en/-/procon-mt-alerta-consumidores-sobre-golpe-do-resgate-de-valores-usados-no-cart%C3%A3o-de-cr%C3%A9dito",
+            "origem": "outro"
+          }
+        },
+        {
+          "golpe": "Falso empréstimo com taxa antecipada para aposentados (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: a busca no pacote federal só trouxe Procons e institutos de previdência de municípios, fora da lista, e a nota do INSS sobre consignado, golpe já publicado em 04/12, dentro das últimas 26 semanas.",
+          "indicado_por": {
+            "nome": "INSS: crédito consignado, cuidado para não cair em golpe",
+            "url": "https://www.gov.br/inss/pt-br/noticias/credito-consignado-como-verificar-se-foi-vitima-de-golpistas",
+            "origem": "orgao"
+          }
+        }
+      ],
+      "tema": "Temporada de verão",
+      "observacao": "Faltou reserva de recorrentes: a fila segue sem nenhum item aguardando desde 30/12, e as buscas de reserva das últimas semanas já esgotaram os golpes que continuam circulando com orientação primária recente. Na leitura direta, a lista de notícias da Febraban abriu de novo sem as notícias (só menus); a do Procon de Santa Catarina trouxe até 30/12 só Réveillon, fogos, trocas de presentes e o Guia de Verão 2027, que só cita o falso aluguel; a da Senacon veio de novo numa cópia guardada, sem notícias depois de 19/11 (oitava execução seguida: pede revisão à mão). A busca-ponte do Procon de São Paulo devolveu só páginas internas da lista, e as das Polícias Civis de Goiás e de Mato Grosso do Sul não devolveram a página de notícias, por isso não foram lidas. Um pedido para abrir o guia do Procon/SC (no Google Drive, fora da lista) e, antes de repetir a busca, as fontes do alerta de 30/12 ficou sem resposta de permissão; as fontes foram reabertas depois, por meio de busca. Na revisão de sexta, as duas fontes do alerta de 30/12 (página do Valores a Receber no gov.br, atualizada em 27/01/2026, e blog do Nubank, atualizado em 24/08/2026) mantêm a orientação: nenhuma correção. O checar_fontes.py rodou nos três candidatos com fontes; checar_alerta.py e gerar_imagem.py não foram necessários, porque nenhum alerta foi escrito."
     }
   ],
   "correcoes": [

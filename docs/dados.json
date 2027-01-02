@@ -1,6 +1,6 @@
 {
   "projeto": "Sentinela 60+",
-  "atualizado_em": "2027-01-01",
+  "atualizado_em": "2027-01-02",
   "alertas": [
     {
       "id": "2026-11-06-falso-bloqueio-biometria-inss",
@@ -1519,6 +1519,45 @@
         "card_whatsapp": "*Golpe do falso dinheiro esquecido no banco*\nChega uma mensagem que imita o Banco Central e oferece dinheiro esquecido para sacar na hora.\nO Banco Central não manda link nem entra em contato sobre isso.\nNão clique no link. Consulte só no site oficial do Banco Central, digitando você o endereço.\n*Dinheiro esquecido por mensagem? Não clique.*"
       },
       "motivo_status": "Publicado em 30/12/2026 como golpe que continua circulando, porque nenhum golpe novo foi confirmado em duas fontes, e as duas fontes foram reabertas hoje e mantêm a orientação."
+    },
+    {
+      "golpe": "falso-site-ipva",
+      "nome": "Site falso do imposto do carro (IPVA): página que imita o governo e gera Pix ou guia que paga o golpista",
+      "adicionado_em": "2027-01-02",
+      "noticiado_em": "2027-01-01",
+      "relevancia": 2,
+      "tema": "IPVA e IPTU",
+      "indicado_por": {
+        "nome": "Agência Estadual de Notícias do Paraná (Secretaria da Fazenda)",
+        "url": "https://www.parana.pr.gov.br/aen/Noticia/IPVA-2027-contribuintes-ja-podem-emitir-guias-de-pagamento",
+        "origem": "orgao"
+      },
+      "status": "aguardando",
+      "alerta": {
+        "golpe": "falso-site-ipva",
+        "titulo": "Golpe do site falso do imposto do carro: confira quem recebe",
+        "como_chega": "Um site falso imita o site do governo para pagar o imposto do carro. Ele aparece na busca da internet ou num link por mensagem.",
+        "o_que_pedem": "Que você pague o imposto por Pix ou por uma guia falsa. O dinheiro vai para o golpista.",
+        "sinal": "O Pix vai para uma empresa ou uma pessoa, e não para o governo. Ou o site promete desconto maior que o do governo.",
+        "o_que_fazer": "Antes de pagar, confira o nome de quem vai receber. Tem de ser o governo do seu estado.",
+        "para_lembrar": "Imposto do carro? Confira quem recebe antes de pagar.",
+        "fontes": [
+          {
+            "nome": "Agência Estadual de Notícias do Paraná (Secretaria da Fazenda): IPVA 2027, contribuintes já podem emitir guias de pagamento (01/01/2027)",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/IPVA-2027-contribuintes-ja-podem-emitir-guias-de-pagamento",
+            "origem": "orgao",
+            "data": "2027-01-01"
+          },
+          {
+            "nome": "Ministério Público de Minas Gerais: força-tarefa orienta população para evitar golpes envolvendo o IPVA (28/01/2026)",
+            "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/forca-tarefa-orienta-populacao-para-evitar-golpes-envolvendo-o-ipva.shtml",
+            "origem": "procon",
+            "data": "2026-01-28"
+          }
+        ],
+        "tema": "IPVA e IPTU",
+        "card_whatsapp": "*Golpe do site falso do imposto do carro*\nUm site falso imita o site do governo para pagar o imposto do carro.\nO Pix vai para uma empresa ou uma pessoa, e não para o governo.\nAntes de pagar, confira o nome de quem vai receber. Tem de ser o governo do seu estado.\n*Imposto do carro? Confira quem recebe antes de pagar.*"
+      }
     }
   ],
   "execucoes": [
@@ -6937,6 +6976,83 @@
       ],
       "tema": "Temporada de verão",
       "observacao": "Faltou reserva de recorrentes: a fila segue sem nenhum item aguardando desde 30/12, e as buscas de reserva das últimas semanas já esgotaram os golpes que continuam circulando com orientação primária recente. Na leitura direta, a lista de notícias da Febraban abriu de novo sem as notícias (só menus); a do Procon de Santa Catarina trouxe até 30/12 só Réveillon, fogos, trocas de presentes e o Guia de Verão 2027, que só cita o falso aluguel; a da Senacon veio de novo numa cópia guardada, sem notícias depois de 19/11 (oitava execução seguida: pede revisão à mão). A busca-ponte do Procon de São Paulo devolveu só páginas internas da lista, e as das Polícias Civis de Goiás e de Mato Grosso do Sul não devolveram a página de notícias, por isso não foram lidas. Um pedido para abrir o guia do Procon/SC (no Google Drive, fora da lista) e, antes de repetir a busca, as fontes do alerta de 30/12 ficou sem resposta de permissão; as fontes foram reabertas depois, por meio de busca. Na revisão de sexta, as duas fontes do alerta de 30/12 (página do Valores a Receber no gov.br, atualizada em 27/01/2026, e blog do Nubank, atualizado em 24/08/2026) mantêm a orientação: nenhuma correção. O checar_fontes.py rodou nos três candidatos com fontes; checar_alerta.py e gerar_imagem.py não foram necessários, porque nenhum alerta foi escrito."
+    },
+    {
+      "data": "2027-01-02",
+      "modo": "varredura",
+      "tipo": "automatica",
+      "consultas": 20,
+      "pacotes": [
+        "federal",
+        "bancos",
+        "imprensa",
+        "checadores",
+        "nordeste",
+        "recorte",
+        "sinal-nordeste",
+        "sul",
+        "sudeste-centro-oeste"
+      ],
+      "leituras": [
+        "Febraban",
+        "Procon de Santa Catarina",
+        "Senacon"
+      ],
+      "candidatos": 5,
+      "aprovados": 1,
+      "resultado": "na-fila",
+      "escolhido": "",
+      "motivo": "O golpe do site falso do imposto do carro (IPVA), do tema da época que começou hoje, foi confirmado pela Secretaria da Fazenda do Paraná (01/01/2027) e pela força-tarefa do Ministério Público de Minas Gerais, e entrou na fila para a publicação de segunda; com relevância 2, não cabe alerta extra.",
+      "decisoes": [
+        {
+          "golpe": "Site falso do imposto do carro (IPVA) que gera Pix ou guia para o golpista (tema IPVA e IPTU)",
+          "decisao": "Na fila: é golpe digital contra pessoa física; é novo (nota da Secretaria da Fazenda do Paraná de 01/01/2027, nenhum alerta de IPVA publicado); confirmado pela Fazenda do Paraná e pela força-tarefa do Ministério Público de Minas Gerais (28/01/2026), que descrevem o mesmo site que imita o governo e a mesma ação de conferir quem recebe o Pix; relevância 2, porque o canal é a busca na internet e o link, e não banco, aposentadoria ou parente. O checar_fontes.py aprovou, com o aviso DOMINIO_AMPLO: a página é da Agência Estadual de Notícias com o texto da Secretaria da Fazenda.",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná (Secretaria da Fazenda)",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/IPVA-2027-contribuintes-ja-podem-emitir-guias-de-pagamento",
+            "origem": "orgao"
+          }
+        },
+        {
+          "golpe": "Falsas centrais de atendimento de banco (operação da Polícia Federal de dezembro de 2026)",
+          "decisao": "Não é novo: a falsa central de banco saiu como alerta em 09/11 (falso gerente), dentro das últimas 8 semanas, e a notícia é de operação policial.",
+          "indicado_por": {
+            "nome": "Polícia Federal: PF mira fraudes bancárias feitas por meio de falsas centrais de atendimento",
+            "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-mira-fraudes-bancarias-feitas-por-meio-de-falsas-centrais-de-atendimento",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Aluguel falso de casa de temporada (tema Temporada de verão)",
+          "decisao": "Não é novo: a orientação mais recente da Polícia Civil do Paraná segue sendo de janeiro de 2026, fora da janela de 14 dias, e a relevância 2 não permite a entrada como golpe que continua circulando.",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná: PCPR alerta para golpe do aluguel de imóveis na temporada de verão",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpe-do-aluguel-de-imoveis-na-temporada-de-verao",
+            "origem": "policia"
+          }
+        },
+        {
+          "golpe": "Bebida com sedativo para furtar turistas em Brasília",
+          "decisao": "Não é golpe digital nem por telefone: é furto presencial, fora do escopo.",
+          "indicado_por": {
+            "nome": "Metrópoles: golpistas deram caipirinha batizada a turistas",
+            "url": "https://www.metropoles.com/distrito-federal/na-mira/furto-de-r-110-mil-golpistas-deram-caipirinha-batizada-a-turistas",
+            "origem": "imprensa"
+          }
+        },
+        {
+          "golpe": "Falsa central de banco como golpe que continua circulando (busca de recorrente de reserva)",
+          "decisao": "Não entra como recorrente: o mesmo golpe saiu em 09/11, dentro das últimas 26 semanas. Os outros recorrentes mais comuns (falso parente, falsa prova de vida) também saíram há menos de 26 semanas.",
+          "indicado_por": {
+            "nome": "Agência Estadual de Notícias do Paraná: PCPR alerta para golpes da falsa central bancária",
+            "url": "https://www.parana.pr.gov.br/aen/Noticia/PCPR-alerta-para-golpes-da-falsa-central-bancaria-saiba-como-se-proteger",
+            "origem": "policia"
+          }
+        }
+      ],
+      "tema": "IPVA e IPTU; Temporada de verão",
+      "quiz": "2027-01-02-quiz",
+      "observacao": "Na leitura direta, a lista de notícias da Febraban veio numa cópia guardada, com notícias até 29/12 e nenhum golpe novo; a do Procon de Santa Catarina trouxe até 30/12 só Réveillon, fogos, trocas de presentes e o Guia de Verão; a da Senacon veio de novo numa cópia guardada de 21/11, sem notícias depois de 19/11 (nona execução seguida: pede revisão à mão). A busca-ponte do Procon de São Paulo devolveu só páginas internas da lista, por isso ela não foi lida. No pacote nordeste não há página de notícias validada; as buscas nos pacotes nordeste e sinal-nordeste trouxeram só páginas antigas ou de prefeituras. A fila segue sem reserva de recorrentes: os recorrentes mais comuns saíram há menos de 26 semanas. O \"É golpe ou não?\" de hoje usa o golpe do site falso do imposto do carro, recém-guardado na fila, com resposta \"é golpe\" (o último \"não é golpe\" foi em 19/12). Os quatro scripts rodaram: checar_fontes.py e checar_alerta.py aprovaram o alerta guardado, checar_quiz.py aprovou o quiz; gerar_imagem.py não foi necessário, porque nenhum alerta foi publicado hoje."
     }
   ],
   "correcoes": [
@@ -7072,6 +7188,34 @@
       ],
       "card_pergunta": "*É golpe ou não?*\nChega uma mensagem com seu nome e seu CPF certos: \"Receita Federal: consta uma pendência no seu nome.\"\nEla diz que seu CPF e suas contas no banco serão bloqueados em poucos minutos e traz um link para pagar com desconto.\nO que você acha? A resposta sai amanhã.",
       "card_resposta": "*É golpe: o falso bloqueio do CPF.*\nA Receita Federal não manda cobrança por mensagem nem por link.\nSeu nome e seu CPF certos não provam nada.\nNão clique no link. Para conferir, digite você o endereço do site da Receita.\n*Ameaça de bloquear o CPF? Não clique.*"
+    },
+    {
+      "id": "2027-01-02-quiz",
+      "publicado_em": "2027-01-02",
+      "resposta_em": "2027-01-03",
+      "golpe": "falso-site-ipva",
+      "canal": "WhatsApp",
+      "mensagem": "IPVA 2027 com desconto especial, só para pagamento hoje. Gere sua guia e pague pelo Pix neste link: [link]",
+      "resposta": "golpe",
+      "sinal": "Um desconto maior que o do governo, um link por mensagem e pressa para pagar hoje.",
+      "explicacao": "É o golpe do site falso do imposto do carro. O link leva a um site que imita o governo. O Pix vai para o golpista. Antes de pagar, confira quem vai receber: tem de ser o governo do estado.",
+      "para_lembrar": "Imposto do carro? Confira quem recebe antes de pagar.",
+      "fontes": [
+        {
+          "nome": "Ministério Público de Minas Gerais: força-tarefa orienta população para evitar golpes envolvendo o IPVA",
+          "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/forca-tarefa-orienta-populacao-para-evitar-golpes-envolvendo-o-ipva.shtml",
+          "origem": "procon",
+          "data": "2026-01-28"
+        },
+        {
+          "nome": "Agência Estadual de Notícias do Paraná (Secretaria da Fazenda): IPVA 2027, contribuintes já podem emitir guias de pagamento",
+          "url": "https://www.parana.pr.gov.br/aen/Noticia/IPVA-2027-contribuintes-ja-podem-emitir-guias-de-pagamento",
+          "origem": "orgao",
+          "data": "2027-01-01"
+        }
+      ],
+      "card_pergunta": "*É golpe ou não?*\nChega no WhatsApp: \"IPVA 2027 com desconto especial, só para pagamento hoje.\"\nA mensagem traz um link para gerar a guia e pagar pelo Pix.\nO que você acha? A resposta sai amanhã.",
+      "card_resposta": "*É golpe: o site falso do imposto do carro.*\nO link leva a um site que imita o governo. O Pix vai para o golpista.\nAntes de pagar, confira quem vai receber. Tem de ser o governo do estado.\n*Imposto do carro? Confira quem recebe antes de pagar.*"
     }
   ]
 }
